@@ -1,0 +1,10 @@
+NOTE:
+
+With this TRIAL duration
+- 1000 + 250/500/750 of fixation
+- ~ 1000 of target
+- 1000 of post
+
+the duration is optimal.
+The time-frequency analysis (with edge effects)
+allows analyzing from -0.5 to 1.280 at 2.1 Hz frequency
