@@ -176,17 +176,17 @@
                 <Param name="Code Type" val="Auto-&gt;JS" valType="str" updates="None" plugin="None"/>
                 <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
                 <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="poly_resp_col = [0, 0, 1] " valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="poly_resp_col = [0, 0, 1] " valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Begin Experiment" val="poly_resp_col = [0, 1, 0] " valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Begin Routine" val="poly_resp_col = [0, 1, 0] " valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="Each Frame" val="# check if a response is given and set Trig 1 if it is correct&#10;# draw a green polygon if the response is correct&#10;# draw a red polygon if the respons is wrong&#10;# useful to check online the response&#10;&#10;if keyboard_resp.status == STARTED:&#10;    if (len(theseKeys) &gt; 0 and keyboard_resp.keys == str(CorrectAns)):&#10;        &#10;        RespTrig=99&#10;        poly_resp_col = [0, 1, 0] &#10;&#10;    elif (len(theseKeys) &gt; 0 and keyboard_resp.keys != str(CorrectAns)): # or Trig 0.5 in all other cases&#10;        RespTrig=100&#10;        poly_resp_col = [1, 0, 0] " valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="poly_resp_col = [0, 0, 1];&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="poly_resp_col = [0, 0, 1];&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="if ((keyboard_resp.status === PsychoJS.Status.STARTED)) {&#10;    if (((theseKeys.length &gt; 0) &amp;&amp; (keyboard_resp.keys === CorrectAns.toString()))) {&#10;        RespTrig = 99;&#10;        poly_resp_col = [0, 1, 0];&#10;    } else {&#10;        if (((theseKeys.length &gt; 0) &amp;&amp; (keyboard_resp.keys !== CorrectAns.toString()))) {&#10;            RespTrig = 100;&#10;            poly_resp_col = [1, 0, 0];&#10;        }&#10;    }&#10;}&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Before JS Experiment" val="// Translating..." valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Begin JS Experiment" val="// Translating..." valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Begin JS Routine" val="// Translating..." valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Each JS Frame" val="// Translating..." valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="End JS Routine" val="// Translating..." valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="End JS Experiment" val="// Translating..." valType="extendedCode" updates="constant" plugin="None"/>
             </CodeComponent>
         </Routine>
         <Routine name="ISI_post">
@@ -246,7 +246,7 @@
                 <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
                 <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
                 <Param name="size" val="(0.05, 0.1)" valType="list" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0.95, 0)" valType="list" updates="constant" plugin="None"/>
+                <Param name="pos" val="(0, 0)" valType="list" updates="constant" plugin="None"/>
                 <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
                 <Param name="anchor" val="center" valType="str" updates="constant" plugin="None"/>
                 <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
@@ -379,7 +379,7 @@
                 <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
                 <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
                 <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="$Curr_Session" valType="str" updates="set every repeat" plugin="None"/>
+                <Param name="text" val="$&quot;Current Session = &quot; + Curr_Session" valType="str" updates="set every repeat" plugin="None"/>
                 <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
                 <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
                 <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>

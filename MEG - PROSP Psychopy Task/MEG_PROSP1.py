@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Wed Nov  4 16:44:38 2026
+    on Wed Nov  4 17:54:57 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -500,7 +500,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         languageStyle='LTR',
         depth=-3.0);
     # Run 'Begin Experiment' code from poly_trig_resp
-    poly_resp_col = [0, 0, 1] 
+    poly_resp_col = [0, 1, 0] 
     
     # --- Initialize components for Routine "ISI_post" ---
     ISI_post_txt = visual.TextStim(win=win, name='ISI_post_txt',
@@ -513,7 +513,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     poly_resp = visual.Rect(
         win=win, name='poly_resp',
         width=(0.05, 0.1)[0], height=(0.05, 0.1)[1],
-        ori=0, pos=(0.95, 0), draggable=False, anchor='center',
+        ori=0, pos=(0, 0), draggable=False, anchor='center',
         lineWidth=1,
         colorSpace='rgb', lineColor='white', fillColor='white',
         opacity=1, depth=-1.0, interpolate=True)
@@ -908,7 +908,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     continueRoutine = True
     # update component parameters for each repeat
     text_2.setText("You will respond with your " + WordFinger + " for words")
-    text_3.setText(Curr_Session)
+    text_3.setText("Current Session = " + Curr_Session)
     # create starting attributes for Instr2_key
     Instr2_key.keys = []
     Instr2_key.rt = []
@@ -1251,7 +1251,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         Ntrial_text.setText(Ntrial
         )
         # Run 'Begin Routine' code from poly_trig_resp
-        poly_resp_col = [0, 0, 1] 
+        poly_resp_col = [0, 1, 0] 
         # store start times for trial
         trial.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
         trial.tStart = globalClock.getTime(format='float')
