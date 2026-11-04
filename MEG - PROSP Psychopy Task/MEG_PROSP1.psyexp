@@ -9,7 +9,7 @@
         <Param name="Incomplete URL" val="" valType="str" updates="None" plugin="None"/>
         <Param name="End Message" val="Thank you for your patience." valType="str" updates="None" plugin="None"/>
         <Param name="Resources" val="[]" valType="list" updates="None" plugin="None"/>
-        <Param name="runMode" val="0" valType="code" updates="None" plugin="None"/>
+        <Param name="runMode" val="False" valType="code" updates="None" plugin="None"/>
         <Param name="Use version" val="" valType="str" updates="None" plugin="None"/>
         <Param name="Enable Escape" val="True" valType="bool" updates="None" plugin="None"/>
         <Param name="rush" val="False" valType="bool" updates="None" plugin="None"/>
@@ -182,9 +182,9 @@
                 <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Begin JS Experiment" val="poly_resp_col = [0, 0, 1];&#10;" valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Begin JS Routine" val="poly_resp_col = [0, 0, 1];&#10;" valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Each JS Frame" val="if ((keyboard_resp.status === PsychoJS.Status.STARTED)) {&#10;    if (((theseKeys.length &gt; 0) &amp;&amp; (keyboard_resp.keys === CorrectAns.toString()))) {&#10;        RespTrig = 99;&#10;        poly_resp_col = [0, 1, 0];&#10;    } else {&#10;        if (((theseKeys.length &gt; 0) &amp;&amp; (keyboard_resp.keys !== CorrectAns.toString()))) {&#10;            RespTrig = 100;&#10;            poly_resp_col = [1, 0, 0];&#10;        }&#10;    }&#10;}&#10;" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
             </CodeComponent>
@@ -309,7 +309,7 @@
                 <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Begin JS Experiment" val="// Error in Python code" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
@@ -656,7 +656,7 @@
                 <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
                 <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
                 <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="Welcome to this experiment!" valType="str" updates="constant" plugin="None"/>
+                <Param name="text" val="Welcome to this experiment!&#10;&#10;Please press 'Space' to continue." valType="str" updates="constant" plugin="None"/>
                 <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
                 <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
                 <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
@@ -696,7 +696,7 @@
                 <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Each JS Frame" val="if ((Curr_Session !== &quot;Baseline&quot;)) {&#10;    continueRoutine = false;&#10;}&#10;" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
             </CodeComponent>
