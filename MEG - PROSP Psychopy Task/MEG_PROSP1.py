@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Wed Nov  4 11:38:40 2026
+    on Wed Nov  4 16:44:38 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -436,7 +436,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     
     # --- Initialize components for Routine "BaseInstr1" ---
     Baseinstr1_t1 = visual.TextStim(win=win, name='Baseinstr1_t1',
-        text='Welcome to this experiment!',
+        text="Welcome to this experiment!\n\nPlease press 'Space' to continue.",
         font='Arial',
         pos=(0, 0), draggable=False, height=0.1, wrapWidth=None, ori=0, 
         color='white', colorSpace='rgb', opacity=1, 
