@@ -11,4 +11,4 @@ wheels/
 
 
 # Experiment Data
-data/*
+**/data/*
