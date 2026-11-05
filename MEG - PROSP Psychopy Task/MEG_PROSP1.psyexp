@@ -14,7 +14,7 @@
         <Param name="Enable Escape" val="True" valType="bool" updates="None" plugin="None"/>
         <Param name="rush" val="False" valType="bool" updates="None" plugin="None"/>
         <Param name="Show info dlg" val="True" valType="bool" updates="None" plugin="None"/>
-        <Param name="Experiment info" val="{u'session': u'', u'ID number': u''}" valType="code" updates="None" plugin="None"/>
+        <Param name="Experiment info" val="{&quot;session&quot;:&quot;&quot;,&quot;ID number&quot;:&quot;&quot;}" valType="code" updates="None" plugin="None"/>
         <Param name="Monitor" val="testMonitor" valType="str" updates="None" plugin="None"/>
         <Param name="winBackend" val="pyglet" valType="str" updates="None" plugin="None"/>
         <Param name="Screen" val="1" valType="num" updates="None" plugin="None"/>
@@ -30,7 +30,7 @@
         <Param name="measureFrameRate" val="True" valType="bool" updates="None" plugin="None"/>
         <Param name="frameRate" val="" valType="code" updates="None" plugin="None"/>
         <Param name="frameRateMsg" val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" plugin="None"/>
-        <Param name="Data filename" val="u'data/%s_%s_%s' % (expInfo['ID number'], expName, expInfo['date'])" valType="code" updates="None" plugin="None"/>
+        <Param name="Data filename" val="u'data/%s_%s_%s_%s' % (expInfo['ID number'], expInfo['session'], expName, expInfo['date'])" valType="code" updates="None" plugin="None"/>
         <Param name="Data file delimiter" val="auto" valType="str" updates="None" plugin="None"/>
         <Param name="sortColumns" val="time" valType="str" updates="None" plugin="None"/>
         <Param name="colPriority" val="{&quot;thisRow.t&quot;:&quot;priority.CRITICAL&quot;,&quot;expName&quot;:&quot;priority.LOW&quot;}" valType="dict" updates="None" plugin="None"/>
