@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Wed Nov  4 18:18:26 2026
+    on Thu Nov  5 10:39:37 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -411,26 +411,30 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     
     curr_comb = combination[int(k)]
     
+    ## Disable Counterbalancing
     # retrieve first element to determine the list
-    WordFinger = curr_comb[0]
-    SecondSession = curr_comb[1]
+    # WordFinger = curr_comb[0]
+    # SecondSession = curr_comb[1]
     
-    if WordFinger == 'middle finger':
-        NonWordFinger = 'index finger'
-        WordKey=7
-        NonWordKey=6
+    WordFinger = 'index finger'
+    
     if WordFinger == 'index finger':
-        NonWordFinger ='middle finger'
-        WordKey=6
-        NonWordKey=6
+        NonWordFinger = 'middle finger'
+        WordKey='n'
+        NonWordKey='m'
+    if WordFinger == 'middle finger':
+        NonWordFinger ='index finger'
+        WordKey='m'
+        NonWordKey='n'
     
-    if SecondSession=='intention':
-        ThirdSession='monitoring'
-    elif SecondSession=='monitoring':
-        ThirdSession='intention'
+    ## Disable Monitoring
+    #if SecondSession=='intention':
+    #    ThirdSession='monitoring'
+    #elif SecondSession=='monitoring':
+    #    ThirdSession='intention'
     
     # generate session lists
-    Sessions = ['Baseline', SecondSession, ThirdSession]
+    Sessions = ['Baseline', 'intention']
     # and get current session
     Curr_Session = Sessions[ session_nr-1 ]
     
@@ -462,6 +466,16 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         languageStyle='LTR',
         depth=-1.0);
     Instr2_key = keyboard.Keyboard(deviceName='defaultKeyboard', backend='PsychToolbox')
+    
+    # --- Initialize components for Routine "Instr3" ---
+    text = visual.TextStim(win=win, name='text',
+        text='If the word is "Blue", press "Q"\n\nIf the word is "Purple", press "W"\n\nIf the word is "Red", press "E"\n\nPress "Space" to start!',
+        font='Arial',
+        pos=[0,0], draggable=False, height=0.1, wrapWidth=None, ori=0.0, 
+        color='white', colorSpace='rgb', opacity=None, 
+        languageStyle='LTR',
+        depth=0.0);
+    Instr3_key1 = keyboard.Keyboard(deviceName='defaultKeyboard', backend='PsychToolbox')
     
     # --- Initialize components for Routine "Fixation" ---
     Fix_text = visual.TextStim(win=win, name='Fix_text',
@@ -1058,6 +1072,147 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # the Routine "Instructions2" was not non-slip safe, so reset the non-slip timer
     routineTimer.reset()
     
+    # --- Prepare to start Routine "Instr3" ---
+    # create an object to store info about Routine Instr3
+    Instr3 = data.Routine(
+        name='Instr3',
+        components=[text, Instr3_key1],
+    )
+    Instr3.status = NOT_STARTED
+    continueRoutine = True
+    # update component parameters for each repeat
+    # create starting attributes for Instr3_key1
+    Instr3_key1.keys = []
+    Instr3_key1.rt = []
+    _Instr3_key1_allKeys = []
+    # store start times for Instr3
+    Instr3.tStartRefresh = win.getFutureFlipTime(clock=globalClock)
+    Instr3.tStart = globalClock.getTime(format='float')
+    Instr3.status = STARTED
+    thisExp.addData('Instr3.started', Instr3.tStart)
+    Instr3.maxDuration = None
+    # skip Routine Instr3 if its 'Skip if' condition is True
+    Instr3.skipped = continueRoutine and not (Curr_Session != 'intention')
+    continueRoutine = Instr3.skipped
+    # keep track of which components have finished
+    Instr3Components = Instr3.components
+    for thisComponent in Instr3.components:
+        thisComponent.tStart = None
+        thisComponent.tStop = None
+        thisComponent.tStartRefresh = None
+        thisComponent.tStopRefresh = None
+        if hasattr(thisComponent, 'status'):
+            thisComponent.status = NOT_STARTED
+    # reset timers
+    t = 0
+    _timeToFirstFrame = win.getFutureFlipTime(clock="now")
+    frameN = -1
+    
+    # --- Run Routine "Instr3" ---
+    thisExp.currentRoutine = Instr3
+    Instr3.forceEnded = routineForceEnded = not continueRoutine
+    while continueRoutine:
+        # get current time
+        t = routineTimer.getTime()
+        tThisFlip = win.getFutureFlipTime(clock=routineTimer)
+        tThisFlipGlobal = win.getFutureFlipTime(clock=None)
+        frameN = frameN + 1  # number of completed frames (so 0 is the first frame)
+        # update/draw components on each frame
+        
+        # *text* updates
+        
+        # if text is starting this frame...
+        if text.status == NOT_STARTED and tThisFlip >= 0-frameTolerance:
+            # keep track of start time/frame for later
+            text.frameNStart = frameN  # exact frame index
+            text.tStart = t  # local t and not account for scr refresh
+            text.tStartRefresh = tThisFlipGlobal  # on global time
+            win.timeOnFlip(text, 'tStartRefresh')  # time at next scr refresh
+            # add timestamp to datafile
+            thisExp.timestampOnFlip(win, 'text.started')
+            # update status
+            text.status = STARTED
+            text.setAutoDraw(True)
+        
+        # if text is active this frame...
+        if text.status == STARTED:
+            # update params
+            pass
+        
+        # *Instr3_key1* updates
+        waitOnFlip = False
+        
+        # if Instr3_key1 is starting this frame...
+        if Instr3_key1.status == NOT_STARTED and tThisFlip >= 0.0-frameTolerance:
+            # keep track of start time/frame for later
+            Instr3_key1.frameNStart = frameN  # exact frame index
+            Instr3_key1.tStart = t  # local t and not account for scr refresh
+            Instr3_key1.tStartRefresh = tThisFlipGlobal  # on global time
+            win.timeOnFlip(Instr3_key1, 'tStartRefresh')  # time at next scr refresh
+            # add timestamp to datafile
+            thisExp.timestampOnFlip(win, 'Instr3_key1.started')
+            # update status
+            Instr3_key1.status = STARTED
+            # keyboard checking is just starting
+            waitOnFlip = True
+            win.callOnFlip(Instr3_key1.clock.reset)  # t=0 on next screen flip
+            win.callOnFlip(Instr3_key1.clearEvents, eventType='keyboard')  # clear events on next screen flip
+        if Instr3_key1.status == STARTED and not waitOnFlip:
+            theseKeys = Instr3_key1.getKeys(keyList=['space'], ignoreKeys=["escape"], waitRelease=False)
+            _Instr3_key1_allKeys.extend(theseKeys)
+            if len(_Instr3_key1_allKeys):
+                Instr3_key1.keys = _Instr3_key1_allKeys[-1].name  # just the last key pressed
+                Instr3_key1.rt = _Instr3_key1_allKeys[-1].rt
+                Instr3_key1.duration = _Instr3_key1_allKeys[-1].duration
+                # a response ends the routine
+                continueRoutine = False
+        
+        # check for quit (typically the Esc key)
+        if defaultKeyboard.getKeys(keyList=["escape"]):
+            thisExp.status = FINISHED
+        if thisExp.status == FINISHED or endExpNow:
+            endExperiment(thisExp, win=win)
+            return
+        # pause experiment here if requested
+        if thisExp.status == PAUSED:
+            pauseExperiment(
+                thisExp=thisExp, 
+                win=win, 
+                timers=[routineTimer, globalClock], 
+                currentRoutine=Instr3,
+            )
+            # skip the frame we paused on
+            continue
+        
+        # has a Component requested the Routine to end?
+        if not continueRoutine:
+            Instr3.forceEnded = routineForceEnded = True
+        # has the Routine been forcibly ended?
+        if Instr3.forceEnded or routineForceEnded:
+            break
+        # has every Component finished?
+        continueRoutine = False
+        for thisComponent in Instr3.components:
+            if hasattr(thisComponent, "status") and thisComponent.status != FINISHED:
+                continueRoutine = True
+                break  # at least one component has not yet finished
+        
+        # refresh the screen
+        if continueRoutine:  # don't flip if this routine is over or we'll get a blank screen
+            win.flip()
+    
+    # --- Ending Routine "Instr3" ---
+    for thisComponent in Instr3.components:
+        if hasattr(thisComponent, "setAutoDraw"):
+            thisComponent.setAutoDraw(False)
+    # store stop times for Instr3
+    Instr3.tStop = globalClock.getTime(format='float')
+    Instr3.tStopRefresh = tThisFlipGlobal
+    thisExp.addData('Instr3.stopped', Instr3.tStop)
+    thisExp.nextEntry()
+    # the Routine "Instr3" was not non-slip safe, so reset the non-slip timer
+    routineTimer.reset()
+    
     # set up handler to look after randomisation of conditions etc
     trials_loop = data.TrialHandler2(
         name='trials_loop',
@@ -1067,7 +1222,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         originPath=-1, 
         trialList=data.importConditions(
         'PM_List_'+Curr_Session+'.xlsx', 
-        selection='1:5'
+        selection='1:9'
     )
     , 
         seed=None, 
@@ -1353,7 +1508,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                     keyboard_resp.status = FINISHED
                     keyboard_resp.status = FINISHED
             if keyboard_resp.status == STARTED and not waitOnFlip:
-                theseKeys = keyboard_resp.getKeys(keyList=['6','7'], ignoreKeys=["escape"], waitRelease=False)
+                theseKeys = keyboard_resp.getKeys(keyList=['n','m','q','w','e'], ignoreKeys=["escape"], waitRelease=False)
                 _keyboard_resp_allKeys.extend(theseKeys)
                 if len(_keyboard_resp_allKeys):
                     keyboard_resp.keys = _keyboard_resp_allKeys[0].name  # just the first key pressed
@@ -1808,7 +1963,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 EndRun_text2.status = FINISHED
                 EndRun_text2.setAutoDraw(False)
         # Run 'Each Frame' code from Endrun_code
-        if session_nr==3:
+        if session_nr==2:
             continueRoutine=False
         
         # check for quit (typically the Esc key)
@@ -1970,7 +2125,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 EndExp_text2.status = FINISHED
                 EndExp_text2.setAutoDraw(False)
         # Run 'Each Frame' code from EndExp_code
-        if session_nr != 3:
+        if session_nr != 2:
             continueRoutine=False
         
         # check for quit (typically the Esc key)
