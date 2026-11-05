@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Wed Nov  4 17:54:57 2026
+    on Wed Nov  4 18:12:41 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -389,7 +389,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # determine conditions for var 1 (i.e., PM list)
     var1_cond = ['intention', 'monitoring']
     # determine conditions for var 2 (i.e., finger for "word" response)
-    var2_cond = ['Thumb', 'Index finger']
+    var2_cond = ['middle finger', 'index finger']
     
     ## Create possible combinations of levels of variable 1 and variable 2.
     combination = [(x,y) for x in var2_cond for y in var1_cond];
@@ -415,13 +415,13 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     WordFinger = curr_comb[0]
     SecondSession = curr_comb[1]
     
-    if WordFinger == 'Thumb':
-        NonWordFinger = 'Index finger'
-        WordKey=6
-        NonWordKey=7
-    if WordFinger == 'Index finger':
-        NonWordFinger ='Thumb'
+    if WordFinger == 'middle finger':
+        NonWordFinger = 'index finger'
         WordKey=7
+        NonWordKey=6
+    if WordFinger == 'index finger':
+        NonWordFinger ='middle finger'
+        WordKey=6
         NonWordKey=6
     
     if SecondSession=='intention':
@@ -907,7 +907,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     Instructions2.status = NOT_STARTED
     continueRoutine = True
     # update component parameters for each repeat
-    text_2.setText("You will respond with your " + WordFinger + " for words")
+    text_2.setText("For words, press " + str(WordKey) + " with your " + WordFinger + ".\n\nFor non-words, press " +str(NonWordKey) + " with your " + NonWordFinger + ".")
     text_3.setText("Current Session = " + Curr_Session)
     # create starting attributes for Instr2_key
     Instr2_key.keys = []
@@ -1353,7 +1353,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                     keyboard_resp.status = FINISHED
                     keyboard_resp.status = FINISHED
             if keyboard_resp.status == STARTED and not waitOnFlip:
-                theseKeys = keyboard_resp.getKeys(keyList=['6','7','8','9','0','p'], ignoreKeys=["escape"], waitRelease=False)
+                theseKeys = keyboard_resp.getKeys(keyList=['6','7'], ignoreKeys=["escape"], waitRelease=False)
                 _keyboard_resp_allKeys.extend(theseKeys)
                 if len(_keyboard_resp_allKeys):
                     keyboard_resp.keys = _keyboard_resp_allKeys[0].name  # just the first key pressed
