@@ -396,7 +396,7 @@
                 <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
                 <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
                 <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="$&quot;Current Session = &quot; + Curr_Session" valType="str" updates="set every repeat" plugin="None"/>
+                <Param name="text" val="$&quot;Current Session: &quot; + Curr_Session" valType="str" updates="set every repeat" plugin="None"/>
                 <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
                 <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
                 <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
