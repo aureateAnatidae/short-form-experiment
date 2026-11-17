@@ -1,906 +1,907 @@
+﻿<?xml version="1.0" ?>
 <PsychoPy2experiment encoding="utf-8" version="2026.2.5">
-    <Settings>
-        <Param name="expName" val="MEG_PROSP1" valType="str" updates="None" plugin="None"/>
-        <Param name="expVersion" val="" valType="str" updates="None" plugin="None"/>
-        <Param name="Audio lib" val="use prefs" valType="str" updates="None" plugin="None"/>
-        <Param name="Force stereo" val="True" valType="bool" updates="None" plugin="None"/>
-        <Param name="exportHTML" val="on Sync" valType="str" updates="None" plugin="None"/>
-        <Param name="Completed URL" val="" valType="str" updates="None" plugin="None"/>
-        <Param name="Incomplete URL" val="" valType="str" updates="None" plugin="None"/>
-        <Param name="End Message" val="Thank you for your patience." valType="str" updates="None" plugin="None"/>
-        <Param name="Resources" val="[]" valType="list" updates="None" plugin="None"/>
-        <Param name="runMode" val="0" valType="code" updates="None" plugin="None"/>
-        <Param name="Use version" val="" valType="str" updates="None" plugin="None"/>
-        <Param name="Enable Escape" val="True" valType="bool" updates="None" plugin="None"/>
-        <Param name="rush" val="False" valType="bool" updates="None" plugin="None"/>
-        <Param name="Show info dlg" val="True" valType="bool" updates="None" plugin="None"/>
-        <Param name="Experiment info" val="{&quot;Participant ID Number&quot;:&quot;&quot;,&quot;Session Number&quot;:&quot;&quot;}" valType="code" updates="None" plugin="None"/>
-        <Param name="Monitor" val="testMonitor" valType="str" updates="None" plugin="None"/>
-        <Param name="winBackend" val="pyglet" valType="str" updates="None" plugin="None"/>
-        <Param name="Screen" val="1" valType="num" updates="None" plugin="None"/>
-        <Param name="Full-screen window" val="True" valType="bool" updates="None" plugin="None"/>
-        <Param name="Window size (pixels)" val="[1440,900]" valType="code" updates="None" plugin="None"/>
-        <Param name="Show mouse" val="False" valType="bool" updates="None" plugin="None"/>
-        <Param name="Units" val="use prefs" valType="str" updates="None" plugin="None"/>
-        <Param name="color" val="$[0,0,0]" valType="str" updates="None" plugin="None"/>
-        <Param name="blendMode" val="avg" valType="str" updates="None" plugin="None"/>
-        <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-        <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-        <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-        <Param name="measureFrameRate" val="True" valType="bool" updates="None" plugin="None"/>
-        <Param name="frameRate" val="" valType="code" updates="None" plugin="None"/>
-        <Param name="frameRateMsg" val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" plugin="None"/>
-        <Param name="Data filename" val="u'data/%s_%s_%s_%s' % (expInfo['Participant ID Number'], expInfo['Session Number'], expName, expInfo['date'])" valType="code" updates="None" plugin="None"/>
-        <Param name="Data file delimiter" val="auto" valType="str" updates="None" plugin="None"/>
-        <Param name="sortColumns" val="time" valType="str" updates="None" plugin="None"/>
-        <Param name="colPriority" val="{&quot;thisRow.t&quot;:&quot;priority.CRITICAL&quot;,&quot;expName&quot;:&quot;priority.LOW&quot;}" valType="dict" updates="None" plugin="None"/>
-        <Param name="Save excel file" val="False" valType="bool" updates="None" plugin="None"/>
-        <Param name="Save log file" val="True" valType="bool" updates="None" plugin="None"/>
-        <Param name="Save csv file" val="False" valType="bool" updates="None" plugin="None"/>
-        <Param name="Save wide csv file" val="True" valType="bool" updates="None" plugin="None"/>
-        <Param name="Save psydat file" val="True" valType="bool" updates="None" plugin="None"/>
-        <Param name="Save hdf5 file" val="False" valType="bool" updates="None" plugin="None"/>
-        <Param name="logging level" val="exp" valType="code" updates="None" plugin="None"/>
-        <Param name="consoleLoggingLevel" val="warning" valType="code" updates="None" plugin="None"/>
-        <Param name="clockFormat" val="float" valType="str" updates="None" plugin="None"/>
-        <Param name="eyetracker" val="None" valType="str" updates="None" plugin="None"/>
-        <Param name="mgMove" val="CONTINUOUS" valType="str" updates="None" plugin="None"/>
-        <Param name="mgBlink" val="MIDDLE_BUTTON" valType="list" updates="None" plugin="None"/>
-        <Param name="mgSaccade" val="0.5" valType="num" updates="None" plugin="None"/>
-        <Param name="keyboardBackend" val="PsychToolbox" valType="str" updates="None" plugin="None"/>
-        <Param name="HTML path" val="" valType="str" updates="None" plugin="None"/>
-    </Settings>
-    <Routines>
-        <Routine name="trial">
-            <RoutineSettingsComponent name="trial" plugin="None">
-                <Param name="name" val="trial" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <TextComponent name="Word_txt" plugin="None">
-                <Param name="name" val="Word_txt" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="3" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="black" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, 0)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="$stimulus" valType="str" updates="set every repeat" plugin="None"/>
-                <Param name="font" val="Courier New" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <KeyboardComponent name="keyboard_resp" plugin="None">
-                <Param name="name" val="keyboard_resp" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="3" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" plugin="None"/>
-                <Param name="registerOn" val="press" valType="str" updates="constant" plugin="None"/>
-                <Param name="allowedKeys" val="'n','m','q','w','e'" valType="list" updates="constant" plugin="None"/>
-                <Param name="store" val="first key" valType="str" updates="constant" plugin="None"/>
-                <Param name="storeCorrect" val="True" valType="bool" updates="constant" plugin="None"/>
-                <Param name="correctAns" val="CorrectAns" valType="str" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="discard previous" val="True" valType="bool" updates="constant" plugin="None"/>
-            </KeyboardComponent>
-            <PolygonComponent name="underline_poly" plugin="None">
-                <Param name="name" val="underline_poly" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="3" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="fillColor" val="$[Col,Col,Col]" valType="str" updates="set every repeat" plugin="None"/>
-                <Param name="lineColor" val="$[Col,Col,Col]" valType="str" updates="set every repeat" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="size" val="(0.075*length/2, 0.001)" valType="list" updates="set every repeat" plugin="None"/>
-                <Param name="pos" val="(0, -0.05)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="anchor" val="center" valType="str" updates="constant" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="shape" val="rectangle" valType="str" updates="None" plugin="None"/>
-                <Param name="nVertices" val="4" valType="int" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="vertices" val="" valType="list" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="lineWidth" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="interpolate" val="linear" valType="str" updates="constant" plugin="None"/>
-                <Param name="lineColorSpace" val="rgb" valType="str" updates="constant" plugin="undefined"/>
-            </PolygonComponent>
-            <CodeComponent name="toggle_Ntrial_text" plugin="None">
-                <Param name="name" val="toggle_Ntrial_text" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Auto-&gt;JS" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="if PILOTING:&#10;    nTrialOpacity = 1&#10;else:&#10;    nTrialOpacity = 0" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="if (PILOTING) {&#10;    nTrialOpacity = 1;&#10;} else {&#10;    nTrialOpacity = 0;&#10;}&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-            <TextComponent name="Ntrial_text" plugin="None">
-                <Param name="name" val="Ntrial_text" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="3" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="nTrialOpacity" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0.95, 0)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="$Ntrial&#10;" valType="str" updates="set every repeat" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <CodeComponent name="poly_trig_resp" plugin="None">
-                <Param name="name" val="poly_trig_resp" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Auto-&gt;JS" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="poly_resp_col = [0, 1, 0] " valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="poly_resp_col = [0, 1, 0] " valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="# check if a response is given and set Trig 1 if it is correct&#10;# draw a green polygon if the response is correct&#10;# draw a red polygon if the respons is wrong&#10;# useful to check online the response&#10;&#10;if keyboard_resp.status == STARTED:&#10;    if (len(theseKeys) &gt; 0 and keyboard_resp.keys == str(CorrectAns)):&#10;        &#10;        RespTrig=99&#10;        poly_resp_col = [0, 1, 0] &#10;&#10;    elif (len(theseKeys) &gt; 0 and keyboard_resp.keys != str(CorrectAns)): # or Trig 0.5 in all other cases&#10;        RespTrig=100&#10;        poly_resp_col = [1, 0, 0] " valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="poly_resp_col = [0, 1, 0];&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="poly_resp_col = [0, 1, 0];&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="if ((keyboard_resp.status === PsychoJS.Status.STARTED)) {&#10;    if (((theseKeys.length &gt; 0) &amp;&amp; (keyboard_resp.keys === CorrectAns.toString()))) {&#10;        RespTrig = 99;&#10;        poly_resp_col = [0, 1, 0];&#10;    } else {&#10;        if (((theseKeys.length &gt; 0) &amp;&amp; (keyboard_resp.keys !== CorrectAns.toString()))) {&#10;            RespTrig = 100;&#10;            poly_resp_col = [1, 0, 0];&#10;        }&#10;    }&#10;}&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-        </Routine>
-        <Routine name="ISI_post">
-            <RoutineSettingsComponent name="ISI_post" plugin="None">
-                <Param name="name" val="ISI_post" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <TextComponent name="ISI_post_txt" plugin="None">
-                <Param name="name" val="ISI_post_txt" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="1.0" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, 0)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <PolygonComponent name="poly_resp" plugin="None">
-                <Param name="name" val="poly_resp" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="1.0" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="fillColor" val="$poly_resp_col" valType="str" updates="set every repeat" plugin="None"/>
-                <Param name="lineColor" val="$poly_resp_col" valType="str" updates="set every repeat" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="size" val="(0.05, 0.1)" valType="list" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, 0)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="anchor" val="center" valType="str" updates="constant" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="shape" val="rectangle" valType="str" updates="None" plugin="None"/>
-                <Param name="nVertices" val="4" valType="int" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="vertices" val="" valType="list" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="lineWidth" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="interpolate" val="linear" valType="str" updates="constant" plugin="None"/>
-                <Param name="lineColorSpace" val="rgb" valType="str" updates="constant" plugin="undefined"/>
-            </PolygonComponent>
-            <CodeComponent name="Ntrial_update" plugin="None">
-                <Param name="name" val="Ntrial_update" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Both" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="Ntrial=Ntrial+1" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-        </Routine>
-        <Routine name="Initial_code">
-            <RoutineSettingsComponent name="Initial_code" plugin="None">
-                <Param name="name" val="Initial_code" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <CodeComponent name="Counterb_code" plugin="None">
-                <Param name="name" val="Counterb_code" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Auto-&gt;JS" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="# Initialize Trials (they will be reinitialized before the real experiment)&#10;Ntrial = 1&#10;&#10;# NOTE! I had to change also from Experiment Settings - Data panel&#10;# the Data field with &quot;ID number&quot;. to generate the correct export name&#10;&#10;subject_nr = int(expInfo.get('Participant ID Number'));&#10;session_nr =  int(expInfo.get('Session Number'));&#10;&#10;## Disabled Respone Finger Counterbalancing&#10;WordFinger = 'index finger'&#10;NonWordFinger = 'middle finger'&#10;WordKey='n'&#10;NonWordKey='m'&#10;&#10;# generate session lists&#10;Sessions = ['Baseline', 'intention-pretest', 'intention-posttest']&#10;# and get current session&#10;Curr_Session = Sessions[session_nr-1]" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="// Error in Python code" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-        </Routine>
-        <Routine name="Instructions2">
-            <RoutineSettingsComponent name="Instructions2" plugin="None">
-                <Param name="name" val="Instructions2" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <TextComponent name="text_2" plugin="None">
-                <Param name="name" val="text_2" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, 0)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="$&quot;For words, press &quot; + str(WordKey) + &quot; with your &quot; + WordFinger + &quot;.\n\nFor non-words, press &quot; +str(NonWordKey) + &quot; with your &quot; + NonWordFinger + &quot;.&quot;" valType="str" updates="set every repeat" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <TextComponent name="text_3" plugin="None">
-                <Param name="name" val="text_3" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, -0.5)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="$&quot;Current Session: &quot; + Curr_Session" valType="str" updates="set every repeat" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <KeyboardComponent name="Instr2_key" plugin="None">
-                <Param name="name" val="Instr2_key" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" plugin="None"/>
-                <Param name="registerOn" val="press" valType="str" updates="constant" plugin="None"/>
-                <Param name="allowedKeys" val="'space'" valType="list" updates="constant" plugin="None"/>
-                <Param name="store" val="nothing" valType="str" updates="constant" plugin="None"/>
-                <Param name="storeCorrect" val="False" valType="bool" updates="constant" plugin="None"/>
-                <Param name="correctAns" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="discard previous" val="True" valType="bool" updates="constant" plugin="None"/>
-            </KeyboardComponent>
-        </Routine>
-        <Routine name="EndRun">
-            <RoutineSettingsComponent name="EndRun" plugin="None">
-                <Param name="name" val="EndRun" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <TextComponent name="EndRun_text1" plugin="None">
-                <Param name="name" val="EndRun_text1" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="4" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, 0)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="This session has ended" valType="str" updates="constant" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <TextComponent name="EndRun_text2" plugin="None">
-                <Param name="name" val="EndRun_text2" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="4" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, -0.5)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="Wait for instructions from the experimenters." valType="str" updates="constant" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.08" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <CodeComponent name="Endrun_code" plugin="None">
-                <Param name="name" val="Endrun_code" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Auto-&gt;JS" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="if session_nr==3:&#10;    continueRoutine=False" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="if ((session_nr === 3)) {&#10;    continueRoutine = false;&#10;}&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-        </Routine>
-        <Routine name="EndExp">
-            <RoutineSettingsComponent name="EndExp" plugin="None">
-                <Param name="name" val="EndExp" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <TextComponent name="EndExp_text1" plugin="None">
-                <Param name="name" val="EndExp_text1" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="3" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, 0)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="The experiment is over.&#10;" valType="str" updates="constant" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <TextComponent name="EndExp_text2" plugin="None">
-                <Param name="name" val="EndExp_text2" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="3" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, -0.5)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="Thank you for participating!" valType="str" updates="constant" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <CodeComponent name="EndExp_code" plugin="None">
-                <Param name="name" val="EndExp_code" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Auto-&gt;JS" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="if session_nr != 3:&#10;    continueRoutine=False" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="if ((session_nr !== 3)) {&#10;    continueRoutine = false;&#10;}&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-        </Routine>
-        <Routine name="BaseInstr2">
-            <RoutineSettingsComponent name="BaseInstr2" plugin="None">
-                <Param name="name" val="BaseInstr2" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <CodeComponent name="BaseInstr2_run" plugin="None">
-                <Param name="name" val="BaseInstr2_run" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Both" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="if Curr_Session!='Baseline':&#10;    continueRoutine=False&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-        </Routine>
-        <Routine name="BaseInstr1">
-            <RoutineSettingsComponent name="BaseInstr1" plugin="None">
-                <Param name="name" val="BaseInstr1" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <TextComponent name="Baseinstr1_t1" plugin="None">
-                <Param name="name" val="Baseinstr1_t1" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, 0)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="Welcome to this experiment!&#10;&#10;Please press 'Space' to continue." valType="str" updates="constant" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <KeyboardComponent name="Baseinstr1_key" plugin="None">
-                <Param name="name" val="Baseinstr1_key" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" plugin="None"/>
-                <Param name="registerOn" val="press" valType="str" updates="constant" plugin="None"/>
-                <Param name="allowedKeys" val="'y','n','left','right','space'" valType="list" updates="constant" plugin="None"/>
-                <Param name="store" val="nothing" valType="str" updates="constant" plugin="None"/>
-                <Param name="storeCorrect" val="False" valType="bool" updates="constant" plugin="None"/>
-                <Param name="correctAns" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="discard previous" val="True" valType="bool" updates="constant" plugin="None"/>
-            </KeyboardComponent>
-            <CodeComponent name="BaseInstr1_run" plugin="None">
-                <Param name="name" val="BaseInstr1_run" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Auto-&gt;JS" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="if Curr_Session!='Baseline':&#10;    continueRoutine=False&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="if ((Curr_Session !== &quot;Baseline&quot;)) {&#10;    continueRoutine = false;&#10;}&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-        </Routine>
-        <Routine name="Fixation">
-            <RoutineSettingsComponent name="Fixation" plugin="None">
-                <Param name="name" val="Fixation" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <TextComponent name="Fix_text" plugin="None">
-                <Param name="name" val="Fix_text" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="$1 + (jitter/1000)" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="1.5" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="black" valType="str" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="1" valType="code" updates="constant" plugin="None"/>
-                <Param name="pos" val="(0, 0)" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="code" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="+" valType="str" updates="constant" plugin="None"/>
-                <Param name="font" val="Courier New" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="code" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="flip" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <CodeComponent name="underline_code" plugin="None">
-                <Param name="name" val="underline_code" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Both" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="Col=0" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="if underline=='yes':&#10;    Col=-1&#10;else:&#10;    Col=0" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-            <CodeComponent name="CorrectAns_code" plugin="None">
-                <Param name="name" val="CorrectAns_code" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Both" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="if stimulus_type=='ong' and corr_resp == 'word':&#10;    CorrectAns = WordKey&#10;elif stimulus_type=='ong' and corr_resp == 'nonword':&#10;    CorrectAns = NonWordKey&#10;elif stimulus_type=='pmcue':&#10;    CorrectAns = corr_resp" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-            <CodeComponent name="Ntrial_code" plugin="None">
-                <Param name="name" val="Ntrial_code" valType="code" updates="None" plugin="None"/>
-                <Param name="Code Type" val="Auto-&gt;JS" valType="str" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="Ntrial_code=1" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Before JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Experiment" val="Ntrial_code = 1;&#10;" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Each JS Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="End JS Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-            </CodeComponent>
-        </Routine>
-        <Routine name="Instr3">
-            <RoutineSettingsComponent name="Instr3" plugin="None">
-                <Param name="name" val="Instr3" valType="code" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceNonSlip" val="False" valType="code" updates="None" plugin="None"/>
-                <Param name="skipIf" val="Curr_Session == 'Baseline'" valType="code" updates="constant" plugin="None"/>
-                <Param name="useWindowParams" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="color" val="$[0,0,0]" valType="color" updates="None" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundImg" val="" valType="str" updates="None" plugin="None"/>
-                <Param name="backgroundFit" val="none" valType="str" updates="None" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="desc" val="" valType="str" updates="constant" plugin="None"/>
-            </RoutineSettingsComponent>
-            <TextComponent name="text" plugin="None">
-                <Param name="name" val="text" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="color" val="white" valType="color" updates="constant" plugin="None"/>
-                <Param name="colorSpace" val="rgb" valType="str" updates="constant" plugin="None"/>
-                <Param name="opacity" val="" valType="num" updates="constant" plugin="None"/>
-                <Param name="pos" val="[0,0]" valType="list" updates="constant" plugin="None"/>
-                <Param name="units" val="from exp settings" valType="str" updates="None" plugin="None"/>
-                <Param name="ori" val="0" valType="num" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="contrast" val="1" valType="num" updates="constant" plugin="None"/>
-                <Param name="validator" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="text" val="If the word is &quot;Blue&quot;, press &quot;Q&quot;&#10;&#10;If the word is &quot;Purple&quot;, press &quot;W&quot;&#10;&#10;If the word is &quot;Red&quot;, press &quot;E&quot;&#10;&#10;Press &quot;Space&quot; to start!" valType="str" updates="constant" plugin="None"/>
-                <Param name="font" val="Arial" valType="str" updates="constant" plugin="None"/>
-                <Param name="draggable" val="False" valType="code" updates="constant" plugin="None"/>
-                <Param name="letterHeight" val="0.1" valType="num" updates="constant" plugin="None"/>
-                <Param name="wrapWidth" val="" valType="num" updates="constant" plugin="None"/>
-                <Param name="flip" val="None" valType="str" updates="constant" plugin="None"/>
-                <Param name="languageStyle" val="LTR" valType="str" updates="None" plugin="None"/>
-            </TextComponent>
-            <KeyboardComponent name="Instr3_key1" plugin="None">
-                <Param name="name" val="Instr3_key1" valType="code" updates="None" plugin="None"/>
-                <Param name="startVal" val="0.0" valType="code" updates="None" plugin="None"/>
-                <Param name="startEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="startType" val="time (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="stopVal" val="" valType="code" updates="constant" plugin="None"/>
-                <Param name="durationEstim" val="" valType="code" updates="None" plugin="None"/>
-                <Param name="stopType" val="duration (s)" valType="str" updates="None" plugin="None"/>
-                <Param name="forceEndRoutine" val="True" valType="bool" updates="constant" plugin="None"/>
-                <Param name="registerOn" val="press" valType="str" updates="constant" plugin="None"/>
-                <Param name="allowedKeys" val="'space'" valType="list" updates="constant" plugin="None"/>
-                <Param name="store" val="nothing" valType="str" updates="constant" plugin="None"/>
-                <Param name="storeCorrect" val="False" valType="bool" updates="constant" plugin="None"/>
-                <Param name="correctAns" val="" valType="str" updates="constant" plugin="None"/>
-                <Param name="saveStartStop" val="True" valType="bool" updates="None" plugin="None"/>
-                <Param name="syncScreenRefresh" val="True" valType="bool" updates="constant" plugin="None"/>
-                <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
-                <Param name="discard previous" val="True" valType="bool" updates="constant" plugin="None"/>
-            </KeyboardComponent>
-        </Routine>
-    </Routines>
-    <Flow>
-        <Routine name="Initial_code"/>
-        <Routine name="BaseInstr1"/>
-        <Routine name="BaseInstr2"/>
-        <Routine name="Instructions2"/>
-        <Routine name="Instr3"/>
-        <LoopInitiator name="trials_loop" plugin="None" loopType="TrialHandler">
-            <Param name="name" val="trials_loop" valType="code" updates="None" plugin="None"/>
-            <Param name="loopType" val="sequential" valType="str" updates="None" plugin="None"/>
-            <Param name="isTrials" val="True" valType="bool" updates="None" plugin="None"/>
-            <Param name="conditionsFile" val="$'PM_List_'+Curr_Session+'.xlsx'" valType="str" updates="None" plugin="None"/>
-            <Param name="nReps" val="1" valType="code" updates="None" plugin="None"/>
-            <Param name="Selected rows" val="1:2" valType="str" updates="None" plugin="None"/>
-            <Param name="random seed" val="" valType="code" updates="None" plugin="None"/>
-            <Param name="conditions" val="None" valType="str" updates="None" plugin="None"/>
-            <Param name="endPoints" val="[0,1]" valType="num" updates="None" plugin="None"/>
-        </LoopInitiator>
-        <Routine name="Fixation"/>
-        <Routine name="trial"/>
-        <Routine name="ISI_post"/>
-        <LoopTerminator name="trials_loop"/>
-        <Routine name="EndRun"/>
-        <Routine name="EndExp"/>
-    </Flow>
+  <Settings>
+    <Param val="use prefs" valType="str" updates="None" name="Audio lib"/>
+    <Param val="" valType="str" updates="None" name="Completed URL"/>
+    <Param val="auto" valType="str" updates="None" name="Data file delimiter"/>
+    <Param val="u'data/%s_%s_%s_%s' % (expInfo['Participant ID Number'], expInfo['Session Number'], expName, expInfo['date'])" valType="code" updates="None" name="Data filename"/>
+    <Param val="True" valType="bool" updates="None" name="Enable Escape"/>
+    <Param val="Thank you for your patience." valType="str" updates="None" name="End Message"/>
+    <Param val="{&quot;Participant ID Number&quot;:&quot;&quot;,&quot;Session Number&quot;:&quot;&quot;}" valType="code" updates="None" name="Experiment info"/>
+    <Param val="True" valType="bool" updates="None" name="Force stereo"/>
+    <Param val="True" valType="bool" updates="None" name="Full-screen window"/>
+    <Param val="" valType="str" updates="None" name="HTML path"/>
+    <Param val="" valType="str" updates="None" name="Incomplete URL"/>
+    <Param val="testMonitor" valType="str" updates="None" name="Monitor"/>
+    <Param val="[]" valType="list" updates="None" name="Resources"/>
+    <Param val="False" valType="bool" updates="None" name="Save csv file"/>
+    <Param val="False" valType="bool" updates="None" name="Save excel file"/>
+    <Param val="False" valType="bool" updates="None" name="Save hdf5 file"/>
+    <Param val="True" valType="bool" updates="None" name="Save log file"/>
+    <Param val="True" valType="bool" updates="None" name="Save psydat file"/>
+    <Param val="True" valType="bool" updates="None" name="Save wide csv file"/>
+    <Param val="1" valType="num" updates="None" name="Screen"/>
+    <Param val="True" valType="bool" updates="None" name="Show info dlg"/>
+    <Param val="False" valType="bool" updates="None" name="Show mouse"/>
+    <Param val="use prefs" valType="str" updates="None" name="Units"/>
+    <Param val="" valType="str" updates="None" name="Use version"/>
+    <Param val="[1440,900]" valType="code" updates="None" name="Window size (pixels)"/>
+    <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+    <Param val="" valType="str" updates="None" name="backgroundImg"/>
+    <Param val="avg" valType="str" updates="None" name="blendMode"/>
+    <Param val="float" valType="str" updates="None" name="clockFormat"/>
+    <Param val="{&quot;thisRow.t&quot;:&quot;priority.CRITICAL&quot;,&quot;expName&quot;:&quot;priority.LOW&quot;}" valType="dict" updates="None" name="colPriority"/>
+    <Param val="$[0,0,0]" valType="str" updates="None" name="color"/>
+    <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+    <Param val="warning" valType="code" updates="None" name="consoleLoggingLevel"/>
+    <Param val="MEG_PROSP1" valType="str" updates="None" name="expName"/>
+    <Param val="" valType="str" updates="None" name="expVersion"/>
+    <Param val="on Sync" valType="str" updates="None" name="exportHTML"/>
+    <Param val="None" valType="str" updates="None" name="eyetracker"/>
+    <Param val="" valType="code" updates="None" name="frameRate"/>
+    <Param val="Attempting to measure frame rate of screen, please wait..." valType="str" updates="None" name="frameRateMsg"/>
+    <Param val="PsychToolbox" valType="str" updates="None" name="keyboardBackend"/>
+    <Param val="exp" valType="code" updates="None" name="logging level"/>
+    <Param val="True" valType="bool" updates="None" name="measureFrameRate"/>
+    <Param val="MIDDLE_BUTTON" valType="list" updates="None" name="mgBlink"/>
+    <Param val="CONTINUOUS" valType="str" updates="None" name="mgMove"/>
+    <Param val="0.5" valType="num" updates="None" name="mgSaccade"/>
+    <Param val="0" valType="code" updates="None" name="runMode"/>
+    <Param val="False" valType="bool" updates="None" name="rush"/>
+    <Param val="time" valType="str" updates="None" name="sortColumns"/>
+    <Param val="pyglet" valType="str" updates="None" name="winBackend"/>
+  </Settings>
+  <Routines>
+    <Routine name="trial">
+      <RoutineSettingsComponent name="trial" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="trial" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="Word_txt" plugin="None">
+        <Param val="black" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Courier New" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="Word_txt" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="3" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$stimulus" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="keyboard_resp" plugin="None">
+        <Param val="'n','m','q','w','e'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="CorrectAns" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="keyboard_resp" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="3" valType="code" updates="constant" name="stopVal"/>
+        <Param val="first key" valType="str" updates="constant" name="store"/>
+        <Param val="True" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <PolygonComponent name="underline_poly" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="$[Col,Col,Col]" valType="str" updates="set every repeat" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="$[Col,Col,Col]" valType="str" updates="set every repeat" name="lineColor"/>
+        <Param val="rgb" valType="str" updates="constant" plugin="undefined" name="lineColorSpace"/>
+        <Param val="1" valType="code" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="underline_poly" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, -0.05)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(0.075*length/2, 0.001)" valType="list" updates="set every repeat" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="3" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <CodeComponent name="toggle_Ntrial_text" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="if PILOTING:&amp;#10;    nTrialOpacity = 1&amp;#10;else:&amp;#10;    nTrialOpacity = 0" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="if (PILOTING) {&amp;#10;    nTrialOpacity = 1;&amp;#10;} else {&amp;#10;    nTrialOpacity = 0;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="toggle_Ntrial_text" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <TextComponent name="Ntrial_text" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="Ntrial_text" valType="code" updates="None" name="name"/>
+        <Param val="nTrialOpacity" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0.95, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="3" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$Ntrial&amp;#10;" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <CodeComponent name="poly_trig_resp" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="poly_resp_col = [0, 1, 0] " valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="poly_resp_col = [0, 1, 0];&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="poly_resp_col = [0, 1, 0];&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="poly_resp_col = [0, 1, 0] " valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="# check if a response is given and set Trig 1 if it is correct&amp;#10;# draw a green polygon if the response is correct&amp;#10;# draw a red polygon if the respons is wrong&amp;#10;# useful to check online the response&amp;#10;&amp;#10;if keyboard_resp.status == STARTED:&amp;#10;    if (len(theseKeys) &gt; 0 and keyboard_resp.keys == str(CorrectAns)):&amp;#10;        &amp;#10;        RespTrig=99&amp;#10;        poly_resp_col = [0, 1, 0] &amp;#10;&amp;#10;    elif (len(theseKeys) &gt; 0 and keyboard_resp.keys != str(CorrectAns)): # or Trig 0.5 in all other cases&amp;#10;        RespTrig=100&amp;#10;        poly_resp_col = [1, 0, 0] " valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="if ((keyboard_resp.status === PsychoJS.Status.STARTED)) {&amp;#10;    if (((theseKeys.length &gt; 0) &amp;&amp; (keyboard_resp.keys === CorrectAns.toString()))) {&amp;#10;        RespTrig = 99;&amp;#10;        poly_resp_col = [0, 1, 0];&amp;#10;    } else {&amp;#10;        if (((theseKeys.length &gt; 0) &amp;&amp; (keyboard_resp.keys !== CorrectAns.toString()))) {&amp;#10;            RespTrig = 100;&amp;#10;            poly_resp_col = [1, 0, 0];&amp;#10;        }&amp;#10;    }&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="poly_trig_resp" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="ISI_post">
+      <RoutineSettingsComponent name="ISI_post" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="ISI_post" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="ISI_post_txt" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="ISI_post_txt" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="1.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <PolygonComponent name="poly_resp" plugin="None">
+        <Param val="center" valType="str" updates="constant" name="anchor"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="$poly_resp_col" valType="str" updates="set every repeat" name="fillColor"/>
+        <Param val="linear" valType="str" updates="constant" name="interpolate"/>
+        <Param val="$poly_resp_col" valType="str" updates="set every repeat" name="lineColor"/>
+        <Param val="rgb" valType="str" updates="constant" plugin="undefined" name="lineColorSpace"/>
+        <Param val="1" valType="code" updates="constant" name="lineWidth"/>
+        <Param val="4" valType="int" updates="constant" name="nVertices"/>
+        <Param val="poly_resp" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="rectangle" valType="str" updates="None" name="shape"/>
+        <Param val="(0.05, 0.1)" valType="list" updates="constant" name="size"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="1.0" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="list" updates="constant" name="vertices"/>
+      </PolygonComponent>
+      <CodeComponent name="Ntrial_update" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Both" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="Ntrial=Ntrial+1" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="Ntrial_update" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="Initial_code">
+      <RoutineSettingsComponent name="Initial_code" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Initial_code" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="Counterb_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="# Initialize Trials (they will be reinitialized before the real experiment)&amp;#10;Ntrial = 1&amp;#10;&amp;#10;# NOTE! I had to change also from Experiment Settings - Data panel&amp;#10;# the Data field with &quot;ID number&quot;. to generate the correct export name&amp;#10;&amp;#10;subject_nr = int(expInfo.get('Participant ID Number'));&amp;#10;session_nr =  int(expInfo.get('Session Number'));&amp;#10;&amp;#10;## Disabled Respone Finger Counterbalancing&amp;#10;WordFinger = 'index finger'&amp;#10;NonWordFinger = 'middle finger'&amp;#10;WordKey='n'&amp;#10;NonWordKey='m'&amp;#10;&amp;#10;# generate session lists&amp;#10;Sessions = ['Baseline', 'intention-pretest', 'intention-posttest']&amp;#10;# and get current session&amp;#10;Curr_Session = Sessions[session_nr-1]" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="// Error in Python code" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="Counterb_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="Instructions2">
+      <RoutineSettingsComponent name="Instructions2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Instructions2" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text_2" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="text_2" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$&quot;For words, press &quot; + str(WordKey) + &quot; with your &quot; + WordFinger + &quot;.\n\nFor non-words, press &quot; +str(NonWordKey) + &quot; with your &quot; + NonWordFinger + &quot;.&quot;" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="text_3" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="text_3" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, -0.5)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="$&quot;Current Session: &quot; + Curr_Session" valType="str" updates="set every repeat" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="Instr2_key" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="Instr2_key" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="nothing" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+    <Routine name="EndRun">
+      <RoutineSettingsComponent name="EndRun" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="EndRun" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="EndRun_text1" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="EndRun_text1" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="4" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="This session has ended" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="EndRun_text2" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.08" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="EndRun_text2" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, -0.5)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="4" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Wait for instructions from the experimenters." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <CodeComponent name="Endrun_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="if session_nr==3:&amp;#10;    continueRoutine=False" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="if ((session_nr === 3)) {&amp;#10;    continueRoutine = false;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="Endrun_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="EndExp">
+      <RoutineSettingsComponent name="EndExp" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="EndExp" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="EndExp_text1" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="EndExp_text1" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="3" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="The experiment is over.&amp;#10;" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <TextComponent name="EndExp_text2" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="EndExp_text2" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, -0.5)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="3" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Thank you for participating!" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <CodeComponent name="EndExp_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="if session_nr != 3:&amp;#10;    continueRoutine=False" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="if ((session_nr !== 3)) {&amp;#10;    continueRoutine = false;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="EndExp_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="BaseInstr2">
+      <RoutineSettingsComponent name="BaseInstr2" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="BaseInstr2" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <CodeComponent name="BaseInstr2_run" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Both" valType="str" updates="None" name="Code Type"/>
+        <Param val="if Curr_Session!='Baseline':&amp;#10;    continueRoutine=False&amp;#10;" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="BaseInstr2_run" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="BaseInstr1">
+      <RoutineSettingsComponent name="BaseInstr1" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="BaseInstr1" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="Baseinstr1_t1" plugin="None">
+        <Param val="white" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="Baseinstr1_t1" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="Welcome to this experiment!&amp;#10;&amp;#10;Please press 'Space' to continue." valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="Baseinstr1_key" plugin="None">
+        <Param val="'y','n','left','right','space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="Baseinstr1_key" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="nothing" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+      <CodeComponent name="BaseInstr1_run" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="if Curr_Session!='Baseline':&amp;#10;    continueRoutine=False&amp;#10;" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="if ((Curr_Session !== &quot;Baseline&quot;)) {&amp;#10;    continueRoutine = false;&amp;#10;}&amp;#10;" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="BaseInstr1_run" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="Fixation">
+      <RoutineSettingsComponent name="Fixation" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Fixation" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="Fix_text" plugin="None">
+        <Param val="black" valType="str" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="1.5" valType="code" updates="None" name="durationEstim"/>
+        <Param val="" valType="str" updates="constant" name="flip"/>
+        <Param val="Courier New" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="code" updates="constant" name="letterHeight"/>
+        <Param val="Fix_text" valType="code" updates="None" name="name"/>
+        <Param val="1" valType="code" updates="constant" name="opacity"/>
+        <Param val="0" valType="code" updates="constant" name="ori"/>
+        <Param val="(0, 0)" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="$1 + (jitter/1000)" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="+" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="code" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <CodeComponent name="underline_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="Col=0" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="if underline=='yes':&amp;#10;    Col=-1&amp;#10;else:&amp;#10;    Col=0" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Both" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="underline_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="CorrectAns_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="if stimulus_type=='ong' and corr_resp == 'word':&amp;#10;    CorrectAns = WordKey&amp;#10;elif stimulus_type=='ong' and corr_resp == 'nonword':&amp;#10;    CorrectAns = NonWordKey&amp;#10;elif stimulus_type=='pmcue':&amp;#10;    CorrectAns = corr_resp" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Both" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="CorrectAns_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+      <CodeComponent name="Ntrial_code" plugin="None">
+        <Param val="" valType="extendedCode" updates="constant" name="Before Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Before JS Experiment"/>
+        <Param val="Ntrial_code=1" valType="extendedCode" updates="constant" name="Begin Experiment"/>
+        <Param val="Ntrial_code = 1;&amp;#10;" valType="extendedCode" updates="constant" name="Begin JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Begin Routine"/>
+        <Param val="Auto-&gt;JS" valType="str" updates="None" name="Code Type"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="Each JS Frame"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Experiment"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End JS Routine"/>
+        <Param val="" valType="extendedCode" updates="constant" name="End Routine"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="Ntrial_code" valType="code" updates="None" name="name"/>
+      </CodeComponent>
+    </Routine>
+    <Routine name="Instr3">
+      <RoutineSettingsComponent name="Instr3" plugin="None">
+        <Param val="none" valType="str" updates="None" name="backgroundFit"/>
+        <Param val="" valType="str" updates="None" name="backgroundImg"/>
+        <Param val="$[0,0,0]" valType="color" updates="None" name="color"/>
+        <Param val="rgb" valType="str" updates="None" name="colorSpace"/>
+        <Param val="" valType="str" updates="constant" name="desc"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="False" valType="code" updates="None" name="forceNonSlip"/>
+        <Param val="Instr3" valType="code" updates="None" name="name"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="Curr_Session == 'Baseline'" valType="code" updates="constant" name="skipIf"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="False" valType="bool" updates="None" name="useWindowParams"/>
+      </RoutineSettingsComponent>
+      <TextComponent name="text" plugin="None">
+        <Param val="white" valType="color" updates="constant" name="color"/>
+        <Param val="rgb" valType="str" updates="constant" name="colorSpace"/>
+        <Param val="1" valType="num" updates="constant" name="contrast"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="False" valType="code" updates="constant" name="draggable"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="None" valType="str" updates="constant" name="flip"/>
+        <Param val="Arial" valType="str" updates="constant" name="font"/>
+        <Param val="LTR" valType="str" updates="None" name="languageStyle"/>
+        <Param val="0.1" valType="num" updates="constant" name="letterHeight"/>
+        <Param val="text" valType="code" updates="None" name="name"/>
+        <Param val="" valType="num" updates="constant" name="opacity"/>
+        <Param val="0" valType="num" updates="constant" name="ori"/>
+        <Param val="[0,0]" valType="list" updates="constant" name="pos"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="True" valType="bool" updates="None" name="syncScreenRefresh"/>
+        <Param val="If the word is &quot;Blue&quot;, press &quot;Q&quot;&amp;#10;&amp;#10;If the word is &quot;Purple&quot;, press &quot;W&quot;&amp;#10;&amp;#10;If the word is &quot;Red&quot;, press &quot;E&quot;&amp;#10;&amp;#10;Press &quot;Space&quot; to start!" valType="str" updates="constant" name="text"/>
+        <Param val="from exp settings" valType="str" updates="None" name="units"/>
+        <Param val="" valType="code" updates="None" name="validator"/>
+        <Param val="" valType="num" updates="constant" name="wrapWidth"/>
+      </TextComponent>
+      <KeyboardComponent name="Instr3_key1" plugin="None">
+        <Param val="'space'" valType="list" updates="constant" name="allowedKeys"/>
+        <Param val="" valType="str" updates="constant" name="correctAns"/>
+        <Param val="False" valType="bool" updates="None" name="disabled"/>
+        <Param val="True" valType="bool" updates="constant" name="discard previous"/>
+        <Param val="" valType="code" updates="None" name="durationEstim"/>
+        <Param val="True" valType="bool" updates="constant" name="forceEndRoutine"/>
+        <Param val="Instr3_key1" valType="code" updates="None" name="name"/>
+        <Param val="press" valType="str" updates="constant" name="registerOn"/>
+        <Param val="True" valType="bool" updates="None" name="saveStartStop"/>
+        <Param val="" valType="code" updates="None" name="startEstim"/>
+        <Param val="time (s)" valType="str" updates="None" name="startType"/>
+        <Param val="0.0" valType="code" updates="None" name="startVal"/>
+        <Param val="duration (s)" valType="str" updates="None" name="stopType"/>
+        <Param val="" valType="code" updates="constant" name="stopVal"/>
+        <Param val="nothing" valType="str" updates="constant" name="store"/>
+        <Param val="False" valType="bool" updates="constant" name="storeCorrect"/>
+        <Param val="True" valType="bool" updates="constant" name="syncScreenRefresh"/>
+      </KeyboardComponent>
+    </Routine>
+  </Routines>
+  <Flow>
+    <Routine name="Initial_code"/>
+    <Routine name="BaseInstr1"/>
+    <Routine name="BaseInstr2"/>
+    <Routine name="Instructions2"/>
+    <Routine name="Instr3"/>
+    <LoopInitiator loopType="TrialHandler" name="trials_loop">
+      <Param name="Selected rows" updates="None" val="1:2" valType="str"/>
+      <Param name="conditions" updates="None" val="None" valType="str"/>
+      <Param name="conditionsFile" updates="None" val="$'PSYC378_'+Curr_Session+'.xlsx'" valType="str"/>
+      <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
+      <Param name="isTrials" updates="None" val="True" valType="bool"/>
+      <Param name="loopType" updates="None" val="sequential" valType="str"/>
+      <Param name="nReps" updates="None" val="1" valType="code"/>
+      <Param name="name" updates="None" val="trials_loop" valType="code"/>
+      <Param name="random seed" updates="None" val="" valType="code"/>
+    </LoopInitiator>
+    <Routine name="Fixation"/>
+    <Routine name="trial"/>
+    <Routine name="ISI_post"/>
+    <LoopTerminator name="trials_loop"/>
+    <Routine name="EndRun"/>
+    <Routine name="EndExp"/>
+  </Flow>
 </PsychoPy2experiment>
