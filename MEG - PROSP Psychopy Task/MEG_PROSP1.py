@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Mon Nov 16 22:46:57 2026
+    on Tue Nov 17 10:05:49 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -884,7 +884,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     continueRoutine = True
     # update component parameters for each repeat
     text_2.setText("For words, press " + str(WordKey) + " with your " + WordFinger + ".\n\nFor non-words, press " +str(NonWordKey) + " with your " + NonWordFinger + ".")
-    text_3.setText("Current Session = " + Curr_Session)
+    text_3.setText("Current Session: " + Curr_Session)
     # create starting attributes for Instr2_key
     Instr2_key.keys = []
     Instr2_key.rt = []
@@ -1183,7 +1183,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         extraInfo=expInfo, 
         originPath=-1, 
         trialList=data.importConditions(
-        'PM_List_'+Curr_Session+'.xlsx', 
+        'PSYC378_'+Curr_Session+'.xlsx', 
         selection='1:2'
     )
     , 
