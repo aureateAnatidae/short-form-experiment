@@ -1,7 +1,8 @@
-Both session number and participant id start indexing at 1
+Both Participant ID Number and Session Number index starting at 1
 
 
-Session 1 is always the baseline
+Session 1: Baseline; Lexical Decision without PM Task
 
+Session 2: Pretest; Lexical Decision with PM Task
 
-Session 2 and 3 alternate between intention and monitoring depending on participant ID
+Session 3: Posttest; Same as Pretest
