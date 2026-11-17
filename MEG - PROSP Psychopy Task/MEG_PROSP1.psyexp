@@ -892,7 +892,7 @@
       <Param name="conditionsFile" updates="None" val="$'PSYC378_'+Curr_Session+'.xlsx'" valType="str"/>
       <Param name="endPoints" updates="None" val="[0, 1]" valType="num"/>
       <Param name="isTrials" updates="None" val="True" valType="bool"/>
-      <Param name="loopType" updates="None" val="fullRandom" valType="str"/>
+      <Param name="loopType" updates="None" val="random" valType="str"/>
       <Param name="nReps" updates="None" val="1" valType="code"/>
       <Param name="name" updates="None" val="trials_loop" valType="code"/>
       <Param name="random seed" updates="None" val="42" valType="code"/>
