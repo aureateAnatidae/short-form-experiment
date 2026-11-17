@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Thu Nov  5 11:31:58 2026
+    on Mon Nov 16 22:46:57 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -45,8 +45,8 @@ expVersion = ''
 runAtExit = []
 # information about this experiment
 expInfo = {
-    'session': '',
-    'ID number': '',
+    'Participant ID Number': '',
+    'Session Number': '',
     'date|hid': data.getDateStr(),
     'expName|hid': expName,
     'expVersion|hid': expVersion,
@@ -119,7 +119,7 @@ def setupData(expInfo, dataDir=None):
     # data file name stem = absolute path + name; later add .psyexp, .csv, .log, etc
     if dataDir is None:
         dataDir = _thisDir
-    filename = u'data/%s_%s_%s_%s' % (expInfo['ID number'], expInfo['session'], expName, expInfo['date'])
+    filename = u'data/%s_%s_%s_%s' % (expInfo['Participant ID Number'], expInfo['Session Number'], expName, expInfo['date'])
     # make sure filename is relative to dataDir
     if os.path.isabs(filename):
         dataDir = os.path.commonprefix([dataDir, filename])
@@ -375,68 +375,25 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     
     # --- Initialize components for Routine "Initial_code" ---
     # Run 'Begin Experiment' code from Counterb_code
-    # Initialize Trials (they will be reinitialized before the 
-    # real experiment)
+    # Initialize Trials (they will be reinitialized before the real experiment)
     Ntrial = 1
     
-    # Initialize counterbalancing
     # NOTE! I had to change also from Experiment Settings - Data panel
     # the Data field with "ID number". to generate the correct export name
     
-    subject_nr = int(expInfo.get('ID number'));
-    session_nr =  int(expInfo.get('session'));
+    subject_nr = int(expInfo.get('Participant ID Number'));
+    session_nr =  int(expInfo.get('Session Number'));
     
-    # determine conditions for var 1 (i.e., PM list)
-    var1_cond = ['intention', 'monitoring']
-    # determine conditions for var 2 (i.e., finger for "word" response)
-    var2_cond = ['middle finger', 'index finger']
-    
-    ## Create possible combinations of levels of variable 1 and variable 2.
-    combination = [(x,y) for x in var2_cond for y in var1_cond];
-    
-    tot_levels = len(combination);
-    
-    
-    ## Assign the subject at the appropriate combination of levels
-    #  Example with 2 x 2
-    #  subject    1 2 3 4 5 6 7 8
-    #  balancing  A B C D A B C D
-    
-    tot_levels = len(combination);
-    
-    # k can assume tot_levels values (from 0 to tot_levels -1). Can therefore be used to randomise.
-    import math;
-    # note the -1 it is because index start with 0
-    k = subject_nr - (tot_levels*(math.floor(subject_nr/tot_levels))) - 1;
-    
-    curr_comb = combination[int(k)]
-    
-    ## Disable Counterbalancing
-    # retrieve first element to determine the list
-    # WordFinger = curr_comb[0]
-    # SecondSession = curr_comb[1]
-    
+    ## Disabled Respone Finger Counterbalancing
     WordFinger = 'index finger'
-    
-    if WordFinger == 'index finger':
-        NonWordFinger = 'middle finger'
-        WordKey='n'
-        NonWordKey='m'
-    if WordFinger == 'middle finger':
-        NonWordFinger ='index finger'
-        WordKey='m'
-        NonWordKey='n'
-    
-    ## Disable Monitoring
-    #if SecondSession=='intention':
-    #    ThirdSession='monitoring'
-    #elif SecondSession=='monitoring':
-    #    ThirdSession='intention'
+    NonWordFinger = 'middle finger'
+    WordKey='n'
+    NonWordKey='m'
     
     # generate session lists
-    Sessions = ['Baseline', 'intention']
+    Sessions = ['Baseline', 'intention-pretest', 'intention-posttest']
     # and get current session
-    Curr_Session = Sessions[ session_nr-1 ]
+    Curr_Session = Sessions[session_nr-1]
     
     # --- Initialize components for Routine "BaseInstr1" ---
     Baseinstr1_t1 = visual.TextStim(win=win, name='Baseinstr1_t1',
@@ -506,13 +463,18 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         lineWidth=1,
         colorSpace='rgb', lineColor='white', fillColor='white',
         opacity=1, depth=-2.0, interpolate=True)
+    # Run 'Begin Experiment' code from toggle_Ntrial_text
+    if PILOTING:
+        nTrialOpacity = 1
+    else:
+        nTrialOpacity = 0
     Ntrial_text = visual.TextStim(win=win, name='Ntrial_text',
         text='',
         font='Arial',
         pos=(0.95, 0), draggable=False, height=0.1, wrapWidth=None, ori=0, 
-        color='white', colorSpace='rgb', opacity=1, 
+        color='white', colorSpace='rgb', opacity=nTrialOpacity, 
         languageStyle='LTR',
-        depth=-3.0);
+        depth=-4.0);
     # Run 'Begin Experiment' code from poly_trig_resp
     poly_resp_col = [0, 1, 0] 
     
@@ -1092,7 +1054,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     thisExp.addData('Instr3.started', Instr3.tStart)
     Instr3.maxDuration = None
     # skip Routine Instr3 if its 'Skip if' condition is True
-    Instr3.skipped = continueRoutine and not (Curr_Session != 'intention')
+    Instr3.skipped = continueRoutine and not (Curr_Session == 'Baseline')
     continueRoutine = Instr3.skipped
     # keep track of which components have finished
     Instr3Components = Instr3.components
@@ -1222,7 +1184,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
         originPath=-1, 
         trialList=data.importConditions(
         'PM_List_'+Curr_Session+'.xlsx', 
-        selection='1:9'
+        selection='1:2'
     )
     , 
         seed=None, 
@@ -1963,7 +1925,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 EndRun_text2.status = FINISHED
                 EndRun_text2.setAutoDraw(False)
         # Run 'Each Frame' code from Endrun_code
-        if session_nr==2:
+        if session_nr==3:
             continueRoutine=False
         
         # check for quit (typically the Esc key)
@@ -2125,7 +2087,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
                 EndExp_text2.status = FINISHED
                 EndExp_text2.setAutoDraw(False)
         # Run 'Each Frame' code from EndExp_code
-        if session_nr != 2:
+        if session_nr != 3:
             continueRoutine=False
         
         # check for quit (typically the Esc key)
