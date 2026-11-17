@@ -891,7 +891,7 @@
             <Param name="isTrials" val="True" valType="bool" updates="None" plugin="None"/>
             <Param name="conditionsFile" val="$'PSYC378_'+Curr_Session+'.xlsx'" valType="str" updates="None" plugin="None"/>
             <Param name="nReps" val="1" valType="code" updates="None" plugin="None"/>
-            <Param name="Selected rows" val="1:2" valType="str" updates="None" plugin="None"/>
+            <Param name="Selected rows" val="1:51" valType="str" updates="None" plugin="None"/>
             <Param name="random seed" val="" valType="code" updates="None" plugin="None"/>
             <Param name="conditions" val="None" valType="str" updates="None" plugin="None"/>
             <Param name="endPoints" val="[0,1]" valType="num" updates="None" plugin="None"/>
