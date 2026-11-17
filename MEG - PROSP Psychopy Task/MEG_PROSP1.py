@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Tue Nov 17 11:17:52 2026
+    on Tue Nov 17 12:18:51 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -378,6 +378,14 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # Initialize Trials (they will be reinitialized before the real experiment)
     Ntrial = 1
     
+    # Change number of trials based off of rows in spreadsheet read, depending on if piloting or not.
+    print(PILOTING)
+    
+    if PILOTING:
+        trialRowRange = "0:10"
+    else:
+        trialRowRange = "0:50"
+    
     # NOTE! I had to change also from Experiment Settings - Data panel
     # the Data field with "ID number". to generate the correct export name
     
@@ -426,7 +434,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     
     # --- Initialize components for Routine "Instr3" ---
     text = visual.TextStim(win=win, name='text',
-        text='If the word is "Blue", press "Q"\n\nIf the word is "Purple", press "W"\n\nIf the word is "Red", press "E"\n\nPress "Space" to start!',
+        text='If the word is "Blue", press "Q"\n\nIf the word is "Purple", press "W"\n\nIf the word is "Green", press "E"\n\nPress "Space" to start!',
         font='Arial',
         pos=[0,0], draggable=False, height=0.1, wrapWidth=None, ori=0.0, 
         color='white', colorSpace='rgb', opacity=None, 
@@ -1179,15 +1187,15 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     trials_loop = data.TrialHandler2(
         name='trials_loop',
         nReps=1, 
-        method='sequential', 
+        method='random', 
         extraInfo=expInfo, 
         originPath=-1, 
         trialList=data.importConditions(
         'PSYC378_'+Curr_Session+'.xlsx', 
-        selection='1:51'
+        selection=trialRowRange
     )
     , 
-        seed=None, 
+        seed=42, 
         isTrials=True, 
     )
     thisExp.addLoop(trials_loop)  # add the loop to the experiment

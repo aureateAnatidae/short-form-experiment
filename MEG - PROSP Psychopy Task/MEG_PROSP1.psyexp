@@ -9,7 +9,7 @@
         <Param name="Incomplete URL" val="" valType="str" updates="None" plugin="None"/>
         <Param name="End Message" val="Thank you for your patience." valType="str" updates="None" plugin="None"/>
         <Param name="Resources" val="[]" valType="list" updates="None" plugin="None"/>
-        <Param name="runMode" val="1" valType="code" updates="None" plugin="None"/>
+        <Param name="runMode" val="0" valType="code" updates="None" plugin="None"/>
         <Param name="Use version" val="" valType="str" updates="None" plugin="None"/>
         <Param name="Enable Escape" val="True" valType="bool" updates="None" plugin="None"/>
         <Param name="rush" val="False" valType="bool" updates="None" plugin="None"/>
@@ -320,7 +320,7 @@
                 <Param name="Code Type" val="Auto-&gt;JS" valType="str" updates="None" plugin="None"/>
                 <Param name="disabled" val="False" valType="bool" updates="None" plugin="None"/>
                 <Param name="Before Experiment" val="" valType="extendedCode" updates="constant" plugin="None"/>
-                <Param name="Begin Experiment" val="# Initialize Trials (they will be reinitialized before the real experiment)&#10;Ntrial = 1&#10;&#10;# Change number of trials based off of rows in spreadsheet read, depending on if piloting or not.&#10;if PILOTING:&#10;    trialRowRange = &quot;0:10&quot;&#10;else:&#10;    trialRowRange = &quot;0:50&quot;&#10;&#10;# NOTE! I had to change also from Experiment Settings - Data panel&#10;# the Data field with &quot;ID number&quot;. to generate the correct export name&#10;&#10;subject_nr = int(expInfo.get('Participant ID Number'));&#10;session_nr =  int(expInfo.get('Session Number'));&#10;&#10;## Disabled Respone Finger Counterbalancing&#10;WordFinger = 'pointer / index finger'&#10;NonWordFinger = 'middle finger'&#10;WordKey='n'&#10;NonWordKey='m'&#10;&#10;# generate session lists&#10;Sessions = ['Baseline', 'intention-pretest', 'intention-posttest']&#10;# and get current session&#10;Curr_Session = Sessions[session_nr-1]" valType="extendedCode" updates="constant" plugin="None"/>
+                <Param name="Begin Experiment" val="# Initialize Trials (they will be reinitialized before the real experiment)&#10;Ntrial = 1&#10;&#10;# Change number of trials based off of rows in spreadsheet read, depending on if piloting or not.&#10;print(PILOTING)&#10;&#10;if PILOTING:&#10;    trialRowRange = &quot;0:10&quot;&#10;else:&#10;    trialRowRange = &quot;0:50&quot;&#10;&#10;# NOTE! I had to change also from Experiment Settings - Data panel&#10;# the Data field with &quot;ID number&quot;. to generate the correct export name&#10;&#10;subject_nr = int(expInfo.get('Participant ID Number'));&#10;session_nr =  int(expInfo.get('Session Number'));&#10;&#10;## Disabled Respone Finger Counterbalancing&#10;WordFinger = 'pointer / index finger'&#10;NonWordFinger = 'middle finger'&#10;WordKey='n'&#10;NonWordKey='m'&#10;&#10;# generate session lists&#10;Sessions = ['Baseline', 'intention-pretest', 'intention-posttest']&#10;# and get current session&#10;Curr_Session = Sessions[session_nr-1]" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="Begin Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="Each Frame" val="" valType="extendedCode" updates="constant" plugin="None"/>
                 <Param name="End Routine" val="" valType="extendedCode" updates="constant" plugin="None"/>
@@ -891,7 +891,7 @@
             <Param name="isTrials" val="True" valType="bool" updates="None" plugin="None"/>
             <Param name="conditionsFile" val="$'PSYC378_'+Curr_Session+'.xlsx'" valType="str" updates="None" plugin="None"/>
             <Param name="nReps" val="1" valType="code" updates="None" plugin="None"/>
-            <Param name="Selected rows" val="trialRowRange" valType="str" updates="None" plugin="None"/>
+            <Param name="Selected rows" val="$trialRowRange" valType="str" updates="None" plugin="None"/>
             <Param name="random seed" val="42" valType="code" updates="None" plugin="None"/>
             <Param name="conditions" val="None" valType="str" updates="None" plugin="None"/>
             <Param name="endPoints" val="[0,1]" valType="num" updates="None" plugin="None"/>
