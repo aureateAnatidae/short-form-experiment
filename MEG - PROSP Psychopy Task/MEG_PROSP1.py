@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Tue Nov 17 10:09:40 2026
+    on Tue Nov 17 11:17:52 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -385,7 +385,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     session_nr =  int(expInfo.get('Session Number'));
     
     ## Disabled Respone Finger Counterbalancing
-    WordFinger = 'index finger'
+    WordFinger = 'pointer / index finger'
     NonWordFinger = 'middle finger'
     WordKey='n'
     NonWordKey='m'
