@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Tue Nov 17 12:18:51 2026
+    on Thu Nov 19 09:43:01 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -402,6 +402,12 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     Sessions = ['Baseline', 'intention-pretest', 'intention-posttest']
     # and get current session
     Curr_Session = Sessions[session_nr-1]
+    
+    if PILOTING:
+        pass
+    else:
+        if Curr_Session == 'Baseline':
+            trialRowRange = "0:20"
     
     # --- Initialize components for Routine "BaseInstr1" ---
     Baseinstr1_t1 = visual.TextStim(win=win, name='Baseinstr1_t1',
