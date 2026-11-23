@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Thu Nov 19 09:43:01 2026
+    on Sun Nov 22 18:52:44 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -129,7 +129,7 @@ def setupData(expInfo, dataDir=None):
     thisExp = data.ExperimentHandler(
         name=expName, version=expVersion,
         extraInfo=expInfo, runtimeInfo=None,
-        originPath='/home/sam/Documents/GitHub/short-form-experiment/MEG - PROSP Psychopy Task/MEG_PROSP1.py',
+        originPath='/home/auAn/course/PSYC378/MEG - PROSP Psychopy Task/MEG_PROSP1.py',
         savePickle=True, saveWideText=True,
         dataFileName=dataDir + os.sep + filename, sortColumns='time'
     )
@@ -389,8 +389,8 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # NOTE! I had to change also from Experiment Settings - Data panel
     # the Data field with "ID number". to generate the correct export name
     
-    subject_nr = int(expInfo.get('Participant ID Number'));
-    session_nr =  int(expInfo.get('Session Number'));
+    subject_nr = int(expInfo['Participant ID Number'])
+    session_nr =  int(expInfo['Session Number'])
     
     ## Disabled Respone Finger Counterbalancing
     WordFinger = 'pointer / index finger'
@@ -401,7 +401,8 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     # generate session lists
     Sessions = ['Baseline', 'intention-pretest', 'intention-posttest']
     # and get current session
-    Curr_Session = Sessions[session_nr-1]
+    session_index = session_nr - 1
+    Curr_Session = Sessions[session_index]
     
     if PILOTING:
         pass
