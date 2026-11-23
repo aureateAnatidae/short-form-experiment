@@ -21,7 +21,7 @@
         <Param name="Full-screen window" val="True" valType="bool" updates="None" plugin="None"/>
         <Param name="Window size (pixels)" val="[1440,900]" valType="code" updates="None" plugin="None"/>
         <Param name="Show mouse" val="False" valType="bool" updates="None" plugin="None"/>
-        <Param name="Units" val="use prefs" valType="str" updates="None" plugin="None"/>
+        <Param name="Units" val="norm" valType="str" updates="None" plugin="None"/>
         <Param name="color" val="$[0,0,0]" valType="str" updates="None" plugin="None"/>
         <Param name="blendMode" val="avg" valType="str" updates="None" plugin="None"/>
         <Param name="colorSpace" val="rgb" valType="str" updates="None" plugin="None"/>

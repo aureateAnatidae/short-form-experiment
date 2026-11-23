@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """
 This experiment was created using PsychoPy3 Experiment Builder (v2026.2.5),
-    on Sun Nov 22 18:52:44 2026
+    on Sun Nov 22 19:52:20 2026
 If you publish work using this script the most relevant publication is:
 
     Peirce J, Gray JR, Simpson S, MacAskill M, Höchenberger R, Sogo H, Kastman E, Lindeløv JK. (2019) 
@@ -129,7 +129,7 @@ def setupData(expInfo, dataDir=None):
     thisExp = data.ExperimentHandler(
         name=expName, version=expVersion,
         extraInfo=expInfo, runtimeInfo=None,
-        originPath='/home/auAn/course/PSYC378/MEG - PROSP Psychopy Task/MEG_PROSP1.py',
+        originPath='/home/auAn/course/PSYC378/MEG_PROSP1.py',
         savePickle=True, saveWideText=True,
         dataFileName=dataDir + os.sep + filename, sortColumns='time'
     )
@@ -203,7 +203,7 @@ def setupWindow(expInfo=None, win=None):
             monitor='testMonitor', color=[0,0,0], colorSpace='rgb',
             backgroundImage='', backgroundFit='none',
             blendMode='avg', useFBO=True,
-            units=None,
+            units='norm',
             checkTiming=False  # we're going to do this ourselves in a moment
         )
     else:
@@ -212,7 +212,7 @@ def setupWindow(expInfo=None, win=None):
         win.colorSpace = 'rgb'
         win.backgroundImage = ''
         win.backgroundFit = 'none'
-        win.units = None
+        win.units = 'norm'
     if expInfo is not None:
         # get/measure frame rate if not already in expInfo
         if win._monitorFrameRate is None:
@@ -898,7 +898,7 @@ def run(expInfo, thisExp, win, globalClock=None, thisSession=None):
     Instructions2.status = NOT_STARTED
     continueRoutine = True
     # update component parameters for each repeat
-    text_2.setText("For words, press " + str(WordKey) + " with your " + WordFinger + ".\n\nFor non-words, press " +str(NonWordKey) + " with your " + NonWordFinger + ".")
+    text_2.setText("For words, press " + WordKey + " with your " + WordFinger + ".\n\nFor non-words, press " + NonWordKey + " with your " + NonWordFinger + ".")
     text_3.setText("Current Session: " + Curr_Session)
     # create starting attributes for Instr2_key
     Instr2_key.keys = []
