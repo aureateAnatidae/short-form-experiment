@@ -16,6 +16,7 @@ let expName = 'MEG_PROSP1';  // from the Builder filename that created this scri
 let expInfo = {
     'Participant ID Number': '',
     'Session Number': '',
+    'Condition': '',
 };
 let PILOTING = util.getUrlParameters().has('__pilotToken');
 
@@ -127,9 +128,9 @@ async function updateInfo() {
 
 var Initial_codeClock;
 var Ntrial;
-var trialRowRange;
 var subject_nr;
 var session_nr;
+var condition_nr;
 var WordFinger;
 var NonWordFinger;
 var WordKey;
@@ -137,6 +138,9 @@ var NonWordKey;
 var Sessions;
 var session_index;
 var Curr_Session;
+var trialRowRangeArray;
+var trialRowIndex;
+var trialRowRange;
 var BaseInstr1Clock;
 var Baseinstr1_t1;
 var Baseinstr1_key;
@@ -176,13 +180,9 @@ async function experimentInit() {
   // Run 'Begin Experiment' code from Counterb_code
   Ntrial = 1;
   console.log(PILOTING);
-  if (PILOTING) {
-      trialRowRange = "0:10";
-  } else {
-      trialRowRange = "0:50";
-  }
   subject_nr = Number.parseInt(expInfo["Participant ID Number"]);
   session_nr = Number.parseInt(expInfo["Session Number"]);
+  condition_nr = Number.parseInt(expInfo["Condition"]);
   WordFinger = "pointer / index finger";
   NonWordFinger = "middle finger";
   WordKey = "n";
@@ -191,10 +191,13 @@ async function experimentInit() {
   session_index = (session_nr - 1);
   Curr_Session = Sessions[session_index];
   if (PILOTING) {
+      trialRowRangeArray = ["0:10", "10:20"];
+      trialRowIndex = (condition_nr - 1);
+      trialRowRange = trialRowRangeArray[trialRowIndex];
   } else {
-      if ((Curr_Session === "Baseline")) {
-          trialRowRange = "0:20";
-      }
+      trialRowRangeArray = ["0:40", "51:90"];
+      trialRowIndex = (condition_nr - 1);
+      trialRowRange = trialRowRangeArray[trialRowIndex];
   }
   
   // Initialize components for Routine "BaseInstr1"
