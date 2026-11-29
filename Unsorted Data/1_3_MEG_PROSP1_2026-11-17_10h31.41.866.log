@@ -1,0 +1,1589 @@
+6.4941 	WARNING 	User requested fullscreen with size [1440  900], but screen is actually [2256, 1504]. Using actual size
+6.6330 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fef76d9dc10>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fef76d9dbe0>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x7fef76b6b410>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([2256, 1504]), stencilBits=0, stereo=False, title='PsychoPy', units='norm', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+6.6331 	EXP 	window1: backgroundImage = ''
+6.6331 	EXP 	window1: backgroundFit = 'none'
+6.6789 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+6.6790 	EXP 	window1: recordFrameIntervals = False
+6.8147 	EXP 	window1: recordFrameIntervals = True
+8.4820 	EXP 	window1: recordFrameIntervals = False
+8.4821 	EXP 	Screen (0) actual frame rate measured at 60.02Hz
+8.4937 	EXP 	MEG_PROSP1: status = STARTED
+8.5294 	EXP 	Created Baseinstr1_t1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='Baseinstr1_t1', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='norm', win=Window(...), wrapWidth=1)
+8.5304 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+8.5310 	EXP 	Created text_3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_3', opacity=1, ori=0, pos=array([ 0. , -0.5]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+8.5375 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='norm', win=Window(...), wrapWidth=1)
+8.5434 	EXP 	Created Fix_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Courier New', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='Fix_text', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='norm', win=Window(...), wrapWidth=1)
+8.5441 	EXP 	Created Word_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Courier New', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='Word_txt', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+8.5451 	EXP 	Created underline_poly = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-2.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1, name='underline_poly', opacity=1, ori=0.0, pos=array([ 0.  , -0.05]), size=array([1., 1.]), units='norm', vertices=ndarray(...), win=Window(...))
+8.5457 	EXP 	Created Ntrial_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='Ntrial_text', opacity=0, ori=0, pos=array([0.95, 0.  ]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+8.5466 	EXP 	Created ISI_post_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='ISI_post_txt', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+8.5475 	EXP 	Created poly_resp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-1.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1, name='poly_resp', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.1 ]), units='norm', vertices=ndarray(...), win=Window(...))
+8.5498 	EXP 	Created EndRun_text1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='EndRun_text1', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='This session has ended', units='norm', win=Window(...), wrapWidth=1)
+8.5576 	EXP 	Created EndRun_text2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.08), italic=False, languageStyle='LTR', name='EndRun_text2', opacity=1, ori=0, pos=array([ 0. , -0.5]), rgb=UNKNOWN, text='Wait for instructions from the experimenters.', units='norm', win=Window(...), wrapWidth=1)
+8.5608 	EXP 	Created EndExp_text1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='EndExp_text1', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='The experiment is over.\n', units='norm', win=Window(...), wrapWidth=1)
+8.5635 	EXP 	Created EndExp_text2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='EndExp_text2', opacity=1, ori=0, pos=array([ 0. , -0.5]), rgb=UNKNOWN, text='Thank you for participating!', units='norm', win=Window(...), wrapWidth=1)
+0.0115 	EXP 	Baseinstr1_t1: autoDraw = True
+0.0115 	EXP 	Baseinstr1_t1: autoDraw = False
+0.0115 	EXP 	text_2: height = np.float64(0.1)
+0.0115 	EXP 	text_2: height = np.float64(0.1)
+0.0115 	EXP 	text_2: height = np.float64(0.1)
+0.0115 	EXP 	text_2: text = 'For words, press n with your index finger.\n\nFor non-words, press m with your middle finger.'
+0.0115 	EXP 	text_3: height = np.float64(0.1)
+0.0115 	EXP 	text_3: height = np.float64(0.1)
+0.0115 	EXP 	text_3: height = np.float64(0.1)
+0.0115 	EXP 	text_3: text = 'Current Session: intention-posttest'
+0.0115 	EXP 	text_2: autoDraw = True
+0.0115 	EXP 	text_3: autoDraw = True
+5.3844 	EXP 	Device response: <KeyPress from None: t=5.376115560531616, value=space, duration=None>
+5.3862 	DATA 	Keypress: space
+5.4010 	EXP 	text_2: autoDraw = False
+5.4010 	EXP 	text_3: autoDraw = False
+5.4010 	EXP 	text: autoDraw = True
+5.4511 	EXP 	Device response: <KeyPress from None: t=5.376115560531616, value=space, duration=0.07086586952209473>
+24.3515 	DATA 	Mouse: Left button down, pos=(4,7)
+24.5357 	DATA 	Mouse:  Left button up, pos=(4,7)
+27.7187 	EXP 	Device response: <KeyPress from None: t=27.713353633880615, value=space, duration=None>
+27.7465 	EXP 	Imported PSYC378_intention-posttest.xlsx as conditions, 50 conditions, 12 params
+27.7470 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'stimulus': 'vixen', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+27.7481 	DATA 	Keypress: space
+27.7502 	EXP 	text: autoDraw = False
+27.7502 	EXP 	Fix_text: autoDraw = True
+27.8515 	EXP 	Device response: <KeyPress from None: t=27.713353633880615, value=space, duration=0.13568377494812012>
+29.0013 	EXP 	Fix_text: autoDraw = False
+29.0013 	EXP 	Fix_text: autoDraw = False
+29.0013 	EXP 	Word_txt: height = np.float64(0.1)
+29.0013 	EXP 	Word_txt: height = np.float64(0.1)
+29.0013 	EXP 	Word_txt: height = np.float64(0.1)
+29.0013 	EXP 	Word_txt: text = 'vixen'
+29.0013 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+29.0013 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+29.0013 	EXP 	Ntrial_text: height = np.float64(0.1)
+29.0013 	EXP 	Ntrial_text: height = np.float64(0.1)
+29.0013 	EXP 	Ntrial_text: height = np.float64(0.1)
+29.0013 	EXP 	Ntrial_text: text = 1
+29.0013 	EXP 	Word_txt: autoDraw = True
+29.0013 	EXP 	underline_poly: autoDraw = True
+29.0013 	EXP 	Ntrial_text: autoDraw = True
+30.5015 	EXP 	Device response: <KeyPress from None: t=30.499249696731567, value=n, duration=None>
+30.5033 	DATA 	Keypress: n
+30.5184 	EXP 	Word_txt: autoDraw = False
+30.5184 	EXP 	underline_poly: autoDraw = False
+30.5184 	EXP 	Ntrial_text: autoDraw = False
+30.5184 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+30.5184 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+30.5184 	EXP 	ISI_post_txt: autoDraw = True
+30.5184 	EXP 	poly_resp: autoDraw = True
+30.6182 	EXP 	Device response: <KeyPress from None: t=30.499249696731567, value=n, duration=0.10971307754516602>
+31.5021 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'stimulus': 'swelved', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+31.5180 	EXP 	ISI_post_txt: autoDraw = False
+31.5180 	EXP 	poly_resp: autoDraw = False
+31.5180 	EXP 	Fix_text: autoDraw = True
+33.0193 	EXP 	Fix_text: autoDraw = False
+33.0193 	EXP 	Fix_text: autoDraw = False
+33.0193 	EXP 	Word_txt: height = np.float64(0.1)
+33.0193 	EXP 	Word_txt: height = np.float64(0.1)
+33.0193 	EXP 	Word_txt: height = np.float64(0.1)
+33.0193 	EXP 	Word_txt: text = 'swelved'
+33.0193 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+33.0193 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+33.0193 	EXP 	Ntrial_text: height = np.float64(0.1)
+33.0193 	EXP 	Ntrial_text: height = np.float64(0.1)
+33.0193 	EXP 	Ntrial_text: height = np.float64(0.1)
+33.0193 	EXP 	Ntrial_text: text = 2
+33.0193 	EXP 	Word_txt: autoDraw = True
+33.0193 	EXP 	underline_poly: autoDraw = True
+33.0193 	EXP 	Ntrial_text: autoDraw = True
+33.5518 	EXP 	Device response: <KeyPress from None: t=33.53861904144287, value=n, duration=None>
+33.5532 	DATA 	Keypress: n
+33.5685 	EXP 	Word_txt: autoDraw = False
+33.5685 	EXP 	underline_poly: autoDraw = False
+33.5685 	EXP 	Ntrial_text: autoDraw = False
+33.5685 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+33.5685 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+33.5685 	EXP 	ISI_post_txt: autoDraw = True
+33.5685 	EXP 	poly_resp: autoDraw = True
+33.6347 	EXP 	Device response: <KeyPress from None: t=33.53861904144287, value=n, duration=0.09374070167541504>
+34.5519 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'stimulus': 'icen', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+34.5681 	EXP 	ISI_post_txt: autoDraw = False
+34.5681 	EXP 	poly_resp: autoDraw = False
+34.5681 	EXP 	ISI_post_txt: autoDraw = False
+34.5681 	EXP 	poly_resp: autoDraw = False
+34.5681 	EXP 	Fix_text: autoDraw = True
+35.8177 	EXP 	Fix_text: autoDraw = False
+35.8177 	EXP 	Fix_text: autoDraw = False
+35.8177 	EXP 	Word_txt: height = np.float64(0.1)
+35.8177 	EXP 	Word_txt: height = np.float64(0.1)
+35.8177 	EXP 	Word_txt: height = np.float64(0.1)
+35.8177 	EXP 	Word_txt: text = 'icen'
+35.8177 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+35.8177 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+35.8177 	EXP 	Ntrial_text: height = np.float64(0.1)
+35.8177 	EXP 	Ntrial_text: height = np.float64(0.1)
+35.8177 	EXP 	Ntrial_text: height = np.float64(0.1)
+35.8177 	EXP 	Ntrial_text: text = 3
+35.8177 	EXP 	Word_txt: autoDraw = True
+35.8177 	EXP 	underline_poly: autoDraw = True
+35.8177 	EXP 	Ntrial_text: autoDraw = True
+36.9181 	EXP 	Device response: <KeyPress from None: t=36.9150116443634, value=m, duration=None>
+36.9195 	DATA 	Keypress: m
+36.9346 	EXP 	Word_txt: autoDraw = False
+36.9346 	EXP 	underline_poly: autoDraw = False
+36.9346 	EXP 	Ntrial_text: autoDraw = False
+36.9346 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+36.9346 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+36.9346 	EXP 	ISI_post_txt: autoDraw = True
+36.9346 	EXP 	poly_resp: autoDraw = True
+37.0184 	EXP 	Device response: <KeyPress from None: t=36.9150116443634, value=m, duration=0.0902853012084961>
+37.9188 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'stimulus': 'whaffle', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+37.9357 	EXP 	ISI_post_txt: autoDraw = False
+37.9357 	EXP 	poly_resp: autoDraw = False
+37.9357 	EXP 	Fix_text: autoDraw = True
+39.4356 	EXP 	Fix_text: autoDraw = False
+39.4356 	EXP 	Fix_text: autoDraw = False
+39.4356 	EXP 	Word_txt: height = np.float64(0.1)
+39.4356 	EXP 	Word_txt: height = np.float64(0.1)
+39.4356 	EXP 	Word_txt: height = np.float64(0.1)
+39.4356 	EXP 	Word_txt: text = 'whaffle'
+39.4356 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+39.4356 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+39.4356 	EXP 	Ntrial_text: height = np.float64(0.1)
+39.4356 	EXP 	Ntrial_text: height = np.float64(0.1)
+39.4356 	EXP 	Ntrial_text: height = np.float64(0.1)
+39.4356 	EXP 	Ntrial_text: text = 4
+39.4356 	EXP 	Word_txt: autoDraw = True
+39.4356 	EXP 	underline_poly: autoDraw = True
+39.4356 	EXP 	Ntrial_text: autoDraw = True
+40.2519 	EXP 	Device response: <KeyPress from None: t=40.246926069259644, value=n, duration=None>
+40.2535 	DATA 	Keypress: n
+40.2687 	EXP 	Word_txt: autoDraw = False
+40.2687 	EXP 	underline_poly: autoDraw = False
+40.2687 	EXP 	Ntrial_text: autoDraw = False
+40.2687 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+40.2687 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+40.2687 	EXP 	ISI_post_txt: autoDraw = True
+40.2687 	EXP 	poly_resp: autoDraw = True
+40.3527 	EXP 	Device response: <KeyPress from None: t=40.246926069259644, value=n, duration=0.09707236289978027>
+41.2521 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'stimulus': 'pucker', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+41.2688 	EXP 	ISI_post_txt: autoDraw = False
+41.2688 	EXP 	poly_resp: autoDraw = False
+41.2688 	EXP 	ISI_post_txt: autoDraw = False
+41.2688 	EXP 	poly_resp: autoDraw = False
+41.2688 	EXP 	Fix_text: autoDraw = True
+42.7689 	EXP 	Fix_text: autoDraw = False
+42.7689 	EXP 	Fix_text: autoDraw = False
+42.7689 	EXP 	Word_txt: height = np.float64(0.1)
+42.7689 	EXP 	Word_txt: height = np.float64(0.1)
+42.7689 	EXP 	Word_txt: height = np.float64(0.1)
+42.7689 	EXP 	Word_txt: text = 'pucker'
+42.7689 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+42.7689 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+42.7689 	EXP 	Ntrial_text: height = np.float64(0.1)
+42.7689 	EXP 	Ntrial_text: height = np.float64(0.1)
+42.7689 	EXP 	Ntrial_text: height = np.float64(0.1)
+42.7689 	EXP 	Ntrial_text: text = 5
+42.7689 	EXP 	Word_txt: autoDraw = True
+42.7689 	EXP 	underline_poly: autoDraw = True
+42.7689 	EXP 	Ntrial_text: autoDraw = True
+43.4358 	EXP 	Device response: <KeyPress from None: t=43.42216181755066, value=n, duration=None>
+43.4372 	DATA 	Keypress: n
+43.4515 	EXP 	Word_txt: autoDraw = False
+43.4515 	EXP 	underline_poly: autoDraw = False
+43.4515 	EXP 	Ntrial_text: autoDraw = False
+43.4515 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+43.4515 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+43.4515 	EXP 	ISI_post_txt: autoDraw = True
+43.4515 	EXP 	poly_resp: autoDraw = True
+43.5184 	EXP 	Device response: <KeyPress from None: t=43.42216181755066, value=n, duration=0.08678674697875977>
+44.4357 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'stimulus': 'linching', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+44.4516 	EXP 	ISI_post_txt: autoDraw = False
+44.4516 	EXP 	poly_resp: autoDraw = False
+44.4516 	EXP 	ISI_post_txt: autoDraw = False
+44.4516 	EXP 	poly_resp: autoDraw = False
+44.4516 	EXP 	Fix_text: autoDraw = True
+45.7027 	EXP 	Fix_text: autoDraw = False
+45.7027 	EXP 	Fix_text: autoDraw = False
+45.7027 	EXP 	Word_txt: height = np.float64(0.1)
+45.7027 	EXP 	Word_txt: height = np.float64(0.1)
+45.7027 	EXP 	Word_txt: height = np.float64(0.1)
+45.7027 	EXP 	Word_txt: text = 'linching'
+45.7027 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+45.7027 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+45.7027 	EXP 	Ntrial_text: height = np.float64(0.1)
+45.7027 	EXP 	Ntrial_text: height = np.float64(0.1)
+45.7027 	EXP 	Ntrial_text: height = np.float64(0.1)
+45.7027 	EXP 	Ntrial_text: text = 6
+45.7027 	EXP 	Word_txt: autoDraw = True
+45.7027 	EXP 	underline_poly: autoDraw = True
+45.7027 	EXP 	Ntrial_text: autoDraw = True
+46.2361 	EXP 	Device response: <KeyPress from None: t=46.22781419754028, value=n, duration=None>
+46.2376 	DATA 	Keypress: n
+46.2522 	EXP 	Word_txt: autoDraw = False
+46.2522 	EXP 	underline_poly: autoDraw = False
+46.2522 	EXP 	Ntrial_text: autoDraw = False
+46.2522 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+46.2522 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+46.2522 	EXP 	ISI_post_txt: autoDraw = True
+46.2522 	EXP 	poly_resp: autoDraw = True
+46.3189 	EXP 	Device response: <KeyPress from None: t=46.22781419754028, value=n, duration=0.08948898315429688>
+47.2360 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'stimulus': 'comblone', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+47.2515 	EXP 	ISI_post_txt: autoDraw = False
+47.2515 	EXP 	poly_resp: autoDraw = False
+47.2515 	EXP 	ISI_post_txt: autoDraw = False
+47.2515 	EXP 	poly_resp: autoDraw = False
+47.2515 	EXP 	Fix_text: autoDraw = True
+48.7519 	EXP 	Fix_text: autoDraw = False
+48.7519 	EXP 	Fix_text: autoDraw = False
+48.7519 	EXP 	Word_txt: height = np.float64(0.1)
+48.7519 	EXP 	Word_txt: height = np.float64(0.1)
+48.7519 	EXP 	Word_txt: height = np.float64(0.1)
+48.7519 	EXP 	Word_txt: text = 'comblone'
+48.7519 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+48.7519 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+48.7519 	EXP 	Ntrial_text: height = np.float64(0.1)
+48.7519 	EXP 	Ntrial_text: height = np.float64(0.1)
+48.7519 	EXP 	Ntrial_text: height = np.float64(0.1)
+48.7519 	EXP 	Ntrial_text: text = 7
+48.7519 	EXP 	Word_txt: autoDraw = True
+48.7519 	EXP 	underline_poly: autoDraw = True
+48.7519 	EXP 	Ntrial_text: autoDraw = True
+49.3689 	EXP 	Device response: <KeyPress from None: t=49.35326671600342, value=n, duration=None>
+49.3704 	DATA 	Keypress: n
+49.3858 	EXP 	Word_txt: autoDraw = False
+49.3858 	EXP 	underline_poly: autoDraw = False
+49.3858 	EXP 	Ntrial_text: autoDraw = False
+49.3858 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+49.3858 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+49.3858 	EXP 	ISI_post_txt: autoDraw = True
+49.3858 	EXP 	poly_resp: autoDraw = True
+49.4356 	EXP 	Device response: <KeyPress from None: t=49.35326671600342, value=n, duration=0.08059358596801758>
+50.3692 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'stimulus': 'batly', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+50.3855 	EXP 	ISI_post_txt: autoDraw = False
+50.3855 	EXP 	poly_resp: autoDraw = False
+50.3855 	EXP 	Fix_text: autoDraw = True
+52.1364 	EXP 	Fix_text: autoDraw = False
+52.1364 	EXP 	Fix_text: autoDraw = False
+52.1364 	EXP 	Word_txt: height = np.float64(0.1)
+52.1364 	EXP 	Word_txt: height = np.float64(0.1)
+52.1364 	EXP 	Word_txt: height = np.float64(0.1)
+52.1364 	EXP 	Word_txt: text = 'batly'
+52.1364 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+52.1364 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+52.1364 	EXP 	Ntrial_text: height = np.float64(0.1)
+52.1364 	EXP 	Ntrial_text: height = np.float64(0.1)
+52.1364 	EXP 	Ntrial_text: height = np.float64(0.1)
+52.1364 	EXP 	Ntrial_text: text = 8
+52.1364 	EXP 	Word_txt: autoDraw = True
+52.1364 	EXP 	underline_poly: autoDraw = True
+52.1364 	EXP 	Ntrial_text: autoDraw = True
+52.8033 	EXP 	Device response: <KeyPress from None: t=52.79135584831238, value=n, duration=None>
+52.8055 	DATA 	Keypress: n
+52.8192 	EXP 	Word_txt: autoDraw = False
+52.8192 	EXP 	underline_poly: autoDraw = False
+52.8192 	EXP 	Ntrial_text: autoDraw = False
+52.8192 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+52.8192 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+52.8192 	EXP 	ISI_post_txt: autoDraw = True
+52.8192 	EXP 	poly_resp: autoDraw = True
+52.8864 	EXP 	Device response: <KeyPress from None: t=52.79135584831238, value=n, duration=0.09111714363098145>
+53.8030 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'stimulus': 'reefs', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+53.8192 	EXP 	ISI_post_txt: autoDraw = False
+53.8192 	EXP 	poly_resp: autoDraw = False
+53.8192 	EXP 	ISI_post_txt: autoDraw = False
+53.8192 	EXP 	poly_resp: autoDraw = False
+53.8192 	EXP 	Fix_text: autoDraw = True
+55.5688 	EXP 	Fix_text: autoDraw = False
+55.5688 	EXP 	Fix_text: autoDraw = False
+55.5688 	EXP 	Word_txt: height = np.float64(0.1)
+55.5688 	EXP 	Word_txt: height = np.float64(0.1)
+55.5688 	EXP 	Word_txt: height = np.float64(0.1)
+55.5688 	EXP 	Word_txt: text = 'reefs'
+55.5688 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+55.5688 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+55.5688 	EXP 	Ntrial_text: height = np.float64(0.1)
+55.5688 	EXP 	Ntrial_text: height = np.float64(0.1)
+55.5688 	EXP 	Ntrial_text: height = np.float64(0.1)
+55.5688 	EXP 	Ntrial_text: text = 9
+55.5688 	EXP 	Word_txt: autoDraw = True
+55.5688 	EXP 	underline_poly: autoDraw = True
+55.5688 	EXP 	Ntrial_text: autoDraw = True
+56.0855 	EXP 	Device response: <KeyPress from None: t=56.07270956039429, value=n, duration=None>
+56.0875 	DATA 	Keypress: n
+56.1023 	EXP 	Word_txt: autoDraw = False
+56.1023 	EXP 	underline_poly: autoDraw = False
+56.1023 	EXP 	Ntrial_text: autoDraw = False
+56.1023 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+56.1023 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+56.1023 	EXP 	ISI_post_txt: autoDraw = True
+56.1023 	EXP 	poly_resp: autoDraw = True
+56.1692 	EXP 	Device response: <KeyPress from None: t=56.07270956039429, value=n, duration=0.0900123119354248>
+57.0859 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'stimulus': 'code', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+57.1026 	EXP 	ISI_post_txt: autoDraw = False
+57.1026 	EXP 	poly_resp: autoDraw = False
+57.1026 	EXP 	ISI_post_txt: autoDraw = False
+57.1026 	EXP 	poly_resp: autoDraw = False
+57.1026 	EXP 	Fix_text: autoDraw = True
+58.8525 	EXP 	Fix_text: autoDraw = False
+58.8525 	EXP 	Fix_text: autoDraw = False
+58.8525 	EXP 	Word_txt: height = np.float64(0.1)
+58.8525 	EXP 	Word_txt: height = np.float64(0.1)
+58.8525 	EXP 	Word_txt: height = np.float64(0.1)
+58.8525 	EXP 	Word_txt: text = 'code'
+58.8525 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+58.8525 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+58.8525 	EXP 	Ntrial_text: height = np.float64(0.1)
+58.8525 	EXP 	Ntrial_text: height = np.float64(0.1)
+58.8525 	EXP 	Ntrial_text: height = np.float64(0.1)
+58.8525 	EXP 	Ntrial_text: text = 10
+58.8525 	EXP 	Word_txt: autoDraw = True
+58.8525 	EXP 	underline_poly: autoDraw = True
+58.8525 	EXP 	Ntrial_text: autoDraw = True
+59.3698 	EXP 	Device response: <KeyPress from None: t=59.35914969444275, value=n, duration=None>
+59.3713 	DATA 	Keypress: n
+59.3857 	EXP 	Word_txt: autoDraw = False
+59.3857 	EXP 	underline_poly: autoDraw = False
+59.3857 	EXP 	Ntrial_text: autoDraw = False
+59.3857 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+59.3857 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+59.3857 	EXP 	ISI_post_txt: autoDraw = True
+59.3857 	EXP 	poly_resp: autoDraw = True
+59.4526 	EXP 	Device response: <KeyPress from None: t=59.35914969444275, value=n, duration=0.08415603637695312>
+60.3697 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'stimulus': 'strove', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+60.3858 	EXP 	ISI_post_txt: autoDraw = False
+60.3858 	EXP 	poly_resp: autoDraw = False
+60.3858 	EXP 	ISI_post_txt: autoDraw = False
+60.3858 	EXP 	poly_resp: autoDraw = False
+60.3858 	EXP 	Fix_text: autoDraw = True
+61.6356 	EXP 	Fix_text: autoDraw = False
+61.6356 	EXP 	Fix_text: autoDraw = False
+61.6356 	EXP 	Word_txt: height = np.float64(0.1)
+61.6356 	EXP 	Word_txt: height = np.float64(0.1)
+61.6356 	EXP 	Word_txt: height = np.float64(0.1)
+61.6356 	EXP 	Word_txt: text = 'strove'
+61.6356 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+61.6356 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+61.6356 	EXP 	Ntrial_text: height = np.float64(0.1)
+61.6356 	EXP 	Ntrial_text: height = np.float64(0.1)
+61.6356 	EXP 	Ntrial_text: height = np.float64(0.1)
+61.6356 	EXP 	Ntrial_text: text = 11
+61.6356 	EXP 	Word_txt: autoDraw = True
+61.6356 	EXP 	underline_poly: autoDraw = True
+61.6356 	EXP 	Ntrial_text: autoDraw = True
+62.1193 	EXP 	Device response: <KeyPress from None: t=62.11209511756897, value=n, duration=None>
+62.1208 	DATA 	Keypress: n
+62.1353 	EXP 	Word_txt: autoDraw = False
+62.1353 	EXP 	underline_poly: autoDraw = False
+62.1353 	EXP 	Ntrial_text: autoDraw = False
+62.1353 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+62.1353 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+62.1353 	EXP 	ISI_post_txt: autoDraw = True
+62.1353 	EXP 	poly_resp: autoDraw = True
+62.2027 	EXP 	Device response: <KeyPress from None: t=62.11209511756897, value=n, duration=0.07777690887451172>
+63.1205 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'stimulus': 'culaste', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+63.1367 	EXP 	ISI_post_txt: autoDraw = False
+63.1367 	EXP 	poly_resp: autoDraw = False
+63.1367 	EXP 	Fix_text: autoDraw = True
+64.3857 	EXP 	Fix_text: autoDraw = False
+64.3857 	EXP 	Fix_text: autoDraw = False
+64.3857 	EXP 	Word_txt: height = np.float64(0.1)
+64.3857 	EXP 	Word_txt: height = np.float64(0.1)
+64.3857 	EXP 	Word_txt: height = np.float64(0.1)
+64.3857 	EXP 	Word_txt: text = 'culaste'
+64.3857 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+64.3857 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+64.3857 	EXP 	Ntrial_text: height = np.float64(0.1)
+64.3857 	EXP 	Ntrial_text: height = np.float64(0.1)
+64.3857 	EXP 	Ntrial_text: height = np.float64(0.1)
+64.3857 	EXP 	Ntrial_text: text = 12
+64.3857 	EXP 	Word_txt: autoDraw = True
+64.3857 	EXP 	underline_poly: autoDraw = True
+64.3857 	EXP 	Ntrial_text: autoDraw = True
+64.4531 	EXP 	Device response: <KeyPress from None: t=64.45208930969238, value=w, duration=None>
+64.4544 	DATA 	Keypress: w
+64.4687 	EXP 	Word_txt: autoDraw = False
+64.4687 	EXP 	underline_poly: autoDraw = False
+64.4687 	EXP 	Ntrial_text: autoDraw = False
+64.4687 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+64.4687 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+64.4687 	EXP 	ISI_post_txt: autoDraw = True
+64.4687 	EXP 	poly_resp: autoDraw = True
+64.4854 	EXP 	Device response: <KeyPress from None: t=64.45208930969238, value=w, duration=0.022260189056396484>
+64.5193 	EXP 	Device response: <KeyPress from None: t=64.51667332649231, value=w, duration=None>
+64.5198 	DATA 	Keypress: w
+64.5867 	EXP 	Device response: <KeyPress from None: t=64.51667332649231, value=w, duration=0.058013916015625>
+65.4527 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'stimulus': 'perturb', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+65.4693 	EXP 	ISI_post_txt: autoDraw = False
+65.4693 	EXP 	poly_resp: autoDraw = False
+65.4693 	EXP 	ISI_post_txt: autoDraw = False
+65.4693 	EXP 	poly_resp: autoDraw = False
+65.4693 	EXP 	Fix_text: autoDraw = True
+67.2194 	EXP 	Fix_text: autoDraw = False
+67.2194 	EXP 	Fix_text: autoDraw = False
+67.2194 	EXP 	Word_txt: height = np.float64(0.1)
+67.2194 	EXP 	Word_txt: height = np.float64(0.1)
+67.2194 	EXP 	Word_txt: height = np.float64(0.1)
+67.2194 	EXP 	Word_txt: text = 'perturb'
+67.2194 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+67.2194 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+67.2194 	EXP 	Ntrial_text: height = np.float64(0.1)
+67.2194 	EXP 	Ntrial_text: height = np.float64(0.1)
+67.2194 	EXP 	Ntrial_text: height = np.float64(0.1)
+67.2194 	EXP 	Ntrial_text: text = 13
+67.2194 	EXP 	Word_txt: autoDraw = True
+67.2194 	EXP 	underline_poly: autoDraw = True
+67.2194 	EXP 	Ntrial_text: autoDraw = True
+67.7530 	EXP 	Device response: <KeyPress from None: t=67.74275827407837, value=n, duration=None>
+67.7543 	DATA 	Keypress: n
+67.7698 	EXP 	Word_txt: autoDraw = False
+67.7698 	EXP 	underline_poly: autoDraw = False
+67.7698 	EXP 	Ntrial_text: autoDraw = False
+67.7698 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+67.7698 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+67.7698 	EXP 	ISI_post_txt: autoDraw = True
+67.7698 	EXP 	poly_resp: autoDraw = True
+67.8366 	EXP 	Device response: <KeyPress from None: t=67.74275827407837, value=n, duration=0.08692073822021484>
+68.7531 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'stimulus': 'purple', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'w', 'stimulus_type': 'pmcue', 'stimulus_after': None, 'underline': 'yes', 'original_it': None, 'zipf_en': None, 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+68.7692 	EXP 	ISI_post_txt: autoDraw = False
+68.7692 	EXP 	poly_resp: autoDraw = False
+68.7692 	EXP 	ISI_post_txt: autoDraw = False
+68.7692 	EXP 	poly_resp: autoDraw = False
+68.7692 	EXP 	Fix_text: autoDraw = True
+70.2694 	EXP 	Fix_text: autoDraw = False
+70.2694 	EXP 	Fix_text: autoDraw = False
+70.2694 	EXP 	Word_txt: height = np.float64(0.1)
+70.2694 	EXP 	Word_txt: height = np.float64(0.1)
+70.2694 	EXP 	Word_txt: height = np.float64(0.1)
+70.2694 	EXP 	Word_txt: text = 'purple'
+70.2694 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: black, alpha=1.0>
+70.2694 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: black, alpha=1.0>
+70.2694 	EXP 	Ntrial_text: height = np.float64(0.1)
+70.2694 	EXP 	Ntrial_text: height = np.float64(0.1)
+70.2694 	EXP 	Ntrial_text: height = np.float64(0.1)
+70.2694 	EXP 	Ntrial_text: text = 14
+70.2694 	EXP 	Word_txt: autoDraw = True
+70.2694 	EXP 	underline_poly: autoDraw = True
+70.2694 	EXP 	Ntrial_text: autoDraw = True
+72.3701 	EXP 	Device response: <KeyPress from None: t=72.36683797836304, value=w, duration=None>
+72.3713 	DATA 	Keypress: w
+72.3859 	EXP 	Word_txt: autoDraw = False
+72.3859 	EXP 	underline_poly: autoDraw = False
+72.3859 	EXP 	Ntrial_text: autoDraw = False
+72.3859 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+72.3859 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+72.3859 	EXP 	ISI_post_txt: autoDraw = True
+72.3859 	EXP 	poly_resp: autoDraw = True
+72.4702 	EXP 	Device response: <KeyPress from None: t=72.36683797836304, value=w, duration=0.10303568840026855>
+73.3701 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'stimulus': 'banquets', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+73.3864 	EXP 	ISI_post_txt: autoDraw = False
+73.3864 	EXP 	poly_resp: autoDraw = False
+73.3864 	EXP 	ISI_post_txt: autoDraw = False
+73.3864 	EXP 	poly_resp: autoDraw = False
+73.3864 	EXP 	Fix_text: autoDraw = True
+75.1370 	EXP 	Fix_text: autoDraw = False
+75.1370 	EXP 	Fix_text: autoDraw = False
+75.1370 	EXP 	Word_txt: height = np.float64(0.1)
+75.1370 	EXP 	Word_txt: height = np.float64(0.1)
+75.1370 	EXP 	Word_txt: height = np.float64(0.1)
+75.1370 	EXP 	Word_txt: text = 'banquets'
+75.1370 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+75.1370 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+75.1370 	EXP 	Ntrial_text: height = np.float64(0.1)
+75.1370 	EXP 	Ntrial_text: height = np.float64(0.1)
+75.1370 	EXP 	Ntrial_text: height = np.float64(0.1)
+75.1370 	EXP 	Ntrial_text: text = 15
+75.1370 	EXP 	Word_txt: autoDraw = True
+75.1370 	EXP 	underline_poly: autoDraw = True
+75.1370 	EXP 	Ntrial_text: autoDraw = True
+75.7040 	EXP 	Device response: <KeyPress from None: t=75.69947671890259, value=n, duration=None>
+75.7055 	DATA 	Keypress: n
+75.7195 	EXP 	Word_txt: autoDraw = False
+75.7195 	EXP 	underline_poly: autoDraw = False
+75.7195 	EXP 	Ntrial_text: autoDraw = False
+75.7195 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+75.7195 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+75.7195 	EXP 	ISI_post_txt: autoDraw = True
+75.7195 	EXP 	poly_resp: autoDraw = True
+75.7869 	EXP 	Device response: <KeyPress from None: t=75.69947671890259, value=n, duration=0.07696843147277832>
+76.7620 	EXP 	New trial (rep=0, index=15): <Trial 15 (15 in rep 0) data={'stimulus': 'suntanned', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 15, 'thisTrialN': 15, 'thisRepN': 0}>
+76.7635 	EXP 	ISI_post_txt: autoDraw = False
+76.7635 	EXP 	poly_resp: autoDraw = False
+76.7635 	EXP 	Fix_text: autoDraw = True
+78.2698 	EXP 	Fix_text: autoDraw = False
+78.2698 	EXP 	Fix_text: autoDraw = False
+78.2698 	EXP 	Word_txt: height = np.float64(0.1)
+78.2698 	EXP 	Word_txt: height = np.float64(0.1)
+78.2698 	EXP 	Word_txt: height = np.float64(0.1)
+78.2698 	EXP 	Word_txt: text = 'suntanned'
+78.2698 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+78.2698 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+78.2698 	EXP 	Ntrial_text: height = np.float64(0.1)
+78.2698 	EXP 	Ntrial_text: height = np.float64(0.1)
+78.2698 	EXP 	Ntrial_text: height = np.float64(0.1)
+78.2698 	EXP 	Ntrial_text: text = 16
+78.2698 	EXP 	Word_txt: autoDraw = True
+78.2698 	EXP 	underline_poly: autoDraw = True
+78.2698 	EXP 	Ntrial_text: autoDraw = True
+79.7367 	EXP 	Device response: <KeyPress from None: t=79.7365460395813, value=n, duration=None>
+79.7384 	DATA 	Keypress: n
+79.7534 	EXP 	Word_txt: autoDraw = False
+79.7534 	EXP 	underline_poly: autoDraw = False
+79.7534 	EXP 	Ntrial_text: autoDraw = False
+79.7534 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+79.7534 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+79.7534 	EXP 	ISI_post_txt: autoDraw = True
+79.7534 	EXP 	poly_resp: autoDraw = True
+79.8536 	EXP 	Device response: <KeyPress from None: t=79.7365460395813, value=n, duration=0.11684393882751465>
+80.7372 	EXP 	New trial (rep=0, index=16): <Trial 16 (16 in rep 0) data={'stimulus': 'bopped', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 16, 'thisTrialN': 16, 'thisRepN': 0}>
+80.7532 	EXP 	ISI_post_txt: autoDraw = False
+80.7532 	EXP 	poly_resp: autoDraw = False
+80.7532 	EXP 	Fix_text: autoDraw = True
+82.2534 	EXP 	Fix_text: autoDraw = False
+82.2534 	EXP 	Fix_text: autoDraw = False
+82.2534 	EXP 	Word_txt: height = np.float64(0.1)
+82.2534 	EXP 	Word_txt: height = np.float64(0.1)
+82.2534 	EXP 	Word_txt: height = np.float64(0.1)
+82.2534 	EXP 	Word_txt: text = 'bopped'
+82.2534 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+82.2534 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+82.2534 	EXP 	Ntrial_text: height = np.float64(0.1)
+82.2534 	EXP 	Ntrial_text: height = np.float64(0.1)
+82.2534 	EXP 	Ntrial_text: height = np.float64(0.1)
+82.2534 	EXP 	Ntrial_text: text = 17
+82.2534 	EXP 	Word_txt: autoDraw = True
+82.2534 	EXP 	underline_poly: autoDraw = True
+82.2534 	EXP 	Ntrial_text: autoDraw = True
+83.0538 	EXP 	Device response: <KeyPress from None: t=83.04585647583008, value=n, duration=None>
+83.0558 	DATA 	Keypress: n
+83.0704 	EXP 	Word_txt: autoDraw = False
+83.0704 	EXP 	underline_poly: autoDraw = False
+83.0704 	EXP 	Ntrial_text: autoDraw = False
+83.0704 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+83.0704 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+83.0704 	EXP 	ISI_post_txt: autoDraw = True
+83.0704 	EXP 	poly_resp: autoDraw = True
+83.1535 	EXP 	Device response: <KeyPress from None: t=83.04585647583008, value=n, duration=0.10296225547790527>
+84.0536 	EXP 	New trial (rep=0, index=17): <Trial 17 (17 in rep 0) data={'stimulus': 'fincers', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 17, 'thisTrialN': 17, 'thisRepN': 0}>
+84.0710 	EXP 	ISI_post_txt: autoDraw = False
+84.0710 	EXP 	poly_resp: autoDraw = False
+84.0710 	EXP 	ISI_post_txt: autoDraw = False
+84.0710 	EXP 	poly_resp: autoDraw = False
+84.0710 	EXP 	Fix_text: autoDraw = True
+85.5709 	EXP 	Fix_text: autoDraw = False
+85.5709 	EXP 	Fix_text: autoDraw = False
+85.5709 	EXP 	Word_txt: height = np.float64(0.1)
+85.5709 	EXP 	Word_txt: height = np.float64(0.1)
+85.5709 	EXP 	Word_txt: height = np.float64(0.1)
+85.5709 	EXP 	Word_txt: text = 'fincers'
+85.5709 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+85.5709 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+85.5709 	EXP 	Ntrial_text: height = np.float64(0.1)
+85.5709 	EXP 	Ntrial_text: height = np.float64(0.1)
+85.5709 	EXP 	Ntrial_text: height = np.float64(0.1)
+85.5709 	EXP 	Ntrial_text: text = 18
+85.5709 	EXP 	Word_txt: autoDraw = True
+85.5709 	EXP 	underline_poly: autoDraw = True
+85.5709 	EXP 	Ntrial_text: autoDraw = True
+86.5368 	EXP 	Device response: <KeyPress from None: t=86.53367733955383, value=m, duration=None>
+86.5378 	DATA 	Keypress: m
+86.5537 	EXP 	Word_txt: autoDraw = False
+86.5537 	EXP 	underline_poly: autoDraw = False
+86.5537 	EXP 	Ntrial_text: autoDraw = False
+86.5537 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+86.5537 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+86.5537 	EXP 	ISI_post_txt: autoDraw = True
+86.5537 	EXP 	poly_resp: autoDraw = True
+86.6039 	EXP 	Device response: <KeyPress from None: t=86.53367733955383, value=m, duration=0.06841444969177246>
+87.5367 	EXP 	New trial (rep=0, index=18): <Trial 18 (18 in rep 0) data={'stimulus': 'duce', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 18, 'thisTrialN': 18, 'thisRepN': 0}>
+87.5537 	EXP 	ISI_post_txt: autoDraw = False
+87.5537 	EXP 	poly_resp: autoDraw = False
+87.5537 	EXP 	ISI_post_txt: autoDraw = False
+87.5537 	EXP 	poly_resp: autoDraw = False
+87.5537 	EXP 	Fix_text: autoDraw = True
+88.8042 	EXP 	Fix_text: autoDraw = False
+88.8042 	EXP 	Fix_text: autoDraw = False
+88.8042 	EXP 	Word_txt: height = np.float64(0.1)
+88.8042 	EXP 	Word_txt: height = np.float64(0.1)
+88.8042 	EXP 	Word_txt: height = np.float64(0.1)
+88.8042 	EXP 	Word_txt: text = 'duce'
+88.8042 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+88.8042 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+88.8042 	EXP 	Ntrial_text: height = np.float64(0.1)
+88.8042 	EXP 	Ntrial_text: height = np.float64(0.1)
+88.8042 	EXP 	Ntrial_text: height = np.float64(0.1)
+88.8042 	EXP 	Ntrial_text: text = 19
+88.8042 	EXP 	Word_txt: autoDraw = True
+88.8042 	EXP 	underline_poly: autoDraw = True
+88.8042 	EXP 	Ntrial_text: autoDraw = True
+90.2206 	EXP 	Device response: <KeyPress from None: t=90.21870756149292, value=n, duration=None>
+90.2222 	DATA 	Keypress: n
+90.2369 	EXP 	Word_txt: autoDraw = False
+90.2369 	EXP 	underline_poly: autoDraw = False
+90.2369 	EXP 	Ntrial_text: autoDraw = False
+90.2369 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+90.2369 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+90.2369 	EXP 	ISI_post_txt: autoDraw = True
+90.2369 	EXP 	poly_resp: autoDraw = True
+90.3206 	EXP 	Device response: <KeyPress from None: t=90.21870756149292, value=n, duration=0.0875101089477539>
+91.2213 	EXP 	New trial (rep=0, index=19): <Trial 19 (19 in rep 0) data={'stimulus': 'steering', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 19, 'thisTrialN': 19, 'thisRepN': 0}>
+91.2371 	EXP 	ISI_post_txt: autoDraw = False
+91.2371 	EXP 	poly_resp: autoDraw = False
+91.2371 	EXP 	Fix_text: autoDraw = True
+92.9868 	EXP 	Fix_text: autoDraw = False
+92.9868 	EXP 	Fix_text: autoDraw = False
+92.9868 	EXP 	Word_txt: height = np.float64(0.1)
+92.9868 	EXP 	Word_txt: height = np.float64(0.1)
+92.9868 	EXP 	Word_txt: height = np.float64(0.1)
+92.9868 	EXP 	Word_txt: text = 'steering'
+92.9868 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+92.9868 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+92.9868 	EXP 	Ntrial_text: height = np.float64(0.1)
+92.9868 	EXP 	Ntrial_text: height = np.float64(0.1)
+92.9868 	EXP 	Ntrial_text: height = np.float64(0.1)
+92.9868 	EXP 	Ntrial_text: text = 20
+92.9868 	EXP 	Word_txt: autoDraw = True
+92.9868 	EXP 	underline_poly: autoDraw = True
+92.9868 	EXP 	Ntrial_text: autoDraw = True
+94.0697 	EXP 	Device response: <KeyPress from None: t=94.05387949943542, value=n, duration=None>
+94.0706 	DATA 	Keypress: n
+94.0862 	EXP 	Word_txt: autoDraw = False
+94.0862 	EXP 	underline_poly: autoDraw = False
+94.0862 	EXP 	Ntrial_text: autoDraw = False
+94.0862 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+94.0862 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+94.0862 	EXP 	ISI_post_txt: autoDraw = True
+94.0862 	EXP 	poly_resp: autoDraw = True
+94.1864 	EXP 	Device response: <KeyPress from None: t=94.05387949943542, value=n, duration=0.11610007286071777>
+95.0705 	EXP 	New trial (rep=0, index=20): <Trial 20 (20 in rep 0) data={'stimulus': 'swfish', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 20, 'thisTrialN': 20, 'thisRepN': 0}>
+95.0869 	EXP 	ISI_post_txt: autoDraw = False
+95.0869 	EXP 	poly_resp: autoDraw = False
+95.0869 	EXP 	Fix_text: autoDraw = True
+96.5866 	EXP 	Fix_text: autoDraw = False
+96.5866 	EXP 	Fix_text: autoDraw = False
+96.5866 	EXP 	Word_txt: height = np.float64(0.1)
+96.5866 	EXP 	Word_txt: height = np.float64(0.1)
+96.5866 	EXP 	Word_txt: height = np.float64(0.1)
+96.5866 	EXP 	Word_txt: text = 'swfish'
+96.5866 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+96.5866 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+96.5866 	EXP 	Ntrial_text: height = np.float64(0.1)
+96.5866 	EXP 	Ntrial_text: height = np.float64(0.1)
+96.5866 	EXP 	Ntrial_text: height = np.float64(0.1)
+96.5866 	EXP 	Ntrial_text: text = 21
+96.5866 	EXP 	Word_txt: autoDraw = True
+96.5866 	EXP 	underline_poly: autoDraw = True
+96.5866 	EXP 	Ntrial_text: autoDraw = True
+98.0534 	EXP 	Device response: <KeyPress from None: t=98.05023717880249, value=m, duration=None>
+98.0547 	DATA 	Keypress: m
+98.0703 	EXP 	Word_txt: autoDraw = False
+98.0703 	EXP 	underline_poly: autoDraw = False
+98.0703 	EXP 	Ntrial_text: autoDraw = False
+98.0703 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+98.0703 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+98.0703 	EXP 	ISI_post_txt: autoDraw = True
+98.0703 	EXP 	poly_resp: autoDraw = True
+98.1536 	EXP 	Device response: <KeyPress from None: t=98.05023717880249, value=m, duration=0.09354305267333984>
+99.0538 	EXP 	New trial (rep=0, index=21): <Trial 21 (21 in rep 0) data={'stimulus': 'snug', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 21, 'thisTrialN': 21, 'thisRepN': 0}>
+99.0704 	EXP 	ISI_post_txt: autoDraw = False
+99.0704 	EXP 	poly_resp: autoDraw = False
+99.0704 	EXP 	Fix_text: autoDraw = True
+100.3211 	EXP 	Fix_text: autoDraw = False
+100.3211 	EXP 	Fix_text: autoDraw = False
+100.3211 	EXP 	Word_txt: height = np.float64(0.1)
+100.3211 	EXP 	Word_txt: height = np.float64(0.1)
+100.3211 	EXP 	Word_txt: height = np.float64(0.1)
+100.3211 	EXP 	Word_txt: text = 'snug'
+100.3211 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+100.3211 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+100.3211 	EXP 	Ntrial_text: height = np.float64(0.1)
+100.3211 	EXP 	Ntrial_text: height = np.float64(0.1)
+100.3211 	EXP 	Ntrial_text: height = np.float64(0.1)
+100.3211 	EXP 	Ntrial_text: text = 22
+100.3211 	EXP 	Word_txt: autoDraw = True
+100.3211 	EXP 	underline_poly: autoDraw = True
+100.3211 	EXP 	Ntrial_text: autoDraw = True
+101.3709 	EXP 	Device response: <KeyPress from None: t=101.3681902885437, value=n, duration=None>
+101.3725 	DATA 	Keypress: n
+101.3878 	EXP 	Word_txt: autoDraw = False
+101.3878 	EXP 	underline_poly: autoDraw = False
+101.3878 	EXP 	Ntrial_text: autoDraw = False
+101.3878 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+101.3878 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+101.3878 	EXP 	ISI_post_txt: autoDraw = True
+101.3878 	EXP 	poly_resp: autoDraw = True
+101.4874 	EXP 	Device response: <KeyPress from None: t=101.3681902885437, value=n, duration=0.10370469093322754>
+102.3710 	EXP 	New trial (rep=0, index=22): <Trial 22 (22 in rep 0) data={'stimulus': 'warblers', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 22, 'thisTrialN': 22, 'thisRepN': 0}>
+102.3878 	EXP 	ISI_post_txt: autoDraw = False
+102.3878 	EXP 	poly_resp: autoDraw = False
+102.3878 	EXP 	ISI_post_txt: autoDraw = False
+102.3878 	EXP 	poly_resp: autoDraw = False
+102.3878 	EXP 	Fix_text: autoDraw = True
+103.8872 	EXP 	Fix_text: autoDraw = False
+103.8872 	EXP 	Fix_text: autoDraw = False
+103.8872 	EXP 	Word_txt: height = np.float64(0.1)
+103.8872 	EXP 	Word_txt: height = np.float64(0.1)
+103.8872 	EXP 	Word_txt: height = np.float64(0.1)
+103.8872 	EXP 	Word_txt: text = 'warblers'
+103.8872 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+103.8872 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+103.8872 	EXP 	Ntrial_text: height = np.float64(0.1)
+103.8872 	EXP 	Ntrial_text: height = np.float64(0.1)
+103.8872 	EXP 	Ntrial_text: height = np.float64(0.1)
+103.8872 	EXP 	Ntrial_text: text = 23
+103.8872 	EXP 	Word_txt: autoDraw = True
+103.8872 	EXP 	underline_poly: autoDraw = True
+103.8872 	EXP 	Ntrial_text: autoDraw = True
+104.8705 	EXP 	Device response: <KeyPress from None: t=104.85897970199585, value=n, duration=None>
+104.8719 	DATA 	Keypress: n
+104.8869 	EXP 	Word_txt: autoDraw = False
+104.8869 	EXP 	underline_poly: autoDraw = False
+104.8869 	EXP 	Ntrial_text: autoDraw = False
+104.8869 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+104.8869 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+104.8869 	EXP 	ISI_post_txt: autoDraw = True
+104.8869 	EXP 	poly_resp: autoDraw = True
+104.9704 	EXP 	Device response: <KeyPress from None: t=104.85897970199585, value=n, duration=0.10967588424682617>
+105.8706 	EXP 	New trial (rep=0, index=23): <Trial 23 (23 in rep 0) data={'stimulus': 'health', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 23, 'thisTrialN': 23, 'thisRepN': 0}>
+105.8874 	EXP 	ISI_post_txt: autoDraw = False
+105.8874 	EXP 	poly_resp: autoDraw = False
+105.8874 	EXP 	ISI_post_txt: autoDraw = False
+105.8874 	EXP 	poly_resp: autoDraw = False
+105.8874 	EXP 	Fix_text: autoDraw = True
+107.6373 	EXP 	Fix_text: autoDraw = False
+107.6373 	EXP 	Fix_text: autoDraw = False
+107.6373 	EXP 	Word_txt: height = np.float64(0.1)
+107.6373 	EXP 	Word_txt: height = np.float64(0.1)
+107.6373 	EXP 	Word_txt: height = np.float64(0.1)
+107.6373 	EXP 	Word_txt: text = 'health'
+107.6373 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+107.6373 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+107.6373 	EXP 	Ntrial_text: height = np.float64(0.1)
+107.6373 	EXP 	Ntrial_text: height = np.float64(0.1)
+107.6373 	EXP 	Ntrial_text: height = np.float64(0.1)
+107.6373 	EXP 	Ntrial_text: text = 24
+107.6373 	EXP 	Word_txt: autoDraw = True
+107.6373 	EXP 	underline_poly: autoDraw = True
+107.6373 	EXP 	Ntrial_text: autoDraw = True
+109.1373 	EXP 	Device response: <KeyPress from None: t=109.12269520759583, value=n, duration=None>
+109.1385 	DATA 	Keypress: n
+109.1536 	EXP 	Word_txt: autoDraw = False
+109.1536 	EXP 	underline_poly: autoDraw = False
+109.1536 	EXP 	Ntrial_text: autoDraw = False
+109.1536 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+109.1536 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+109.1536 	EXP 	ISI_post_txt: autoDraw = True
+109.1536 	EXP 	poly_resp: autoDraw = True
+109.2374 	EXP 	Device response: <KeyPress from None: t=109.12269520759583, value=n, duration=0.10051703453063965>
+110.1379 	EXP 	New trial (rep=0, index=24): <Trial 24 (24 in rep 0) data={'stimulus': 'seven', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 24, 'thisTrialN': 24, 'thisRepN': 0}>
+110.1541 	EXP 	ISI_post_txt: autoDraw = False
+110.1541 	EXP 	poly_resp: autoDraw = False
+110.1541 	EXP 	Fix_text: autoDraw = True
+111.6541 	EXP 	Fix_text: autoDraw = False
+111.6541 	EXP 	Fix_text: autoDraw = False
+111.6541 	EXP 	Word_txt: height = np.float64(0.1)
+111.6541 	EXP 	Word_txt: height = np.float64(0.1)
+111.6541 	EXP 	Word_txt: height = np.float64(0.1)
+111.6541 	EXP 	Word_txt: text = 'seven'
+111.6541 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+111.6541 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+111.6541 	EXP 	Ntrial_text: height = np.float64(0.1)
+111.6541 	EXP 	Ntrial_text: height = np.float64(0.1)
+111.6541 	EXP 	Ntrial_text: height = np.float64(0.1)
+111.6541 	EXP 	Ntrial_text: text = 25
+111.6541 	EXP 	Word_txt: autoDraw = True
+111.6541 	EXP 	underline_poly: autoDraw = True
+111.6541 	EXP 	Ntrial_text: autoDraw = True
+112.4043 	EXP 	Device response: <KeyPress from None: t=112.4002480506897, value=n, duration=None>
+112.4056 	DATA 	Keypress: n
+112.4210 	EXP 	Word_txt: autoDraw = False
+112.4210 	EXP 	underline_poly: autoDraw = False
+112.4210 	EXP 	Ntrial_text: autoDraw = False
+112.4210 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+112.4210 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+112.4210 	EXP 	ISI_post_txt: autoDraw = True
+112.4210 	EXP 	poly_resp: autoDraw = True
+112.4715 	EXP 	Device response: <KeyPress from None: t=112.4002480506897, value=n, duration=0.05824875831604004>
+113.4046 	EXP 	New trial (rep=0, index=25): <Trial 25 (25 in rep 0) data={'stimulus': 'way', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 25, 'thisTrialN': 25, 'thisRepN': 0}>
+113.4209 	EXP 	ISI_post_txt: autoDraw = False
+113.4209 	EXP 	poly_resp: autoDraw = False
+113.4209 	EXP 	ISI_post_txt: autoDraw = False
+113.4209 	EXP 	poly_resp: autoDraw = False
+113.4209 	EXP 	Fix_text: autoDraw = True
+115.1707 	EXP 	Fix_text: autoDraw = False
+115.1707 	EXP 	Fix_text: autoDraw = False
+115.1707 	EXP 	Word_txt: height = np.float64(0.1)
+115.1707 	EXP 	Word_txt: height = np.float64(0.1)
+115.1707 	EXP 	Word_txt: height = np.float64(0.1)
+115.1707 	EXP 	Word_txt: text = 'way'
+115.1707 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+115.1707 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+115.1707 	EXP 	Ntrial_text: height = np.float64(0.1)
+115.1707 	EXP 	Ntrial_text: height = np.float64(0.1)
+115.1707 	EXP 	Ntrial_text: height = np.float64(0.1)
+115.1707 	EXP 	Ntrial_text: text = 26
+115.1707 	EXP 	Word_txt: autoDraw = True
+115.1707 	EXP 	underline_poly: autoDraw = True
+115.1707 	EXP 	Ntrial_text: autoDraw = True
+116.1043 	EXP 	Device response: <KeyPress from None: t=116.10221362113953, value=n, duration=None>
+116.1056 	DATA 	Keypress: n
+116.1212 	EXP 	Word_txt: autoDraw = False
+116.1212 	EXP 	underline_poly: autoDraw = False
+116.1212 	EXP 	Ntrial_text: autoDraw = False
+116.1212 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+116.1212 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+116.1212 	EXP 	ISI_post_txt: autoDraw = True
+116.1212 	EXP 	poly_resp: autoDraw = True
+116.2044 	EXP 	Device response: <KeyPress from None: t=116.10221362113953, value=n, duration=0.08793354034423828>
+117.1042 	EXP 	New trial (rep=0, index=26): <Trial 26 (26 in rep 0) data={'stimulus': 'carped', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 26, 'thisTrialN': 26, 'thisRepN': 0}>
+117.1209 	EXP 	ISI_post_txt: autoDraw = False
+117.1209 	EXP 	poly_resp: autoDraw = False
+117.1209 	EXP 	ISI_post_txt: autoDraw = False
+117.1209 	EXP 	poly_resp: autoDraw = False
+117.1209 	EXP 	Fix_text: autoDraw = True
+118.8712 	EXP 	Fix_text: autoDraw = False
+118.8712 	EXP 	Fix_text: autoDraw = False
+118.8712 	EXP 	Word_txt: height = np.float64(0.1)
+118.8712 	EXP 	Word_txt: height = np.float64(0.1)
+118.8712 	EXP 	Word_txt: height = np.float64(0.1)
+118.8712 	EXP 	Word_txt: text = 'carped'
+118.8712 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+118.8712 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+118.8712 	EXP 	Ntrial_text: height = np.float64(0.1)
+118.8712 	EXP 	Ntrial_text: height = np.float64(0.1)
+118.8712 	EXP 	Ntrial_text: height = np.float64(0.1)
+118.8712 	EXP 	Ntrial_text: text = 27
+118.8712 	EXP 	Word_txt: autoDraw = True
+118.8712 	EXP 	underline_poly: autoDraw = True
+118.8712 	EXP 	Ntrial_text: autoDraw = True
+119.7383 	EXP 	Device response: <KeyPress from None: t=119.72549033164978, value=n, duration=None>
+119.7402 	DATA 	Keypress: n
+119.7547 	EXP 	Word_txt: autoDraw = False
+119.7547 	EXP 	underline_poly: autoDraw = False
+119.7547 	EXP 	Ntrial_text: autoDraw = False
+119.7547 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+119.7547 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+119.7547 	EXP 	ISI_post_txt: autoDraw = True
+119.7547 	EXP 	poly_resp: autoDraw = True
+119.8049 	EXP 	Device response: <KeyPress from None: t=119.72549033164978, value=n, duration=0.07774043083190918>
+120.7378 	EXP 	New trial (rep=0, index=27): <Trial 27 (27 in rep 0) data={'stimulus': 'purple', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'w', 'stimulus_type': 'pmcue', 'stimulus_after': None, 'underline': 'yes', 'original_it': None, 'zipf_en': None, 'thisN': 27, 'thisTrialN': 27, 'thisRepN': 0}>
+120.7543 	EXP 	ISI_post_txt: autoDraw = False
+120.7543 	EXP 	poly_resp: autoDraw = False
+120.7543 	EXP 	ISI_post_txt: autoDraw = False
+120.7543 	EXP 	poly_resp: autoDraw = False
+120.7543 	EXP 	Fix_text: autoDraw = True
+122.5045 	EXP 	Fix_text: autoDraw = False
+122.5045 	EXP 	Fix_text: autoDraw = False
+122.5045 	EXP 	Word_txt: height = np.float64(0.1)
+122.5045 	EXP 	Word_txt: height = np.float64(0.1)
+122.5045 	EXP 	Word_txt: height = np.float64(0.1)
+122.5045 	EXP 	Word_txt: text = 'purple'
+122.5045 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: black, alpha=1.0>
+122.5045 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: black, alpha=1.0>
+122.5045 	EXP 	Ntrial_text: height = np.float64(0.1)
+122.5045 	EXP 	Ntrial_text: height = np.float64(0.1)
+122.5045 	EXP 	Ntrial_text: height = np.float64(0.1)
+122.5045 	EXP 	Ntrial_text: text = 28
+122.5045 	EXP 	Word_txt: autoDraw = True
+122.5045 	EXP 	underline_poly: autoDraw = True
+122.5045 	EXP 	Ntrial_text: autoDraw = True
+123.7718 	EXP 	Device response: <KeyPress from None: t=123.76083612442017, value=w, duration=None>
+123.7736 	DATA 	Keypress: w
+123.7874 	EXP 	Word_txt: autoDraw = False
+123.7874 	EXP 	underline_poly: autoDraw = False
+123.7874 	EXP 	Ntrial_text: autoDraw = False
+123.7874 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+123.7874 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+123.7874 	EXP 	ISI_post_txt: autoDraw = True
+123.7874 	EXP 	poly_resp: autoDraw = True
+123.8710 	EXP 	Device response: <KeyPress from None: t=123.76083612442017, value=w, duration=0.09367513656616211>
+124.7708 	EXP 	New trial (rep=0, index=28): <Trial 28 (28 in rep 0) data={'stimulus': 'green', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'e', 'stimulus_type': 'pmcue', 'stimulus_after': None, 'underline': 'yes', 'original_it': None, 'zipf_en': None, 'thisN': 28, 'thisTrialN': 28, 'thisRepN': 0}>
+124.7876 	EXP 	ISI_post_txt: autoDraw = False
+124.7876 	EXP 	poly_resp: autoDraw = False
+124.7876 	EXP 	ISI_post_txt: autoDraw = False
+124.7876 	EXP 	poly_resp: autoDraw = False
+124.7876 	EXP 	Fix_text: autoDraw = True
+126.0378 	EXP 	Fix_text: autoDraw = False
+126.0378 	EXP 	Fix_text: autoDraw = False
+126.0378 	EXP 	Word_txt: height = np.float64(0.1)
+126.0378 	EXP 	Word_txt: height = np.float64(0.1)
+126.0378 	EXP 	Word_txt: height = np.float64(0.1)
+126.0378 	EXP 	Word_txt: text = 'green'
+126.0378 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: black, alpha=1.0>
+126.0378 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: black, alpha=1.0>
+126.0378 	EXP 	Ntrial_text: height = np.float64(0.1)
+126.0378 	EXP 	Ntrial_text: height = np.float64(0.1)
+126.0378 	EXP 	Ntrial_text: height = np.float64(0.1)
+126.0378 	EXP 	Ntrial_text: text = 29
+126.0378 	EXP 	Word_txt: autoDraw = True
+126.0378 	EXP 	underline_poly: autoDraw = True
+126.0378 	EXP 	Ntrial_text: autoDraw = True
+127.6213 	EXP 	Device response: <KeyPress from None: t=127.6165041923523, value=n, duration=None>
+127.6229 	DATA 	Keypress: n
+127.6386 	EXP 	Word_txt: autoDraw = False
+127.6386 	EXP 	underline_poly: autoDraw = False
+127.6386 	EXP 	Ntrial_text: autoDraw = False
+127.6386 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+127.6386 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+127.6386 	EXP 	ISI_post_txt: autoDraw = True
+127.6386 	EXP 	poly_resp: autoDraw = True
+127.7551 	EXP 	Device response: <KeyPress from None: t=127.6165041923523, value=n, duration=0.1367015838623047>
+128.6216 	EXP 	New trial (rep=0, index=29): <Trial 29 (29 in rep 0) data={'stimulus': 'carbide', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 29, 'thisTrialN': 29, 'thisRepN': 0}>
+128.6382 	EXP 	ISI_post_txt: autoDraw = False
+128.6382 	EXP 	poly_resp: autoDraw = False
+128.6382 	EXP 	ISI_post_txt: autoDraw = False
+128.6382 	EXP 	poly_resp: autoDraw = False
+128.6382 	EXP 	Fix_text: autoDraw = True
+130.3881 	EXP 	Fix_text: autoDraw = False
+130.3881 	EXP 	Fix_text: autoDraw = False
+130.3881 	EXP 	Word_txt: height = np.float64(0.1)
+130.3881 	EXP 	Word_txt: height = np.float64(0.1)
+130.3881 	EXP 	Word_txt: height = np.float64(0.1)
+130.3881 	EXP 	Word_txt: text = 'carbide'
+130.3881 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+130.3881 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+130.3881 	EXP 	Ntrial_text: height = np.float64(0.1)
+130.3881 	EXP 	Ntrial_text: height = np.float64(0.1)
+130.3881 	EXP 	Ntrial_text: height = np.float64(0.1)
+130.3881 	EXP 	Ntrial_text: text = 30
+130.3881 	EXP 	Word_txt: autoDraw = True
+130.3881 	EXP 	underline_poly: autoDraw = True
+130.3881 	EXP 	Ntrial_text: autoDraw = True
+131.3383 	EXP 	Device response: <KeyPress from None: t=131.33816194534302, value=n, duration=None>
+131.3398 	DATA 	Keypress: n
+131.3546 	EXP 	Word_txt: autoDraw = False
+131.3546 	EXP 	underline_poly: autoDraw = False
+131.3546 	EXP 	Ntrial_text: autoDraw = False
+131.3546 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+131.3546 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+131.3546 	EXP 	ISI_post_txt: autoDraw = True
+131.3546 	EXP 	poly_resp: autoDraw = True
+131.4385 	EXP 	Device response: <KeyPress from None: t=131.33816194534302, value=n, duration=0.09027552604675293>
+132.3384 	EXP 	New trial (rep=0, index=30): <Trial 30 (30 in rep 0) data={'stimulus': 'green', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'e', 'stimulus_type': 'pmcue', 'stimulus_after': None, 'underline': 'yes', 'original_it': None, 'zipf_en': None, 'thisN': 30, 'thisTrialN': 30, 'thisRepN': 0}>
+132.3545 	EXP 	ISI_post_txt: autoDraw = False
+132.3545 	EXP 	poly_resp: autoDraw = False
+132.3545 	EXP 	ISI_post_txt: autoDraw = False
+132.3545 	EXP 	poly_resp: autoDraw = False
+132.3545 	EXP 	Fix_text: autoDraw = True
+133.8549 	EXP 	Fix_text: autoDraw = False
+133.8549 	EXP 	Fix_text: autoDraw = False
+133.8549 	EXP 	Word_txt: height = np.float64(0.1)
+133.8549 	EXP 	Word_txt: height = np.float64(0.1)
+133.8549 	EXP 	Word_txt: height = np.float64(0.1)
+133.8549 	EXP 	Word_txt: text = 'green'
+133.8549 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: black, alpha=1.0>
+133.8549 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: black, alpha=1.0>
+133.8549 	EXP 	Ntrial_text: height = np.float64(0.1)
+133.8549 	EXP 	Ntrial_text: height = np.float64(0.1)
+133.8549 	EXP 	Ntrial_text: height = np.float64(0.1)
+133.8549 	EXP 	Ntrial_text: text = 31
+133.8549 	EXP 	Word_txt: autoDraw = True
+133.8549 	EXP 	underline_poly: autoDraw = True
+133.8549 	EXP 	Ntrial_text: autoDraw = True
+135.7383 	EXP 	Device response: <KeyPress from None: t=135.72291827201843, value=e, duration=None>
+135.7396 	DATA 	Keypress: e
+135.7546 	EXP 	Word_txt: autoDraw = False
+135.7546 	EXP 	underline_poly: autoDraw = False
+135.7546 	EXP 	Ntrial_text: autoDraw = False
+135.7546 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+135.7546 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+135.7546 	EXP 	ISI_post_txt: autoDraw = True
+135.7546 	EXP 	poly_resp: autoDraw = True
+135.8881 	EXP 	Device response: <KeyPress from None: t=135.72291827201843, value=e, duration=0.14832639694213867>
+136.7386 	EXP 	New trial (rep=0, index=31): <Trial 31 (31 in rep 0) data={'stimulus': 'shilling', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 31, 'thisTrialN': 31, 'thisRepN': 0}>
+136.7551 	EXP 	ISI_post_txt: autoDraw = False
+136.7551 	EXP 	poly_resp: autoDraw = False
+136.7551 	EXP 	ISI_post_txt: autoDraw = False
+136.7551 	EXP 	poly_resp: autoDraw = False
+136.7551 	EXP 	Fix_text: autoDraw = True
+138.2552 	EXP 	Fix_text: autoDraw = False
+138.2552 	EXP 	Fix_text: autoDraw = False
+138.2552 	EXP 	Word_txt: height = np.float64(0.1)
+138.2552 	EXP 	Word_txt: height = np.float64(0.1)
+138.2552 	EXP 	Word_txt: height = np.float64(0.1)
+138.2552 	EXP 	Word_txt: text = 'shilling'
+138.2552 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+138.2552 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+138.2552 	EXP 	Ntrial_text: height = np.float64(0.1)
+138.2552 	EXP 	Ntrial_text: height = np.float64(0.1)
+138.2552 	EXP 	Ntrial_text: height = np.float64(0.1)
+138.2552 	EXP 	Ntrial_text: text = 32
+138.2552 	EXP 	Word_txt: autoDraw = True
+138.2552 	EXP 	underline_poly: autoDraw = True
+138.2552 	EXP 	Ntrial_text: autoDraw = True
+139.3216 	EXP 	Device response: <KeyPress from None: t=139.31201553344727, value=n, duration=None>
+139.3228 	DATA 	Keypress: n
+139.3383 	EXP 	Word_txt: autoDraw = False
+139.3383 	EXP 	underline_poly: autoDraw = False
+139.3383 	EXP 	Ntrial_text: autoDraw = False
+139.3383 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+139.3383 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+139.3383 	EXP 	ISI_post_txt: autoDraw = True
+139.3383 	EXP 	poly_resp: autoDraw = True
+139.4385 	EXP 	Device response: <KeyPress from None: t=139.31201553344727, value=n, duration=0.12299823760986328>
+140.3213 	EXP 	New trial (rep=0, index=32): <Trial 32 (32 in rep 0) data={'stimulus': 'gourmets', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 32, 'thisTrialN': 32, 'thisRepN': 0}>
+140.3387 	EXP 	ISI_post_txt: autoDraw = False
+140.3387 	EXP 	poly_resp: autoDraw = False
+140.3387 	EXP 	ISI_post_txt: autoDraw = False
+140.3387 	EXP 	poly_resp: autoDraw = False
+140.3387 	EXP 	Fix_text: autoDraw = True
+141.5887 	EXP 	Fix_text: autoDraw = False
+141.5887 	EXP 	Fix_text: autoDraw = False
+141.5887 	EXP 	Word_txt: height = np.float64(0.1)
+141.5887 	EXP 	Word_txt: height = np.float64(0.1)
+141.5887 	EXP 	Word_txt: height = np.float64(0.1)
+141.5887 	EXP 	Word_txt: text = 'gourmets'
+141.5887 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+141.5887 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+141.5887 	EXP 	Ntrial_text: height = np.float64(0.1)
+141.5887 	EXP 	Ntrial_text: height = np.float64(0.1)
+141.5887 	EXP 	Ntrial_text: height = np.float64(0.1)
+141.5887 	EXP 	Ntrial_text: text = 33
+141.5887 	EXP 	Word_txt: autoDraw = True
+141.5887 	EXP 	underline_poly: autoDraw = True
+141.5887 	EXP 	Ntrial_text: autoDraw = True
+142.7218 	EXP 	Device response: <KeyPress from None: t=142.71040225028992, value=n, duration=None>
+142.7231 	DATA 	Keypress: n
+142.7384 	EXP 	Word_txt: autoDraw = False
+142.7384 	EXP 	underline_poly: autoDraw = False
+142.7384 	EXP 	Ntrial_text: autoDraw = False
+142.7384 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+142.7384 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+142.7384 	EXP 	ISI_post_txt: autoDraw = True
+142.7384 	EXP 	poly_resp: autoDraw = True
+142.8218 	EXP 	Device response: <KeyPress from None: t=142.71040225028992, value=n, duration=0.10353899002075195>
+143.7227 	EXP 	New trial (rep=0, index=33): <Trial 33 (33 in rep 0) data={'stimulus': 'dolls', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 33, 'thisTrialN': 33, 'thisRepN': 0}>
+143.7381 	EXP 	ISI_post_txt: autoDraw = False
+143.7381 	EXP 	poly_resp: autoDraw = False
+143.7381 	EXP 	Fix_text: autoDraw = True
+144.9881 	EXP 	Fix_text: autoDraw = False
+144.9881 	EXP 	Fix_text: autoDraw = False
+144.9881 	EXP 	Word_txt: height = np.float64(0.1)
+144.9881 	EXP 	Word_txt: height = np.float64(0.1)
+144.9881 	EXP 	Word_txt: height = np.float64(0.1)
+144.9881 	EXP 	Word_txt: text = 'dolls'
+144.9881 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+144.9881 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+144.9881 	EXP 	Ntrial_text: height = np.float64(0.1)
+144.9881 	EXP 	Ntrial_text: height = np.float64(0.1)
+144.9881 	EXP 	Ntrial_text: height = np.float64(0.1)
+144.9881 	EXP 	Ntrial_text: text = 34
+144.9881 	EXP 	Word_txt: autoDraw = True
+144.9881 	EXP 	underline_poly: autoDraw = True
+144.9881 	EXP 	Ntrial_text: autoDraw = True
+145.6551 	EXP 	Device response: <KeyPress from None: t=145.6516215801239, value=n, duration=None>
+145.6566 	DATA 	Keypress: n
+145.6718 	EXP 	Word_txt: autoDraw = False
+145.6718 	EXP 	underline_poly: autoDraw = False
+145.6718 	EXP 	Ntrial_text: autoDraw = False
+145.6718 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+145.6718 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+145.6718 	EXP 	ISI_post_txt: autoDraw = True
+145.6718 	EXP 	poly_resp: autoDraw = True
+145.7391 	EXP 	Device response: <KeyPress from None: t=145.6516215801239, value=n, duration=0.08386445045471191>
+146.6555 	EXP 	New trial (rep=0, index=34): <Trial 34 (34 in rep 0) data={'stimulus': 'bracket', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 34, 'thisTrialN': 34, 'thisRepN': 0}>
+146.6716 	EXP 	ISI_post_txt: autoDraw = False
+146.6716 	EXP 	poly_resp: autoDraw = False
+146.6716 	EXP 	ISI_post_txt: autoDraw = False
+146.6716 	EXP 	poly_resp: autoDraw = False
+146.6716 	EXP 	Fix_text: autoDraw = True
+148.4218 	EXP 	Fix_text: autoDraw = False
+148.4218 	EXP 	Fix_text: autoDraw = False
+148.4218 	EXP 	Word_txt: height = np.float64(0.1)
+148.4218 	EXP 	Word_txt: height = np.float64(0.1)
+148.4218 	EXP 	Word_txt: height = np.float64(0.1)
+148.4218 	EXP 	Word_txt: text = 'bracket'
+148.4218 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+148.4218 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+148.4218 	EXP 	Ntrial_text: height = np.float64(0.1)
+148.4218 	EXP 	Ntrial_text: height = np.float64(0.1)
+148.4218 	EXP 	Ntrial_text: height = np.float64(0.1)
+148.4218 	EXP 	Ntrial_text: text = 35
+148.4218 	EXP 	Word_txt: autoDraw = True
+148.4218 	EXP 	underline_poly: autoDraw = True
+148.4218 	EXP 	Ntrial_text: autoDraw = True
+149.4221 	EXP 	Device response: <KeyPress from None: t=149.40703654289246, value=n, duration=None>
+149.4235 	DATA 	Keypress: n
+149.4387 	EXP 	Word_txt: autoDraw = False
+149.4387 	EXP 	underline_poly: autoDraw = False
+149.4387 	EXP 	Ntrial_text: autoDraw = False
+149.4387 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+149.4387 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+149.4387 	EXP 	ISI_post_txt: autoDraw = True
+149.4387 	EXP 	poly_resp: autoDraw = True
+149.5223 	EXP 	Device response: <KeyPress from None: t=149.40703654289246, value=n, duration=0.11335277557373047>
+150.4221 	EXP 	New trial (rep=0, index=35): <Trial 35 (35 in rep 0) data={'stimulus': 'cronx', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 35, 'thisTrialN': 35, 'thisRepN': 0}>
+150.4390 	EXP 	ISI_post_txt: autoDraw = False
+150.4390 	EXP 	poly_resp: autoDraw = False
+150.4390 	EXP 	ISI_post_txt: autoDraw = False
+150.4390 	EXP 	poly_resp: autoDraw = False
+150.4390 	EXP 	Fix_text: autoDraw = True
+152.1886 	EXP 	Fix_text: autoDraw = False
+152.1886 	EXP 	Fix_text: autoDraw = False
+152.1886 	EXP 	Word_txt: height = np.float64(0.1)
+152.1886 	EXP 	Word_txt: height = np.float64(0.1)
+152.1886 	EXP 	Word_txt: height = np.float64(0.1)
+152.1886 	EXP 	Word_txt: text = 'cronx'
+152.1886 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+152.1886 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+152.1886 	EXP 	Ntrial_text: height = np.float64(0.1)
+152.1886 	EXP 	Ntrial_text: height = np.float64(0.1)
+152.1886 	EXP 	Ntrial_text: height = np.float64(0.1)
+152.1886 	EXP 	Ntrial_text: text = 36
+152.1886 	EXP 	Word_txt: autoDraw = True
+152.1886 	EXP 	underline_poly: autoDraw = True
+152.1886 	EXP 	Ntrial_text: autoDraw = True
+153.0559 	EXP 	Device response: <KeyPress from None: t=153.03986072540283, value=m, duration=None>
+153.0574 	DATA 	Keypress: m
+153.0722 	EXP 	Word_txt: autoDraw = False
+153.0722 	EXP 	underline_poly: autoDraw = False
+153.0722 	EXP 	Ntrial_text: autoDraw = False
+153.0722 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+153.0722 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+153.0722 	EXP 	ISI_post_txt: autoDraw = True
+153.0722 	EXP 	poly_resp: autoDraw = True
+153.1548 	EXP 	Device response: <KeyPress from None: t=153.03986072540283, value=m, duration=0.11353302001953125>
+154.0558 	EXP 	New trial (rep=0, index=36): <Trial 36 (36 in rep 0) data={'stimulus': 'monarchs', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 36, 'thisTrialN': 36, 'thisRepN': 0}>
+154.0723 	EXP 	ISI_post_txt: autoDraw = False
+154.0723 	EXP 	poly_resp: autoDraw = False
+154.0723 	EXP 	ISI_post_txt: autoDraw = False
+154.0723 	EXP 	poly_resp: autoDraw = False
+154.0723 	EXP 	Fix_text: autoDraw = True
+155.5721 	EXP 	Fix_text: autoDraw = False
+155.5721 	EXP 	Fix_text: autoDraw = False
+155.5721 	EXP 	Word_txt: height = np.float64(0.1)
+155.5721 	EXP 	Word_txt: height = np.float64(0.1)
+155.5721 	EXP 	Word_txt: height = np.float64(0.1)
+155.5721 	EXP 	Word_txt: text = 'monarchs'
+155.5721 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+155.5721 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+155.5721 	EXP 	Ntrial_text: height = np.float64(0.1)
+155.5721 	EXP 	Ntrial_text: height = np.float64(0.1)
+155.5721 	EXP 	Ntrial_text: height = np.float64(0.1)
+155.5721 	EXP 	Ntrial_text: text = 37
+155.5721 	EXP 	Word_txt: autoDraw = True
+155.5721 	EXP 	underline_poly: autoDraw = True
+155.5721 	EXP 	Ntrial_text: autoDraw = True
+156.2073 	DATA 	Keypress: n
+156.2222 	EXP 	Device response: <KeyPress from None: t=156.20661759376526, value=n, duration=None>
+156.2390 	EXP 	Word_txt: autoDraw = False
+156.2390 	EXP 	underline_poly: autoDraw = False
+156.2390 	EXP 	Ntrial_text: autoDraw = False
+156.2390 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+156.2390 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+156.2390 	EXP 	ISI_post_txt: autoDraw = True
+156.2390 	EXP 	poly_resp: autoDraw = True
+156.3387 	EXP 	Device response: <KeyPress from None: t=156.20661759376526, value=n, duration=0.11942148208618164>
+157.2223 	EXP 	New trial (rep=0, index=37): <Trial 37 (37 in rep 0) data={'stimulus': 'fries', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 37, 'thisTrialN': 37, 'thisRepN': 0}>
+157.2384 	EXP 	ISI_post_txt: autoDraw = False
+157.2384 	EXP 	poly_resp: autoDraw = False
+157.2384 	EXP 	ISI_post_txt: autoDraw = False
+157.2384 	EXP 	poly_resp: autoDraw = False
+157.2384 	EXP 	Fix_text: autoDraw = True
+158.7391 	EXP 	Fix_text: autoDraw = False
+158.7391 	EXP 	Fix_text: autoDraw = False
+158.7391 	EXP 	Word_txt: height = np.float64(0.1)
+158.7391 	EXP 	Word_txt: height = np.float64(0.1)
+158.7391 	EXP 	Word_txt: height = np.float64(0.1)
+158.7391 	EXP 	Word_txt: text = 'fries'
+158.7391 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+158.7391 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+158.7391 	EXP 	Ntrial_text: height = np.float64(0.1)
+158.7391 	EXP 	Ntrial_text: height = np.float64(0.1)
+158.7391 	EXP 	Ntrial_text: height = np.float64(0.1)
+158.7391 	EXP 	Ntrial_text: text = 38
+158.7391 	EXP 	Word_txt: autoDraw = True
+158.7391 	EXP 	underline_poly: autoDraw = True
+158.7391 	EXP 	Ntrial_text: autoDraw = True
+159.4555 	EXP 	Device response: <KeyPress from None: t=159.44529962539673, value=n, duration=None>
+159.4569 	DATA 	Keypress: n
+159.4724 	EXP 	Word_txt: autoDraw = False
+159.4724 	EXP 	underline_poly: autoDraw = False
+159.4724 	EXP 	Ntrial_text: autoDraw = False
+159.4724 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+159.4724 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+159.4724 	EXP 	ISI_post_txt: autoDraw = True
+159.4724 	EXP 	poly_resp: autoDraw = True
+159.5562 	EXP 	Device response: <KeyPress from None: t=159.44529962539673, value=n, duration=0.10376667976379395>
+160.4558 	EXP 	New trial (rep=0, index=38): <Trial 38 (38 in rep 0) data={'stimulus': 'fellah', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 38, 'thisTrialN': 38, 'thisRepN': 0}>
+160.4720 	EXP 	ISI_post_txt: autoDraw = False
+160.4720 	EXP 	poly_resp: autoDraw = False
+160.4720 	EXP 	ISI_post_txt: autoDraw = False
+160.4720 	EXP 	poly_resp: autoDraw = False
+160.4720 	EXP 	Fix_text: autoDraw = True
+161.7224 	EXP 	Fix_text: autoDraw = False
+161.7224 	EXP 	Fix_text: autoDraw = False
+161.7224 	EXP 	Word_txt: height = np.float64(0.1)
+161.7224 	EXP 	Word_txt: height = np.float64(0.1)
+161.7224 	EXP 	Word_txt: height = np.float64(0.1)
+161.7224 	EXP 	Word_txt: text = 'fellah'
+161.7224 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+161.7224 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+161.7224 	EXP 	Ntrial_text: height = np.float64(0.1)
+161.7224 	EXP 	Ntrial_text: height = np.float64(0.1)
+161.7224 	EXP 	Ntrial_text: height = np.float64(0.1)
+161.7224 	EXP 	Ntrial_text: text = 39
+161.7224 	EXP 	Word_txt: autoDraw = True
+161.7224 	EXP 	underline_poly: autoDraw = True
+161.7224 	EXP 	Ntrial_text: autoDraw = True
+163.1224 	EXP 	Device response: <KeyPress from None: t=163.1147584915161, value=m, duration=None>
+163.1241 	DATA 	Keypress: m
+163.1391 	EXP 	Word_txt: autoDraw = False
+163.1391 	EXP 	underline_poly: autoDraw = False
+163.1391 	EXP 	Ntrial_text: autoDraw = False
+163.1391 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+163.1391 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+163.1391 	EXP 	ISI_post_txt: autoDraw = True
+163.1391 	EXP 	poly_resp: autoDraw = True
+163.2557 	EXP 	Device response: <KeyPress from None: t=163.1147584915161, value=m, duration=0.1388568878173828>
+164.1225 	EXP 	New trial (rep=0, index=39): <Trial 39 (39 in rep 0) data={'stimulus': 'tents', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 39, 'thisTrialN': 39, 'thisRepN': 0}>
+164.1390 	EXP 	ISI_post_txt: autoDraw = False
+164.1390 	EXP 	poly_resp: autoDraw = False
+164.1390 	EXP 	ISI_post_txt: autoDraw = False
+164.1390 	EXP 	poly_resp: autoDraw = False
+164.1390 	EXP 	Fix_text: autoDraw = True
+165.8883 	EXP 	Fix_text: autoDraw = False
+165.8883 	EXP 	Fix_text: autoDraw = False
+165.8883 	EXP 	Word_txt: height = np.float64(0.1)
+165.8883 	EXP 	Word_txt: height = np.float64(0.1)
+165.8883 	EXP 	Word_txt: height = np.float64(0.1)
+165.8883 	EXP 	Word_txt: text = 'tents'
+165.8883 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+165.8883 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+165.8883 	EXP 	Ntrial_text: height = np.float64(0.1)
+165.8883 	EXP 	Ntrial_text: height = np.float64(0.1)
+165.8883 	EXP 	Ntrial_text: height = np.float64(0.1)
+165.8883 	EXP 	Ntrial_text: text = 40
+165.8883 	EXP 	Word_txt: autoDraw = True
+165.8883 	EXP 	underline_poly: autoDraw = True
+165.8883 	EXP 	Ntrial_text: autoDraw = True
+166.3896 	EXP 	Device response: <KeyPress from None: t=166.38409233093262, value=n, duration=None>
+166.3908 	DATA 	Keypress: n
+166.4058 	EXP 	Word_txt: autoDraw = False
+166.4058 	EXP 	underline_poly: autoDraw = False
+166.4058 	EXP 	Ntrial_text: autoDraw = False
+166.4058 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+166.4058 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+166.4058 	EXP 	ISI_post_txt: autoDraw = True
+166.4058 	EXP 	poly_resp: autoDraw = True
+166.4731 	EXP 	Device response: <KeyPress from None: t=166.38409233093262, value=n, duration=0.07462501525878906>
+167.3894 	EXP 	New trial (rep=0, index=40): <Trial 40 (40 in rep 0) data={'stimulus': 'ashpen', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 40, 'thisTrialN': 40, 'thisRepN': 0}>
+167.4056 	EXP 	ISI_post_txt: autoDraw = False
+167.4056 	EXP 	poly_resp: autoDraw = False
+167.4056 	EXP 	ISI_post_txt: autoDraw = False
+167.4056 	EXP 	poly_resp: autoDraw = False
+167.4056 	EXP 	Fix_text: autoDraw = True
+168.9059 	EXP 	Fix_text: autoDraw = False
+168.9059 	EXP 	Fix_text: autoDraw = False
+168.9059 	EXP 	Word_txt: height = np.float64(0.1)
+168.9059 	EXP 	Word_txt: height = np.float64(0.1)
+168.9059 	EXP 	Word_txt: height = np.float64(0.1)
+168.9059 	EXP 	Word_txt: text = 'ashpen'
+168.9059 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+168.9059 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+168.9059 	EXP 	Ntrial_text: height = np.float64(0.1)
+168.9059 	EXP 	Ntrial_text: height = np.float64(0.1)
+168.9059 	EXP 	Ntrial_text: height = np.float64(0.1)
+168.9059 	EXP 	Ntrial_text: text = 41
+168.9059 	EXP 	Word_txt: autoDraw = True
+168.9059 	EXP 	underline_poly: autoDraw = True
+168.9059 	EXP 	Ntrial_text: autoDraw = True
+169.5732 	EXP 	Device response: <KeyPress from None: t=169.55963134765625, value=n, duration=None>
+169.5744 	DATA 	Keypress: n
+169.5894 	EXP 	Word_txt: autoDraw = False
+169.5894 	EXP 	underline_poly: autoDraw = False
+169.5894 	EXP 	Ntrial_text: autoDraw = False
+169.5894 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+169.5894 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+169.5894 	EXP 	ISI_post_txt: autoDraw = True
+169.5894 	EXP 	poly_resp: autoDraw = True
+169.6897 	EXP 	Device response: <KeyPress from None: t=169.55963134765625, value=n, duration=0.11585378646850586>
+170.5726 	EXP 	New trial (rep=0, index=41): <Trial 41 (41 in rep 0) data={'stimulus': 'betangs', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 41, 'thisTrialN': 41, 'thisRepN': 0}>
+170.5884 	EXP 	ISI_post_txt: autoDraw = False
+170.5884 	EXP 	poly_resp: autoDraw = False
+170.5884 	EXP 	ISI_post_txt: autoDraw = False
+170.5884 	EXP 	poly_resp: autoDraw = False
+170.5884 	EXP 	Fix_text: autoDraw = True
+172.0897 	EXP 	Fix_text: autoDraw = False
+172.0897 	EXP 	Fix_text: autoDraw = False
+172.0897 	EXP 	Word_txt: height = np.float64(0.1)
+172.0897 	EXP 	Word_txt: height = np.float64(0.1)
+172.0897 	EXP 	Word_txt: height = np.float64(0.1)
+172.0897 	EXP 	Word_txt: text = 'betangs'
+172.0897 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+172.0897 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+172.0897 	EXP 	Ntrial_text: height = np.float64(0.1)
+172.0897 	EXP 	Ntrial_text: height = np.float64(0.1)
+172.0897 	EXP 	Ntrial_text: height = np.float64(0.1)
+172.0897 	EXP 	Ntrial_text: text = 42
+172.0897 	EXP 	Word_txt: autoDraw = True
+172.0897 	EXP 	underline_poly: autoDraw = True
+172.0897 	EXP 	Ntrial_text: autoDraw = True
+172.6739 	EXP 	Device response: <KeyPress from None: t=172.66564989089966, value=n, duration=None>
+172.6755 	DATA 	Keypress: n
+172.6896 	EXP 	Word_txt: autoDraw = False
+172.6896 	EXP 	underline_poly: autoDraw = False
+172.6896 	EXP 	Ntrial_text: autoDraw = False
+172.6896 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+172.6896 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+172.6896 	EXP 	ISI_post_txt: autoDraw = True
+172.6896 	EXP 	poly_resp: autoDraw = True
+172.7570 	EXP 	Device response: <KeyPress from None: t=172.66564989089966, value=n, duration=0.0837099552154541>
+173.6734 	EXP 	New trial (rep=0, index=42): <Trial 42 (42 in rep 0) data={'stimulus': 'alive', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 42, 'thisTrialN': 42, 'thisRepN': 0}>
+173.6897 	EXP 	ISI_post_txt: autoDraw = False
+173.6897 	EXP 	poly_resp: autoDraw = False
+173.6897 	EXP 	ISI_post_txt: autoDraw = False
+173.6897 	EXP 	poly_resp: autoDraw = False
+173.6897 	EXP 	Fix_text: autoDraw = True
+175.4399 	EXP 	Fix_text: autoDraw = False
+175.4399 	EXP 	Fix_text: autoDraw = False
+175.4399 	EXP 	Word_txt: height = np.float64(0.1)
+175.4399 	EXP 	Word_txt: height = np.float64(0.1)
+175.4399 	EXP 	Word_txt: height = np.float64(0.1)
+175.4399 	EXP 	Word_txt: text = 'alive'
+175.4399 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+175.4399 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+175.4399 	EXP 	Ntrial_text: height = np.float64(0.1)
+175.4399 	EXP 	Ntrial_text: height = np.float64(0.1)
+175.4399 	EXP 	Ntrial_text: height = np.float64(0.1)
+175.4399 	EXP 	Ntrial_text: text = 43
+175.4399 	EXP 	Word_txt: autoDraw = True
+175.4399 	EXP 	underline_poly: autoDraw = True
+175.4399 	EXP 	Ntrial_text: autoDraw = True
+175.9233 	EXP 	Device response: <KeyPress from None: t=175.9151656627655, value=n, duration=None>
+175.9250 	DATA 	Keypress: n
+175.9401 	EXP 	Word_txt: autoDraw = False
+175.9401 	EXP 	underline_poly: autoDraw = False
+175.9401 	EXP 	Ntrial_text: autoDraw = False
+175.9401 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+175.9401 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+175.9401 	EXP 	ISI_post_txt: autoDraw = True
+175.9401 	EXP 	poly_resp: autoDraw = True
+176.0067 	EXP 	Device response: <KeyPress from None: t=175.9151656627655, value=n, duration=0.08002495765686035>
+176.9231 	EXP 	New trial (rep=0, index=43): <Trial 43 (43 in rep 0) data={'stimulus': 'horseshoud', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 43, 'thisTrialN': 43, 'thisRepN': 0}>
+176.9389 	EXP 	ISI_post_txt: autoDraw = False
+176.9389 	EXP 	poly_resp: autoDraw = False
+176.9389 	EXP 	ISI_post_txt: autoDraw = False
+176.9389 	EXP 	poly_resp: autoDraw = False
+176.9389 	EXP 	Fix_text: autoDraw = True
+178.4394 	EXP 	Fix_text: autoDraw = False
+178.4394 	EXP 	Fix_text: autoDraw = False
+178.4394 	EXP 	Word_txt: height = np.float64(0.1)
+178.4394 	EXP 	Word_txt: height = np.float64(0.1)
+178.4394 	EXP 	Word_txt: height = np.float64(0.1)
+178.4394 	EXP 	Word_txt: text = 'horseshoud'
+178.4394 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+178.4394 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+178.4394 	EXP 	Ntrial_text: height = np.float64(0.1)
+178.4394 	EXP 	Ntrial_text: height = np.float64(0.1)
+178.4394 	EXP 	Ntrial_text: height = np.float64(0.1)
+178.4394 	EXP 	Ntrial_text: text = 44
+178.4394 	EXP 	Word_txt: autoDraw = True
+178.4394 	EXP 	underline_poly: autoDraw = True
+178.4394 	EXP 	Ntrial_text: autoDraw = True
+178.5910 	DATA 	Mouse: Left button down, pos=(41,1)
+178.7743 	DATA 	Mouse:  Left button up, pos=(41,1)
+181.1566 	EXP 	Device response: <KeyPress from None: t=181.15488123893738, value=m, duration=None>
+181.1581 	DATA 	Keypress: m
+181.1732 	EXP 	Word_txt: autoDraw = False
+181.1732 	EXP 	underline_poly: autoDraw = False
+181.1732 	EXP 	Ntrial_text: autoDraw = False
+181.1732 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+181.1732 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+181.1732 	EXP 	ISI_post_txt: autoDraw = True
+181.1732 	EXP 	poly_resp: autoDraw = True
+181.2566 	EXP 	Device response: <KeyPress from None: t=181.15488123893738, value=m, duration=0.08738327026367188>
+182.1560 	EXP 	New trial (rep=0, index=44): <Trial 44 (44 in rep 0) data={'stimulus': 'sweats', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 44, 'thisTrialN': 44, 'thisRepN': 0}>
+182.1734 	EXP 	ISI_post_txt: autoDraw = False
+182.1734 	EXP 	poly_resp: autoDraw = False
+182.1734 	EXP 	ISI_post_txt: autoDraw = False
+182.1734 	EXP 	poly_resp: autoDraw = False
+182.1734 	EXP 	Fix_text: autoDraw = True
+183.6731 	EXP 	Fix_text: autoDraw = False
+183.6731 	EXP 	Fix_text: autoDraw = False
+183.6731 	EXP 	Word_txt: height = np.float64(0.1)
+183.6731 	EXP 	Word_txt: height = np.float64(0.1)
+183.6731 	EXP 	Word_txt: height = np.float64(0.1)
+183.6731 	EXP 	Word_txt: text = 'sweats'
+183.6731 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+183.6731 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+183.6731 	EXP 	Ntrial_text: height = np.float64(0.1)
+183.6731 	EXP 	Ntrial_text: height = np.float64(0.1)
+183.6731 	EXP 	Ntrial_text: height = np.float64(0.1)
+183.6731 	EXP 	Ntrial_text: text = 45
+183.6731 	EXP 	Word_txt: autoDraw = True
+183.6731 	EXP 	underline_poly: autoDraw = True
+183.6731 	EXP 	Ntrial_text: autoDraw = True
+185.1734 	EXP 	Device response: <KeyPress from None: t=185.16173243522644, value=n, duration=None>
+185.1750 	DATA 	Keypress: n
+185.1898 	EXP 	Word_txt: autoDraw = False
+185.1898 	EXP 	underline_poly: autoDraw = False
+185.1898 	EXP 	Ntrial_text: autoDraw = False
+185.1898 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+185.1898 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+185.1898 	EXP 	ISI_post_txt: autoDraw = True
+185.1898 	EXP 	poly_resp: autoDraw = True
+185.2401 	EXP 	Device response: <KeyPress from None: t=185.16173243522644, value=n, duration=0.07709503173828125>
+186.1740 	EXP 	New trial (rep=0, index=45): <Trial 45 (45 in rep 0) data={'stimulus': 'chief', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 45, 'thisTrialN': 45, 'thisRepN': 0}>
+186.1904 	EXP 	ISI_post_txt: autoDraw = False
+186.1904 	EXP 	poly_resp: autoDraw = False
+186.1904 	EXP 	Fix_text: autoDraw = True
+187.9405 	EXP 	Fix_text: autoDraw = False
+187.9405 	EXP 	Fix_text: autoDraw = False
+187.9405 	EXP 	Word_txt: height = np.float64(0.1)
+187.9405 	EXP 	Word_txt: height = np.float64(0.1)
+187.9405 	EXP 	Word_txt: height = np.float64(0.1)
+187.9405 	EXP 	Word_txt: text = 'chief'
+187.9405 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+187.9405 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+187.9405 	EXP 	Ntrial_text: height = np.float64(0.1)
+187.9405 	EXP 	Ntrial_text: height = np.float64(0.1)
+187.9405 	EXP 	Ntrial_text: height = np.float64(0.1)
+187.9405 	EXP 	Ntrial_text: text = 46
+187.9405 	EXP 	Word_txt: autoDraw = True
+187.9405 	EXP 	underline_poly: autoDraw = True
+187.9405 	EXP 	Ntrial_text: autoDraw = True
+188.5409 	EXP 	Device response: <KeyPress from None: t=188.52662539482117, value=n, duration=None>
+188.5423 	DATA 	Keypress: n
+188.5569 	EXP 	Word_txt: autoDraw = False
+188.5569 	EXP 	underline_poly: autoDraw = False
+188.5569 	EXP 	Ntrial_text: autoDraw = False
+188.5569 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+188.5569 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+188.5569 	EXP 	ISI_post_txt: autoDraw = True
+188.5569 	EXP 	poly_resp: autoDraw = True
+188.7237 	EXP 	Device response: <KeyPress from None: t=188.52662539482117, value=n, duration=0.18747782707214355>
+189.5411 	EXP 	New trial (rep=0, index=46): <Trial 46 (46 in rep 0) data={'stimulus': 'commerce', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 46, 'thisTrialN': 46, 'thisRepN': 0}>
+189.5568 	EXP 	ISI_post_txt: autoDraw = False
+189.5568 	EXP 	poly_resp: autoDraw = False
+189.5568 	EXP 	ISI_post_txt: autoDraw = False
+189.5568 	EXP 	poly_resp: autoDraw = False
+189.5568 	EXP 	Fix_text: autoDraw = True
+191.0572 	EXP 	Fix_text: autoDraw = False
+191.0572 	EXP 	Fix_text: autoDraw = False
+191.0572 	EXP 	Word_txt: height = np.float64(0.1)
+191.0572 	EXP 	Word_txt: height = np.float64(0.1)
+191.0572 	EXP 	Word_txt: height = np.float64(0.1)
+191.0572 	EXP 	Word_txt: text = 'commerce'
+191.0572 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+191.0572 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+191.0572 	EXP 	Ntrial_text: height = np.float64(0.1)
+191.0572 	EXP 	Ntrial_text: height = np.float64(0.1)
+191.0572 	EXP 	Ntrial_text: height = np.float64(0.1)
+191.0572 	EXP 	Ntrial_text: text = 47
+191.0572 	EXP 	Word_txt: autoDraw = True
+191.0572 	EXP 	underline_poly: autoDraw = True
+191.0572 	EXP 	Ntrial_text: autoDraw = True
+191.5909 	EXP 	Device response: <KeyPress from None: t=191.59064269065857, value=n, duration=None>
+191.5924 	DATA 	Keypress: n
+191.6071 	EXP 	Word_txt: autoDraw = False
+191.6071 	EXP 	underline_poly: autoDraw = False
+191.6071 	EXP 	Ntrial_text: autoDraw = False
+191.6071 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+191.6071 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+191.6071 	EXP 	ISI_post_txt: autoDraw = True
+191.6071 	EXP 	poly_resp: autoDraw = True
+191.6571 	EXP 	Device response: <KeyPress from None: t=191.59064269065857, value=n, duration=0.051178693771362305>
+192.5908 	EXP 	New trial (rep=0, index=47): <Trial 47 (47 in rep 0) data={'stimulus': 'cordial', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 47, 'thisTrialN': 47, 'thisRepN': 0}>
+192.6072 	EXP 	ISI_post_txt: autoDraw = False
+192.6072 	EXP 	poly_resp: autoDraw = False
+192.6072 	EXP 	ISI_post_txt: autoDraw = False
+192.6072 	EXP 	poly_resp: autoDraw = False
+192.6072 	EXP 	Fix_text: autoDraw = True
+194.1072 	EXP 	Fix_text: autoDraw = False
+194.1072 	EXP 	Fix_text: autoDraw = False
+194.1072 	EXP 	Word_txt: height = np.float64(0.1)
+194.1072 	EXP 	Word_txt: height = np.float64(0.1)
+194.1072 	EXP 	Word_txt: height = np.float64(0.1)
+194.1072 	EXP 	Word_txt: text = 'cordial'
+194.1072 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+194.1072 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+194.1072 	EXP 	Ntrial_text: height = np.float64(0.1)
+194.1072 	EXP 	Ntrial_text: height = np.float64(0.1)
+194.1072 	EXP 	Ntrial_text: height = np.float64(0.1)
+194.1072 	EXP 	Ntrial_text: text = 48
+194.1072 	EXP 	Word_txt: autoDraw = True
+194.1072 	EXP 	underline_poly: autoDraw = True
+194.1072 	EXP 	Ntrial_text: autoDraw = True
+194.7408 	EXP 	Device response: <KeyPress from None: t=194.73372149467468, value=n, duration=None>
+194.7426 	DATA 	Keypress: n
+194.7569 	EXP 	Word_txt: autoDraw = False
+194.7569 	EXP 	underline_poly: autoDraw = False
+194.7569 	EXP 	Ntrial_text: autoDraw = False
+194.7569 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+194.7569 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+194.7569 	EXP 	ISI_post_txt: autoDraw = True
+194.7569 	EXP 	poly_resp: autoDraw = True
+194.7745 	EXP 	Device response: <KeyPress from None: t=194.73372149467468, value=n, duration=0.025513887405395508>
+195.7409 	EXP 	New trial (rep=0, index=48): <Trial 48 (48 in rep 0) data={'stimulus': 'airdess', 'word_nonword': 'nw', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 250, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 48, 'thisTrialN': 48, 'thisRepN': 0}>
+195.7573 	EXP 	ISI_post_txt: autoDraw = False
+195.7573 	EXP 	poly_resp: autoDraw = False
+195.7573 	EXP 	ISI_post_txt: autoDraw = False
+195.7573 	EXP 	poly_resp: autoDraw = False
+195.7573 	EXP 	Fix_text: autoDraw = True
+197.0075 	EXP 	Fix_text: autoDraw = False
+197.0075 	EXP 	Fix_text: autoDraw = False
+197.0075 	EXP 	Word_txt: height = np.float64(0.1)
+197.0075 	EXP 	Word_txt: height = np.float64(0.1)
+197.0075 	EXP 	Word_txt: height = np.float64(0.1)
+197.0075 	EXP 	Word_txt: text = 'airdess'
+197.0075 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+197.0075 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+197.0075 	EXP 	Ntrial_text: height = np.float64(0.1)
+197.0075 	EXP 	Ntrial_text: height = np.float64(0.1)
+197.0075 	EXP 	Ntrial_text: height = np.float64(0.1)
+197.0075 	EXP 	Ntrial_text: text = 49
+197.0075 	EXP 	Word_txt: autoDraw = True
+197.0075 	EXP 	underline_poly: autoDraw = True
+197.0075 	EXP 	Ntrial_text: autoDraw = True
+197.7568 	EXP 	Device response: <KeyPress from None: t=197.75659132003784, value=n, duration=None>
+197.7576 	DATA 	Keypress: n
+197.7897 	EXP 	Word_txt: autoDraw = False
+197.7897 	EXP 	underline_poly: autoDraw = False
+197.7897 	EXP 	Ntrial_text: autoDraw = False
+197.7897 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+197.7897 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(1.0), np.float64(0.0), np.float64(0.0), np.float64(1.0))>
+197.7897 	EXP 	ISI_post_txt: autoDraw = True
+197.7897 	EXP 	poly_resp: autoDraw = True
+197.8401 	EXP 	Device response: <KeyPress from None: t=197.75659132003784, value=n, duration=0.07545065879821777>
+198.7744 	EXP 	New trial (rep=0, index=49): <Trial 49 (49 in rep 0) data={'stimulus': 'cruel', 'word_nonword': 'w', 'length': 0, 'freq_italian': None, 'block': 'intA', 'jitter': 750, 'corr_resp': 'word', 'stimulus_type': 'ong', 'stimulus_after': None, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 49, 'thisTrialN': 49, 'thisRepN': 0}>
+198.7901 	EXP 	ISI_post_txt: autoDraw = False
+198.7901 	EXP 	poly_resp: autoDraw = False
+198.7901 	EXP 	ISI_post_txt: autoDraw = False
+198.7901 	EXP 	poly_resp: autoDraw = False
+198.7901 	EXP 	Fix_text: autoDraw = True
+200.5393 	EXP 	Fix_text: autoDraw = False
+200.5393 	EXP 	Fix_text: autoDraw = False
+200.5393 	EXP 	Word_txt: height = np.float64(0.1)
+200.5393 	EXP 	Word_txt: height = np.float64(0.1)
+200.5393 	EXP 	Word_txt: height = np.float64(0.1)
+200.5393 	EXP 	Word_txt: text = 'cruel'
+200.5393 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+200.5393 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+200.5393 	EXP 	Ntrial_text: height = np.float64(0.1)
+200.5393 	EXP 	Ntrial_text: height = np.float64(0.1)
+200.5393 	EXP 	Ntrial_text: height = np.float64(0.1)
+200.5393 	EXP 	Ntrial_text: text = 50
+200.5393 	EXP 	Word_txt: autoDraw = True
+200.5393 	EXP 	underline_poly: autoDraw = True
+200.5393 	EXP 	Ntrial_text: autoDraw = True
+201.4567 	EXP 	Device response: <KeyPress from None: t=201.45120072364807, value=n, duration=None>
+201.4581 	DATA 	Keypress: n
+201.4731 	EXP 	Word_txt: autoDraw = False
+201.4731 	EXP 	underline_poly: autoDraw = False
+201.4731 	EXP 	Ntrial_text: autoDraw = False
+201.4731 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+201.4731 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+201.4731 	EXP 	ISI_post_txt: autoDraw = True
+201.4731 	EXP 	poly_resp: autoDraw = True
+201.4900 	EXP 	Device response: <KeyPress from None: t=201.45120072364807, value=n, duration=0.0324094295501709>
+202.4731 	EXP 	ISI_post_txt: autoDraw = False
+202.4731 	EXP 	poly_resp: autoDraw = False
+202.4731 	EXP 	ISI_post_txt: autoDraw = False
+202.4731 	EXP 	poly_resp: autoDraw = False
+202.4731 	EXP 	EndRun_text1: autoDraw = True
+202.4731 	EXP 	EndRun_text2: autoDraw = True
+202.4731 	EXP 	EndRun_text1: autoDraw = False
+202.4731 	EXP 	EndRun_text2: autoDraw = False
+202.4731 	EXP 	EndExp_text1: autoDraw = True
+202.4731 	EXP 	EndExp_text2: autoDraw = True
+205.4748 	EXP 	EndExp_text1: autoDraw = False
+205.4748 	EXP 	EndExp_text2: autoDraw = False
+205.4748 	EXP 	MEG_PROSP1: status = STOPPED

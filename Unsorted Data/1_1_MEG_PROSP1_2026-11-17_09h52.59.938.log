@@ -1,0 +1,140 @@
+4.6298 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+4.6305 	INFO 	Loaded monitor calibration from ['2026_11_02 19:25']
+4.8276 	INFO 	Using renderer 'AMD Radeon 840M Graphics (radeonsi, krackan1, ACO, DRM 3.64, 6.18.58-1-lts)' for graphics
+4.8276 	INFO 	OpenGL version supported by driver is 4..
+4.8418 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fd94e79e0c0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x7fd94e79e090>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x7fd94e56b230>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(728.0), np.float64(452.0)], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='norm', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+4.8418 	EXP 	window1: backgroundImage = ''
+4.8418 	EXP 	window1: backgroundFit = 'none'
+4.8496 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8504 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8510 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8518 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8524 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8529 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8536 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8542 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8546 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8550 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8556 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8564 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8575 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8585 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8594 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8605 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8613 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8618 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8623 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8631 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8635 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8639 	DEBUG 	Uploading Texture Font fontname to graphics card
+4.8662 	DEBUG 	Upload of Texture Font fontname complete
+4.8733 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8746 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8756 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+4.8759 	DEBUG 	Uploading Texture Font fontname to graphics card
+4.8773 	DEBUG 	Upload of Texture Font fontname complete
+4.8783 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+4.8783 	EXP 	window1: recordFrameIntervals = False
+5.0308 	EXP 	window1: recordFrameIntervals = True
+6.6961 	EXP 	window1: recordFrameIntervals = False
+6.6961 	EXP 	Screen (0) actual frame rate measured at 60.00Hz
+6.7012 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7018 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7025 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7035 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7044 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7051 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7056 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7062 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7070 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7076 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+6.7078 	DEBUG 	Uploading Texture Font fontname to graphics card
+6.7082 	DEBUG 	Upload of Texture Font fontname complete
+6.7235 	INFO 	keyboard.Keyboard is using ptb backend.
+6.7236 	EXP 	MEG_PROSP1: status = STARTED
+6.7621 	EXP 	Created Baseinstr1_t1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='Baseinstr1_t1', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='norm', win=Window(...), wrapWidth=1)
+6.7627 	EXP 	Created text_2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_2', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+6.7631 	EXP 	Created text_3 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='text_3', opacity=1, ori=0, pos=array([ 0. , -0.5]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+6.7677 	EXP 	Created text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='norm', win=Window(...), wrapWidth=1)
+6.7718 	EXP 	Created Fix_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Courier New', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='Fix_text', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='+', units='norm', win=Window(...), wrapWidth=1)
+6.7722 	EXP 	Created Word_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([-1., -1., -1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Courier New', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='Word_txt', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+6.7730 	EXP 	Created underline_poly = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-2.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1, name='underline_poly', opacity=1, ori=0.0, pos=array([ 0.  , -0.05]), size=array([1., 1.]), units='norm', vertices=ndarray(...), win=Window(...))
+6.7734 	EXP 	Created Ntrial_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-4.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='Ntrial_text', opacity=1, ori=0, pos=array([0.95, 0.  ]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+6.7740 	EXP 	Created ISI_post_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='ISI_post_txt', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='norm', win=Window(...), wrapWidth=1)
+6.7746 	EXP 	Created poly_resp = Rect(__class__=<class 'psychopy.visual.rect.Rect'>, anchor=('center', 'center'), autoDraw=False, autoLog=True, closeShape=True, color=method-wrapper(...), colorSpace='rgb', contrast=None, depth=-1.0, draggable=False, fillColor=array([1, 1, 1]), fillColorSpace='rgb', fillRGB=array([1, 1, 1]), interpolate=True, lineColor=array([1., 1., 1.]), lineColorSpace='rgb', lineRGB=array([1, 1, 1]), lineWidth=1, name='poly_resp', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([0.05, 0.1 ]), units='norm', vertices=ndarray(...), win=Window(...))
+6.7766 	EXP 	Created EndRun_text1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='EndRun_text1', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='This session has ended', units='norm', win=Window(...), wrapWidth=1)
+6.7833 	EXP 	Created EndRun_text2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.08), italic=False, languageStyle='LTR', name='EndRun_text2', opacity=1, ori=0, pos=array([ 0. , -0.5]), rgb=UNKNOWN, text='Wait for instructions from the experimenters.', units='norm', win=Window(...), wrapWidth=1)
+6.7861 	EXP 	Created EndExp_text1 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='EndExp_text1', opacity=1, ori=0, pos=array([0., 0.]), rgb=UNKNOWN, text='The experiment is over.\n', units='norm', win=Window(...), wrapWidth=1)
+6.7888 	EXP 	Created EndExp_text2 = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='EndExp_text2', opacity=1, ori=0, pos=array([ 0. , -0.5]), rgb=UNKNOWN, text='Thank you for participating!', units='norm', win=Window(...), wrapWidth=1)
+0.0059 	INFO 	Keyboard events cleared
+0.0057 	EXP 	Baseinstr1_t1: autoDraw = True
+0.3772 	DATA 	Mouse: Left button down, pos=(479,249)
+0.4431 	DATA 	Mouse:  Left button up, pos=(479,249)
+0.7942 	EXP 	Device response: <KeyPress from None: t=0.7932863235473633, value=space, duration=None>
+0.8048 	DATA 	Keypress: space
+0.8075 	INFO 	Keyboard events cleared
+0.8074 	EXP 	Baseinstr1_t1: autoDraw = False
+0.8074 	EXP 	text_2: height = np.float64(0.1)
+0.8074 	EXP 	text_2: height = np.float64(0.1)
+0.8074 	EXP 	text_2: height = np.float64(0.1)
+0.8074 	EXP 	text_2: text = 'For words, press n with your index finger.\n\nFor non-words, press m with your middle finger.'
+0.8074 	EXP 	text_3: height = np.float64(0.1)
+0.8074 	EXP 	text_3: height = np.float64(0.1)
+0.8074 	EXP 	text_3: height = np.float64(0.1)
+0.8074 	EXP 	text_3: text = 'Current Session: Baseline'
+0.8074 	EXP 	text_2: autoDraw = True
+0.8074 	EXP 	text_3: autoDraw = True
+0.8439 	EXP 	Device response: <KeyPress from None: t=0.7932863235473633, value=space, duration=0.04817056655883789>
+2.4435 	EXP 	Device response: <KeyPress from None: t=2.4410266876220703, value=space, duration=None>
+2.4557 	DEBUG 	Read excel file with openpyxl: PSYC378_Baseline.xlsx
+2.4595 	EXP 	Imported PSYC378_Baseline.xlsx as conditions, 1 conditions, 12 params
+2.4598 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'stimulus': 'ynchty', 'word_nonword': 'nw', 'length': 1, 'freq_italian': None, 'block': 'intA', 'jitter': 500, 'corr_resp': 'nonword', 'stimulus_type': 'ong', 'stimulus_after': 0, 'underline': 'no', 'original_it': None, 'zipf_en': None, 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+2.4606 	DATA 	Keypress: space
+2.4615 	EXP 	text_2: autoDraw = False
+2.4615 	EXP 	text_3: autoDraw = False
+2.4615 	EXP 	text: autoDraw = False
+2.4615 	EXP 	Fix_text: autoDraw = True
+2.5106 	EXP 	Device response: <KeyPress from None: t=2.4410266876220703, value=space, duration=0.06746506690979004>
+3.9756 	INFO 	Keyboard events cleared
+3.9755 	EXP 	Fix_text: autoDraw = False
+3.9755 	EXP 	Fix_text: autoDraw = False
+3.9755 	EXP 	Word_txt: height = np.float64(0.1)
+3.9755 	EXP 	Word_txt: height = np.float64(0.1)
+3.9755 	EXP 	Word_txt: height = np.float64(0.1)
+3.9755 	EXP 	Word_txt: text = 'ynchty'
+3.9755 	EXP 	underline_poly: fillColor = <psychopy.colors.Color: transparent, alpha=1.0>
+3.9755 	EXP 	underline_poly: borderColor = <psychopy.colors.Color: transparent, alpha=1.0>
+3.9755 	EXP 	Ntrial_text: height = np.float64(0.1)
+3.9755 	EXP 	Ntrial_text: height = np.float64(0.1)
+3.9755 	EXP 	Ntrial_text: height = np.float64(0.1)
+3.9755 	EXP 	Ntrial_text: text = 1
+3.9755 	EXP 	Word_txt: autoDraw = True
+3.9755 	EXP 	underline_poly: autoDraw = True
+3.9755 	EXP 	Ntrial_text: autoDraw = True
+6.4769 	EXP 	Device response: <KeyPress from None: t=6.466364622116089, value=m, duration=None>
+6.4782 	DATA 	Keypress: m
+6.4921 	EXP 	Word_txt: autoDraw = False
+6.4921 	EXP 	underline_poly: autoDraw = False
+6.4921 	EXP 	Ntrial_text: autoDraw = False
+6.4921 	EXP 	poly_resp: fillColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+6.4921 	EXP 	poly_resp: borderColor = <psychopy.colors.Color: (np.float64(0.0), np.float64(1.0), np.float64(0.0), np.float64(1.0))>
+6.4921 	EXP 	ISI_post_txt: autoDraw = True
+6.4921 	EXP 	poly_resp: autoDraw = True
+6.5440 	EXP 	Device response: <KeyPress from None: t=6.466364622116089, value=m, duration=0.07082033157348633>
+7.4922 	EXP 	ISI_post_txt: autoDraw = False
+7.4922 	EXP 	poly_resp: autoDraw = False
+7.4922 	EXP 	EndRun_text1: autoDraw = True
+7.4922 	EXP 	EndRun_text2: autoDraw = True
+8.7767 	DATA 	Mouse: Left button down, pos=(440,203)
+8.8767 	DATA 	Mouse:  Left button up, pos=(440,203)
+11.4925 	EXP 	EndRun_text1: autoDraw = False
+11.4925 	EXP 	EndRun_text2: autoDraw = False
+11.4925 	EXP 	EndExp_text1: autoDraw = True
+11.4925 	EXP 	EndExp_text2: autoDraw = True
+11.4925 	EXP 	EndExp_text1: autoDraw = False
+11.4925 	EXP 	EndExp_text2: autoDraw = False
+11.4944 	EXP 	MEG_PROSP1: status = STOPPED
+11.4970 	INFO 	saved data to '/home/auAn/course/PSYC378/MEG - PROSP Psychopy Task/data/1_1_MEG_PROSP1_2026-11-17_09h52.59.938.csv'
+11.4973 	INFO 	saved data to /home/auAn/course/PSYC378/MEG - PROSP Psychopy Task/data/1_1_MEG_PROSP1_2026-11-17_09h52.59.938.psydat
+11.6024 	DEBUG 	Saving data for MEG_PROSP1 ExperimentHandler
+11.6069 	INFO 	Stopping keyboard key buffers.
