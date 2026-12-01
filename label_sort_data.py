@@ -1,3 +1,5 @@
+"""Clearly label the files by subject, session, and condition number"""
+
 import os
 import shutil
 
@@ -40,7 +42,8 @@ def parse_recording_filename(filename: str):
 
     return metadata
 
+map(parse_recording_filename, csv_data_files)
 
-labelled_csv_data_files = list(map(parse_recording_filename, csv_data_files))
-labelled_csv_data_files.sort(key=lambda x: x["subject"])
-# print(labelled_csv_data_files)
+
+# labelled_csv_data_files = list()
+# labelled_csv_data_files.sort(key=lambda x: x["subject"])
