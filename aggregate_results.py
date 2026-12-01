@@ -132,6 +132,8 @@ with open("aggregate.csv", "w+") as outfile:
             for row in reader:
                 # if sub == "2" and ses == "1" and condition == "2":
                 #     print("rat", row["corr_resp"], row["keyboard_resp.keys"])
+
+                # csvs have like 8 empty lines at the start and 3 more at the end
                 if not row["corr_resp"]:
                     continue
                 writer.writerow(
